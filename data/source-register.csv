@@ -23,7 +23,7 @@ A(iii),WV KIDS COUNT 2026 data book,https://wvpolicy.org/wp-content/uploads/2026
 A(iii),NCES adjusted cohort graduation rate,https://nces.ed.gov/programs/coe/indicator/coi/high-school-graduates,Definition and transfer adjustments.
 A(v),ASCA 2024–25 ratios,https://www.schoolcounselor.org/getmedia/efe644ea-e26c-4531-82e9-ddbab422227a/24-25-Ratios.pdf,Recommended 250; WV 309; US 372.
 A(v),WV Code §18-5-18b,https://code.wvlegislature.gov/18-5-18B/,Countywide statutory requirement; optional HS range.
-A(v),"Midland Trail grade enrollment, secondary source",https://schoolsnearme.us/schools/midland-trail-high-hico-wv,2024–25 grades 9–12 count 398.
+A(v),"Midland Trail grade enrollment, secondary source",https://schoolsinspect.com/school/midland-trail-high-hico-wv/,2024–25 grades 9–12 count 398.
 A(v),"Meadow Bridge grade enrollment, secondary source",https://allk12.com/schools/west-virginia/meadow-bridge-regional-school-meadow-bridge,2024–25 grades 9–12 count 119.
 A(v),Meadow Bridge Regional School staff source 1,https://boe.faye.k12.wv.us/o/mbhs/staff?page_no=2,Public roster or school/district post; FTE not verified.
 A(v),Meadow Bridge Regional School staff source 2,https://www.boe.faye.k12.wv.us/live-feed?page_no=23,Public roster or school/district post; FTE not verified.
@@ -48,7 +48,7 @@ A(iv),WVHEPC aggregate data request,https://www.wvhepc.edu/resources/data-and-pu
 "A(iii), A(v), A(vi)",Raleigh County Schools Secondary Education,https://www.boe.rale.k12.wv.us/page/secondary-ed/,District routing for aggregate data and school response.
 "A(v), A(iii)",Meadow Bridge Regional School grade enrollment 2024–25,https://allk12.com/schools/west-virginia/meadow-bridge-regional-school-meadow-bridge,Secondary (NCES CCD); grade snapshot is not cohort retention.
 "A(v), A(iii)",Midland Trail High School grade enrollment 2024–25,https://schoolsinspect.com/school/midland-trail-high-hico-wv/,Secondary (NCES CCD); grade snapshot is not cohort retention.
-"A(v), A(vi)",Midland Trail High School CRDC 2023–24 secondary display,https://schoolthatfitsme.com/es/schools/wv/hico/midland-trail-high,Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative.
+"A(v), A(vi)",Midland Trail High School CRDC 2023–24 secondary display,https://schoolthatfitsme.com/schools/wv/hico/midland-trail-high,"Midland Trail campus, 2023–24. Two counselor FTE, 56 AP students and 38 in dual enrollment. Confirm with CRDC."
 "A(v), A(iii)",Oak Hill High School grade enrollment 2024–25,https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?County=Fayette%2FCounty&ID=540030000200&Search=1&State=54,Primary NCES CCD; grade snapshot is not cohort retention.
 "A(v), A(vi)",Oak Hill High School CRDC 2023–24 secondary display,https://schoolthatfitsme.com/schools/wv/oak-hill/oak-hill-high,Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative.
 "A(v), A(iii)",Independence High School grade enrollment 2024–25,https://schoolsinspect.com/school/independence-high-school-sophia-wv/,Secondary (NCES CCD); grade snapshot is not cohort retention.
@@ -60,7 +60,7 @@ A(iv),WVHEPC aggregate data request,https://www.wvhepc.edu/resources/data-and-pu
 "A(v), A(iii)",Woodrow Wilson High School grade enrollment 2024–25,https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540123000991&Miles=20&Search=1&Zip=25801,Primary NCES CCD; grade snapshot is not cohort retention.
 "A(v), A(vi)",Woodrow Wilson High School CRDC 2023–24 secondary display,https://schoolthatfitsme.com/schools/wv/beckley/woodrow-wilson-high-school,Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative.
 "AP1–3, A(vi)",WVDE / seven schools: Personalized Education Plan (PEP),https://wvde.us/media/2418/updated-pep-requirements-10523#page=1,Existing published offering; proposed collaboration not confirmed.
-"AP1–3, A(vi)",WVDE / seven schools: additional resource,https://wvde.us/wp-content/uploads/2024/09/PEP-Checklist-9.19.24.pdf#page=2,Partner or additional program resource.
+"AP1–3, A(vi)",WVDE / seven schools: additional resource,https://wvde.us/media/2418/updated-pep-requirements-10523#page=2,"WVDE personalized education planning by grade, page 2."
 "AP1–3, A(vi)",FIT / Fayette schools: Tourism Industries,https://tourism-industries.fitinfo.org/,Existing published offering; proposed collaboration not confirmed.
 "AP1–3, A(vi)",FIT / Fayette schools: additional resource,https://www.boe.faye.k12.wv.us/o/fit,Partner or additional program resource.
 "AP1–3, A(vi)",FIT / Fayette schools: Computer Technology,https://www.boe.faye.k12.wv.us/o/ohhs/live-feed?page_no=27,Existing published offering; proposed collaboration not confirmed.
@@ -70,7 +70,7 @@ A(iv),WVHEPC aggregate data request,https://www.wvhepc.edu/resources/data-and-pu
 "AP1–3, A(vi)","ACT / Raleigh schools: Coding, AI and Game Design",https://www.wvact.net/coding-app-and-game-design,Existing published offering; proposed collaboration not confirmed.
 "AP1–3, A(vi)",ACT / Raleigh schools: additional resource,https://www.wvact.net/about,Partner or additional program resource.
 "AP1–3, A(vi)",Raleigh County Schools: 1:1 technology,https://www.boe.rale.k12.wv.us/,Existing published offering; proposed collaboration not confirmed.
-"AP1–3, A(vi)",Raleigh County Schools: additional resource,https://www.boe.rale.k12.wv.us/page/secondary-ed/,Partner or additional program resource.
+"AP1–3, A(vi)",Raleigh County Schools: additional resource,https://sites.google.com/raleighcountyschools.org/rcstd/students-and-families/secondary-devices-chromebooks,"Check the applicable device, permissions and internet access with district IT."
 "AP1–3, A(vi)",WVU Tech / WVDE: Governor’s Computer Science Institute,https://www.wvutech.edu/news/2025/10/29/wvu-tech-to-host-governor-s-computer-science-institute-for-next-three-years,Existing published offering; proposed collaboration not confirmed.
 "AP1–3, A(vi)",WVU Tech / WVDE: additional resource,https://www.wvutech.edu/directory/engineering/compsci,Partner or additional program resource.
 "AP1–3, A(vi)",WVU Tech Admissions: Early Enrollment,https://admissions.wvutech.edu/apply/type/early,Existing published offering; proposed collaboration not confirmed.
@@ -154,8 +154,8 @@ A(v),Nicholas County High (Nicholas) / ZoomWV enrollment,https://zoomwv.k12.wv.u
 A(v),Nicholas County High (Nicholas) / Staff listing 1,https://boe.nich.k12.wv.us/o/nchs/staff?page_no=2,"2026–27 campus enrollment 627. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2027-01-01."
 A(iii),Richwood High (Nicholas) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 91.86%. Request dropout separately.
 A(iv),Richwood High (Nicholas) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Summer/fall college-going rate. Class of 2024, 47.6%. Class of 2025, 31.6%. Use Snapshot and check school and county."
-A(v),Richwood High (Nicholas) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 273. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2027-01-01."
-A(v),Richwood High (Nicholas) / Staff listing 1,https://rhs.nich.k12.wv.us/o/rhs/staff,"2026–27 campus enrollment 273. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2027-01-01."
+A(v),Richwood High (Nicholas) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,2026–27 campus enrollment 273. At least one counselor identified. Verify high school allocation and FTE. Record date 2027-01-01.
+A(v),Richwood High (Nicholas) / Staff listing 1,https://rhs.nich.k12.wv.us/o/rhs/staff,2026–27 campus enrollment 273. At least one counselor identified. Verify high school allocation and FTE. Record date 2027-01-01.
 A(iii),Westside High (Wyoming) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 92.62%. Request dropout separately.
 A(iv),Westside High (Wyoming) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Summer/fall college-going rate. Class of 2024, 50.0%. Class of 2025, 37.0%. Use Snapshot and check school and county."
 A(v),Westside High (Wyoming) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,2026–27 campus enrollment 501. At least one counselor identified. Verify high school allocation and FTE. Record date 2027-01-01.
@@ -176,3 +176,5 @@ A(vi),School meal eligibility,https://wvde.us/student-support-wellness/child-nut
 "A, C",UB program assurances,https://files.simpler.grants.gov/opportunities/a435c009-780a-4097-b2f3-e46127926b5a/attachments/97367583-f250-428d-973c-96e981253b85/2027_Upward_Bound_Application_Program_Assurances.pdf,Individual eligibility and coordination requirements.
 Application,Official FY 2027 notice,https://files.simpler.grants.gov/opportunities/a435c009-780a-4097-b2f3-e46127926b5a/attachments/a4944717-a5ee-4995-b90a-9ba58f7e2164/For_Publication_-_FY_2027_Upward_Bound_Application_Notice_and_Instructions.pdf,"Funding rules, scoring, priorities, submission and validation."
 Application,WVU OSP proposal routing,https://osp.research.wvu.edu/pre-award/proposal-preparation,Allow at least five working days for OSP review after approval and receipt through WRAP.
+A(vi),"2020 Census county table, urban and rural",https://www2.census.gov/geo/docs/reference/ua/2020_UA_COUNTY.xlsx,"Check rural land separately from rural population. Filter county FIPS to 54019, 54067, 54081 and 54109."
+AP3,WVDE AI guidance,https://wvde.us/educator-staff-development/artificial-intelligence,"Check approved tools, access, consent and student privacy with each district."

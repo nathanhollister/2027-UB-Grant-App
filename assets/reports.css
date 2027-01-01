@@ -1,0 +1,9 @@
+.agency-reports{margin:1rem 0;padding:1rem 1.2rem;border:1px solid #c5d7e3;border-radius:6px;background:#f6fafe;color:#002855}
+.agency-reports h3{margin:0 0 .35rem;font-size:1.1rem}
+.agency-reports p{margin:.25rem 0 .75rem;font-size:.92rem}
+.agency-reports dl{margin:0;font-size:.92rem}
+.agency-reports dl>div{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:.4rem;padding:.55rem 0;border-top:1px solid #c5d7e3}
+.agency-reports dt{font-weight:700}
+.agency-reports dd{margin:0;line-height:1.7}
+.agency-reports dd a{white-space:normal}
+@media(max-width:730px){.agency-reports dl>div{display:block}.agency-reports dt{margin-bottom:.25rem}}

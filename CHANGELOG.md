@@ -6,6 +6,13 @@ Dates below refer to publication. Each table identifies the year covered by its 
 
 ## 2027-01-01
 
+### Statewide and school sources
+
+- Separated statewide WVDE enrollment, graduation, dropout, counselor and education data reports from school staff records on Needs data. Added statewide WVHEPC college-going links and year-specific report guidance.
+- Added statewide report names to the school comparisons. Keep the report year and geography visible when checking a number. School directory entries remain linked within individual rows.
+- Named agencies, reports, local records and download topics across pages and CSV previews.
+
+
 ### Source link review
 
 - Checked 128 distinct non-Census destinations, including links in published downloads. 78 returned a usable page, file or interactive application on the initial check. 48 needed a local alternative, including 21 that returned a browser check. The remaining 2 received replacement links or an archived record.

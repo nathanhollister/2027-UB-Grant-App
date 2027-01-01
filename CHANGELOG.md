@@ -6,6 +6,13 @@ Dates below refer to publication. Each table identifies the year covered by its 
 
 ## 2027-01-01
 
+### School and district verification
+
+- [Compared attendance](data.html#verification) across 2024–25 and 2025–26 and checked grade-level enrollment and 2025 graduation counts against WVDE files.
+- Added 2025–26 district counselor FTE and ratios. Checked annual dropout for grades 7–12 in ZoomWV. School dropout rates and current grades 9–12 counselor FTE still require local records.
+- Published [school evidence](data/school-verification.csv) and [district evidence](data/district-verification.csv) with primary sources. Added both to the table viewer.
+- Matched 2023–24 counselor FTE and available coursework counts to federal CRDC data for ten schools. Left Meadow Bridge Regional unmatched and Richwood AP blank. Flagged differing 2024–25 Fayette district attendance totals in ZoomWV (93.34%) and the Balanced Scorecard (92.44%). All eleven campus rates match.
+
 ### Statewide and school sources
 
 - Separated statewide WVDE enrollment, graduation, dropout, counselor and education data reports from school staff records on Needs data. Added statewide WVHEPC college-going links and year-specific report guidance.

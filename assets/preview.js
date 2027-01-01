@@ -1,5 +1,16 @@
 'use strict';
 const sourceTitles = {
+  "https://wveis.k12.wv.us/essa/data/2026/essa_data_a.csv": "WVDE · 2025–26 attendance (CSV)",
+  "https://wveis.k12.wv.us/essa/data/2025/essa_data_a.csv": "WVDE · 2024–25 attendance (CSV)",
+  "https://wveis.k12.wv.us/essa/dashboard.html": "WVDE · Balanced Scorecard",
+  "https://wvde.us/media/9181/fte-counselors-26accxlsx": "WVDE · 2025–26 counselors and ratios (XLSX)",
+  "https://wvde.us/about-us/finance/school-finance/school-finance-data/2025-2026": "WVDE · 2025–26 school finance tables",
+  "https://eddataexpress.ed.gov/sites/default/files/2024-11/SY2223%20Chronic%20Absenteeism%20EDE%20110724.zip": "ED Data Express · 2022–23 chronic absence (ZIP)",
+  "https://eddataexpress.ed.gov/resources/reports-and-files/chronic-absenteeism-data": "ED Data Express · chronic absence files",
+  "https://www.usaspending.gov/award/ASST_NON_P047A221122_091/": "USAspending · P047A221122",
+  "https://civilrightsdata.ed.gov/assets/ocr/docs/2023-24-crdc-data.zip": "Federal CRDC · 2023–24 public data (ZIP)",
+  "https://static.k12.wv.us/zoomwv/data/SY25_GraduationRates_Final.xlsx": "WVDE · 2025 graduation (XLSX)",
+  "https://static.k12.wv.us/zoomwv/data/SY26_Enrollment-and-SchoolComposition_Final.xlsx": "WVDE · 2025–26 enrollment (XLSX)",
   "https://www.census.gov/quickfacts/fact/table/fayettecountywestvirginia/LFE046224": "Census QuickFacts · local demographics",
   "https://www.census.gov/quickfacts/fact/table/raleighcountywestvirginia/COM100224": "Census QuickFacts · local demographics",
   "https://www.census.gov/quickfacts/fact/table/nicholascountywestvirginia/VET605224": "Census QuickFacts · local demographics",
@@ -306,7 +317,7 @@ async function showFile() {
   const name = valid.get(file), version = ++loadVersion;
   document.title = name + ' | WVU Tech Upward Bound';
   document.getElementById('table-title').textContent = name;
-  save.href = 'data/' + file + '?v=20270101-school1';
+  save.href = 'data/' + file + '?v=20270101-review4';
   save.download = file;
   save.textContent = 'Download ' + name.split(' (')[0] + ' (CSV)';
   fallback.hidden = true;

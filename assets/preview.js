@@ -95,14 +95,14 @@ async function showFile() {
   const name = valid.get(file), version = ++loadVersion;
   document.title = name + ' | WVU Tech Upward Bound';
   document.getElementById('table-title').textContent = name;
-  save.href = 'data/' + file;
+  save.href = 'data/' + file + '?v=20270101-18c59c5';
   save.download = file;
   fallback.hidden = true;
   view.hidden = true;
   view.replaceChildren();
   info.textContent = 'Loading ' + file + '…';
   try {
-    const response = await fetch('data/' + file);
+    const response = await fetch(save.href, { cache: 'no-cache' });
     if (!response.ok) throw new Error('File unavailable');
     const [head, ...rows] = parseCSV(await response.text());
     if (version !== loadVersion) return;

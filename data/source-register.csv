@@ -1,81 +1,166 @@
-"Criterion","Source","URL","Use"
-"A(i)","SAIPE 2024 WV districts, file dated 17 Feb 2026","https://www2.census.gov/programs-surveys/saipe/datasets/2024/2024-school-districts/sd24-wv.txt","Total population, school-age population and estimated related children in poverty."
-"A(i)","SAIPE data layout","https://www2.census.gov/programs-surveys/saipe/technical-documentation/file-layouts/school-district/2024-district-layout.txt","Definitions and column positions."
-"A(i), A(ii), A(vi)","Census QuickFacts, Fayette","https://www.census.gov/quickfacts/fact/table/fayettecountywestvirginia/LFE046224","2020–2024 ACS income, attainment, computer, broadband, commute."
-"A(i), A(ii), A(vi)","Census QuickFacts, Raleigh","https://www.census.gov/quickfacts/fact/table/raleighcountywestvirginia/COM100224","Same as Fayette."
-"A(i), A(ii), A(vi)","Census QuickFacts, WV","https://www.census.gov/quickfacts/fact/table/WV/NES010224","State comparison."
-"A(i), A(ii), A(vi)","Census QuickFacts, US","https://www.census.gov/quickfacts/fact/table/US/SBO020222","National comparison."
-"A(i)","ACS S1702","https://data.census.gov/table/ACSST5Y2024.S1702?g=010XX00US_040XX00US54_050XX00US54019,54081&tp=true","Family poverty and MOEs, ACS 2020–24: collected."
-"A(i)","ACS B19113","https://data.census.gov/table/ACSDT5Y2024.B19113?g=010XX00US_040XX00US54_050XX00US54019,54081&tp=true","Median family income and MOEs, ACS 2020–24: collected."
-"A(ii)","ACS S1501","https://data.census.gov/table/ACSST5Y2024.S1501","Detailed adult attainment and MOE to obtain."
-"A(iii), A(vi)","WVDE education data","https://wvde.us/data-school-improvement/education-data","School-level data and accountability metrics."
-"A(iii), A(vi)","ZoomWV data request","https://wvde.us/data-school-improvement/education-data/how-make-zoomwv-data-requests","Request suppressed/unpublished aggregate school measures."
-"A(iv)","WVHEPC 2024 college-going booklet","https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf","Class of 2023 and historical 2019–2023 rates, printed page numbers on college tab."
-"A(iv)","WVHEPC fall 2025 enrollment report","https://www.wvhepc.edu/wp-content/uploads/2025/12/HEPC_EnrollmentReport_2025.pdf#page=5","2024 statewide CGR 47.0%; refresh target-school data."
-"A(iv)","WVHEPC data and publication center","https://www.wvhepc.edu/resources/data-and-publication-center/","Request latest school-specific rates and denominators."
-"A(v), A(vi)","CRDC 2023–24 public-use download","https://ocrdata.ed.gov/data","Counselor FTE, enrollment, course access; confirm latest with school districts."
-"A(v), A(vi)","CRDC 2023–24 documentation","https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2023-24-school-year","Data definitions and user manual."
-"A(vi)","WVDE accountability / Balanced Scorecard","https://wvde.us/data-school-improvement/accountability/west-virginia-accountability-system","Academic performance and attendance; supplement with school-specific needs assessment."
-"A(v)","WVDE headcount enrollment summary 2026–27","https://zoomwv.k12.wv.us/Dashboard/dashboard/2056","October school headcount and school composition downloads."
-"A(iii)","WVDE dropout summary","https://zoomwv.k12.wv.us/Dashboard/dashboard/2145","State and county annual rates, grades 7–12, 2021–22 to 2024–25."
-"A(iii)","WVDE graduation summary","https://zoomwv.k12.wv.us/Dashboard/dashboard/2111","Class of 2025 four-year adjusted cohort graduation, all students."
-"A(iii)","WV KIDS COUNT 2026 data book","https://wvpolicy.org/wp-content/uploads/2026/11/2026-WV-KC-Data-Book-Final.pdf#page=22","State 2025 cohort graduation benchmark."
-"A(iii)","NCES adjusted cohort graduation rate","https://nces.ed.gov/programs/coe/indicator/coi/high-school-graduates","Definition and transfer adjustments."
-"A(v)","ASCA 2024–25 ratios","https://www.schoolcounselor.org/getmedia/efe644ea-e26c-4531-82e9-ddbab422227a/24-25-Ratios.pdf","Recommended 250; WV 309; US 372."
-"A(v)","WV Code §18-5-18b","https://code.wvlegislature.gov/18-5-18B/","Countywide statutory requirement; optional HS range."
-"A(v)","Midland Trail grade enrollment, secondary source","https://schoolsnearme.us/schools/midland-trail-high-hico-wv","2024–25 grades 9–12 count 398."
-"A(v)","Meadow Bridge grade enrollment, secondary source","https://allk12.com/schools/west-virginia/meadow-bridge-regional-school-meadow-bridge","2024–25 grades 9–12 count 119."
-"A(v)","Meadow Bridge Regional School staff source 1","https://boe.faye.k12.wv.us/o/mbhs/staff?page_no=2","Public roster or school/district post; FTE not verified."
-"A(v)","Meadow Bridge Regional School staff source 2","https://www.boe.faye.k12.wv.us/live-feed?page_no=23","Public roster or school/district post; FTE not verified."
-"A(v)","Midland Trail High School staff source 1","https://www.boe.faye.k12.wv.us/o/mths/staff","Public roster or school/district post; FTE not verified."
-"A(v)","Oak Hill High School staff source 1","https://www.boe.faye.k12.wv.us/o/ohhs/live-feed?page_no=16","Public roster or school/district post; FTE not verified."
-"A(v)","Oak Hill High School staff source 2","https://www.boe.faye.k12.wv.us/o/ohhs/staff?page_no=1","Public roster or school/district post; FTE not verified."
-"A(v)","Oak Hill High School staff source 3","https://www.boe.faye.k12.wv.us/o/ohhs/staff?page_no=3","Public roster or school/district post; FTE not verified."
-"A(v)","Independence High School staff source 1","https://ihs.rale.k12.wv.us/o/inh/staff","Public roster or school/district post; FTE not verified."
-"A(v)","Independence High School staff source 2","https://ihs.rale.k12.wv.us/staff/?page_no=3","Public roster or school/district post; FTE not verified."
-"A(v)","Liberty High School staff source 1","https://lhs.rale.k12.wv.us/o/libh/staff","Public roster or school/district post; FTE not verified."
-"A(v)","Liberty High School staff source 2","https://lhs.rale.k12.wv.us/o/libh/staff?page_no=3","Public roster or school/district post; FTE not verified."
-"A(v)","Shady Spring High School staff source 1","https://sshs.rale.k12.wv.us/staff/?page_no=1","Public roster or school/district post; FTE not verified."
-"A(v)","Shady Spring High School staff source 2","https://sshs.rale.k12.wv.us/o/shsph/staff?page_no=2","Public roster or school/district post; FTE not verified."
-"A(v)","Woodrow Wilson High School staff source 1","https://wwhs.rale.k12.wv.us/o/wwh/staff","Public roster or school/district post; FTE not verified."
-"A(v)","Woodrow Wilson High School staff source 2","https://wwhs.rale.k12.wv.us/o/wwh/staff/?page_no=2","Public roster or school/district post; FTE not verified."
-"A(v)","Woodrow Wilson High School staff source 3","https://wwhs.rale.k12.wv.us/o/wwh/staff?page_no=3","Public roster or school/district post; FTE not verified."
-"A(v)","Woodrow Wilson High School staff source 4","https://wwhs.rale.k12.wv.us/o/wwh/staff?page_no=5","Public roster or school/district post; FTE not verified."
-"A(iv)","WVHEPC Explorer live Snapshot, classes 2024 and 2025","https://www.wvhepc.edu/resources/data-and-publication-center/cgr/","School rates, Summer/Fall timeframe; small cell suppression; no numerator/denominator displayed."
-"A(iv)","WVHEPC aggregate data request","https://www.wvhepc.edu/resources/data-and-publication-center/data-requests/","Request counts for the school-level college-going rates."
-"A(iii), A(v)","WVDE WVEIS","https://wvde.us/data-school-improvement/wv-education-information-system-wveis","District-validated reporting; ask for aggregate school records."
-"A(iii), A(v), A(vi)","Fayette County Schools central office directory","https://boe.faye.k12.wv.us/staff/","Attendance/virtual education, CTE/secondary, HR contacts."
-"A(iii), A(v), A(vi)","Raleigh County Schools Secondary Education","https://www.boe.rale.k12.wv.us/page/secondary-ed/","District routing for aggregate data and school response."
-"A(v), A(iii)","Meadow Bridge Regional School grade enrollment 2024–25","https://allk12.com/schools/west-virginia/meadow-bridge-regional-school-meadow-bridge","Secondary (NCES CCD); grade snapshot is not cohort retention."
-"A(v), A(iii)","Midland Trail High School grade enrollment 2024–25","https://schoolsinspect.com/school/midland-trail-high-hico-wv/","Secondary (NCES CCD); grade snapshot is not cohort retention."
-"A(v), A(vi)","Midland Trail High School CRDC 2023–24 secondary display","https://schoolthatfitsme.com/es/schools/wv/hico/midland-trail-high","Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative."
-"A(v), A(iii)","Oak Hill High School grade enrollment 2024–25","https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?County=Fayette%2FCounty&ID=540030000200&Search=1&State=54","Primary NCES CCD; grade snapshot is not cohort retention."
-"A(v), A(vi)","Oak Hill High School CRDC 2023–24 secondary display","https://schoolthatfitsme.com/schools/wv/oak-hill/oak-hill-high","Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative."
-"A(v), A(iii)","Independence High School grade enrollment 2024–25","https://schoolsinspect.com/school/independence-high-school-sophia-wv/","Secondary (NCES CCD); grade snapshot is not cohort retention."
-"A(v), A(vi)","Independence High School CRDC 2023–24 secondary display","https://schoolthatfitsme.com/schools/wv/sophia/independence-high-school","Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative."
-"A(v), A(iii)","Liberty High School grade enrollment 2024–25","https://schoolsinspect.com/school/liberty-high-school-glen-daniel-wv/","Secondary (NCES CCD); grade snapshot is not cohort retention."
-"A(v), A(vi)","Liberty High School CRDC 2023–24 secondary display","https://schoolthatfitsme.com/schools/wv/glen-daniel/liberty-high-school","Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative."
-"A(v), A(iii)","Shady Spring High School grade enrollment 2024–25","https://schoolsinspect.com/school/shady-spring-high-shady-spring-wv/","Secondary (NCES CCD); grade snapshot is not cohort retention."
-"A(v), A(vi)","Shady Spring High School CRDC 2023–24 secondary display","https://schoolthatfitsme.com/schools/wv/shady-spring/shady-spring-high","Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative."
-"A(v), A(iii)","Woodrow Wilson High School grade enrollment 2024–25","https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540123000991&Miles=20&Search=1&Zip=25801","Primary NCES CCD; grade snapshot is not cohort retention."
-"A(v), A(vi)","Woodrow Wilson High School CRDC 2023–24 secondary display","https://schoolthatfitsme.com/schools/wv/beckley/woodrow-wilson-high-school","Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative."
-"AP1–3, A(vi)","WVDE / seven schools: Personalized Education Plan (PEP)","https://wvde.us/media/2418/updated-pep-requirements-10523#page=1","Existing published offering; proposed collaboration not confirmed."
-"AP1–3, A(vi)","WVDE / seven schools: additional resource","https://wvde.us/wp-content/uploads/2024/09/PEP-Checklist-9.19.24.pdf#page=2","Partner or additional program resource."
-"AP1–3, A(vi)","FIT / Fayette schools: Tourism Industries","https://tourism-industries.fitinfo.org/","Existing published offering; proposed collaboration not confirmed."
-"AP1–3, A(vi)","FIT / Fayette schools: additional resource","https://www.boe.faye.k12.wv.us/o/fit","Partner or additional program resource."
-"AP1–3, A(vi)","FIT / Fayette schools: Computer Technology","https://www.boe.faye.k12.wv.us/o/ohhs/live-feed?page_no=27","Existing published offering; proposed collaboration not confirmed."
-"AP1–3, A(vi)","FIT / Fayette schools: additional resource","https://boe.faye.k12.wv.us/o/fit/staff","Partner or additional program resource."
-"AP1–3, A(vi)","ACT / Raleigh schools: High-school CTE","https://www.wvact.net/high-school-programs","Existing published offering; proposed collaboration not confirmed."
-"AP1–3, A(vi)","ACT / Raleigh schools: additional resource","https://www.wvact.net/about","Partner or additional program resource."
-"AP1–3, A(vi)","ACT / Raleigh schools: Coding, AI and Game Design","https://www.wvact.net/coding-app-and-game-design","Existing published offering; proposed collaboration not confirmed."
-"AP1–3, A(vi)","ACT / Raleigh schools: additional resource","https://www.wvact.net/about","Partner or additional program resource."
-"AP1–3, A(vi)","Raleigh County Schools: 1:1 technology","https://www.boe.rale.k12.wv.us/","Existing published offering; proposed collaboration not confirmed."
-"AP1–3, A(vi)","Raleigh County Schools: additional resource","https://www.boe.rale.k12.wv.us/page/secondary-ed/","Partner or additional program resource."
-"AP1–3, A(vi)","WVU Tech / WVDE: Governor’s Computer Science Institute","https://www.wvutech.edu/news/2025/10/29/wvu-tech-to-host-governor-s-computer-science-institute-for-next-three-years","Existing published offering; proposed collaboration not confirmed."
-"AP1–3, A(vi)","WVU Tech / WVDE: additional resource","https://www.wvutech.edu/directory/engineering/compsci","Partner or additional program resource."
-"AP1–3, A(vi)","WVU Tech Admissions: Early Enrollment","https://admissions.wvutech.edu/apply/type/early","Existing published offering; proposed collaboration not confirmed."
-"AP1–3, A(vi)","WVU Tech Admissions: additional resource","https://www.wvutech.edu/","Partner or additional program resource."
-"AP1–3, A(vi)","WVU Tech Career Services: Career development","https://careerservices.wvutech.edu/about-us","Existing published offering; proposed collaboration not confirmed."
-"AP1–3, A(vi)","WVU Tech Career Services: additional resource","https://careerservices.wvutech.edu/","Partner or additional program resource."
-"AP1–3, A(vi)","WVU Tech faculty / summer camps: Camp STEM and other camps","https://www.wvutech.edu/camps","Existing published offering; proposed collaboration not confirmed."
-"AP1–3, A(vi)","WVU Tech faculty / summer camps: additional resource","https://techupwardbound.wvutech.edu/summer-program","Partner or additional program resource."
+﻿Criterion,Source,URL,Use
+A(i),"SAIPE 2024 WV districts, file dated 17 Feb 2026",https://www2.census.gov/programs-surveys/saipe/datasets/2024/2024-school-districts/sd24-wv.txt,"Total population, school-age population and estimated related children in poverty."
+A(i),SAIPE data layout,https://www2.census.gov/programs-surveys/saipe/technical-documentation/file-layouts/school-district/2024-district-layout.txt,Definitions and column positions.
+"A(i), A(ii), A(vi)","Census QuickFacts, Fayette",https://www.census.gov/quickfacts/fact/table/fayettecountywestvirginia/LFE046224,"2020–2024 ACS income, attainment, computer, broadband, commute."
+"A(i), A(ii), A(vi)","Census QuickFacts, Raleigh",https://www.census.gov/quickfacts/fact/table/raleighcountywestvirginia/COM100224,Same as Fayette.
+"A(i), A(ii), A(vi)","Census QuickFacts, WV",https://www.census.gov/quickfacts/fact/table/WV/NES010224,State comparison.
+"A(i), A(ii), A(vi)","Census QuickFacts, US",https://www.census.gov/quickfacts/fact/table/US/SBO020222,National comparison.
+A(i),ACS S1702,"https://data.census.gov/table/ACSST5Y2024.S1702?g=010XX00US_040XX00US54_050XX00US54019,54081&tp=true","Family poverty and MOEs, ACS 2020–24: collected."
+A(i),ACS B19113,"https://data.census.gov/table/ACSDT5Y2024.B19113?g=010XX00US_040XX00US54_050XX00US54019,54081&tp=true","Median family income and MOEs, ACS 2020–24: collected."
+A(ii),ACS S1501,https://data.census.gov/table/ACSST5Y2024.S1501,Detailed adult attainment and MOE to obtain.
+"A(iii), A(vi)",WVDE education data,https://wvde.us/data-school-improvement/education-data,School-level data and accountability metrics.
+"A(iii), A(vi)",ZoomWV data request,https://wvde.us/data-school-improvement/education-data/how-make-zoomwv-data-requests,Request suppressed/unpublished aggregate school measures.
+A(iv),WVHEPC 2024 college-going booklet,https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf,"Class of 2023 and historical 2019–2023 rates, printed page numbers on college tab."
+A(iv),WVHEPC fall 2025 enrollment report,https://www.wvhepc.edu/wp-content/uploads/2025/12/HEPC_EnrollmentReport_2025.pdf#page=5,2024 statewide CGR 47.0%; refresh target-school data.
+A(iv),WVHEPC data and publication center,https://www.wvhepc.edu/resources/data-and-publication-center/,Request latest school-specific rates and denominators.
+"A(v), A(vi)",CRDC 2023–24 public-use download,https://ocrdata.ed.gov/data,"Counselor FTE, enrollment, course access; confirm latest with school districts."
+"A(v), A(vi)",CRDC 2023–24 documentation,https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2023-24-school-year,Data definitions and user manual.
+A(vi),WVDE accountability / Balanced Scorecard,https://wvde.us/data-school-improvement/accountability/west-virginia-accountability-system,Academic performance and attendance; supplement with school-specific needs assessment.
+A(v),WVDE headcount enrollment summary 2026–27,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,October school headcount and school composition downloads.
+A(iii),WVDE dropout summary,https://zoomwv.k12.wv.us/Dashboard/dashboard/2145,"State and county annual rates, grades 7–12, 2021–22 to 2024–25."
+A(iii),WVDE graduation summary,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,"Class of 2025 four-year adjusted cohort graduation, all students."
+A(iii),WV KIDS COUNT 2026 data book,https://wvpolicy.org/wp-content/uploads/2026/11/2026-WV-KC-Data-Book-Final.pdf#page=22,State 2025 cohort graduation benchmark.
+A(iii),NCES adjusted cohort graduation rate,https://nces.ed.gov/programs/coe/indicator/coi/high-school-graduates,Definition and transfer adjustments.
+A(v),ASCA 2024–25 ratios,https://www.schoolcounselor.org/getmedia/efe644ea-e26c-4531-82e9-ddbab422227a/24-25-Ratios.pdf,Recommended 250; WV 309; US 372.
+A(v),WV Code §18-5-18b,https://code.wvlegislature.gov/18-5-18B/,Countywide statutory requirement; optional HS range.
+A(v),"Midland Trail grade enrollment, secondary source",https://schoolsnearme.us/schools/midland-trail-high-hico-wv,2024–25 grades 9–12 count 398.
+A(v),"Meadow Bridge grade enrollment, secondary source",https://allk12.com/schools/west-virginia/meadow-bridge-regional-school-meadow-bridge,2024–25 grades 9–12 count 119.
+A(v),Meadow Bridge Regional School staff source 1,https://boe.faye.k12.wv.us/o/mbhs/staff?page_no=2,Public roster or school/district post; FTE not verified.
+A(v),Meadow Bridge Regional School staff source 2,https://www.boe.faye.k12.wv.us/live-feed?page_no=23,Public roster or school/district post; FTE not verified.
+A(v),Midland Trail High School staff source 1,https://www.boe.faye.k12.wv.us/o/mths/staff,Public roster or school/district post; FTE not verified.
+A(v),Oak Hill High School staff source 1,https://www.boe.faye.k12.wv.us/o/ohhs/live-feed?page_no=16,Public roster or school/district post; FTE not verified.
+A(v),Oak Hill High School staff source 2,https://www.boe.faye.k12.wv.us/o/ohhs/staff?page_no=1,Public roster or school/district post; FTE not verified.
+A(v),Oak Hill High School staff source 3,https://www.boe.faye.k12.wv.us/o/ohhs/staff?page_no=3,Public roster or school/district post; FTE not verified.
+A(v),Independence High School staff source 1,https://ihs.rale.k12.wv.us/o/inh/staff,Public roster or school/district post; FTE not verified.
+A(v),Independence High School staff source 2,https://ihs.rale.k12.wv.us/staff/?page_no=3,Public roster or school/district post; FTE not verified.
+A(v),Liberty High School staff source 1,https://lhs.rale.k12.wv.us/o/libh/staff,Public roster or school/district post; FTE not verified.
+A(v),Liberty High School staff source 2,https://lhs.rale.k12.wv.us/o/libh/staff?page_no=3,Public roster or school/district post; FTE not verified.
+A(v),Shady Spring High School staff source 1,https://sshs.rale.k12.wv.us/staff/?page_no=1,Public roster or school/district post; FTE not verified.
+A(v),Shady Spring High School staff source 2,https://sshs.rale.k12.wv.us/o/shsph/staff?page_no=2,Public roster or school/district post; FTE not verified.
+A(v),Woodrow Wilson High School staff source 1,https://wwhs.rale.k12.wv.us/o/wwh/staff,Public roster or school/district post; FTE not verified.
+A(v),Woodrow Wilson High School staff source 2,https://wwhs.rale.k12.wv.us/o/wwh/staff/?page_no=2,Public roster or school/district post; FTE not verified.
+A(v),Woodrow Wilson High School staff source 3,https://wwhs.rale.k12.wv.us/o/wwh/staff?page_no=3,Public roster or school/district post; FTE not verified.
+A(v),Woodrow Wilson High School staff source 4,https://wwhs.rale.k12.wv.us/o/wwh/staff?page_no=5,Public roster or school/district post; FTE not verified.
+A(iv),"WVHEPC Explorer live Snapshot, classes 2024 and 2025",https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"School rates, Summer/Fall timeframe; small cell suppression; no numerator/denominator displayed."
+A(iv),WVHEPC aggregate data request,https://www.wvhepc.edu/resources/data-and-publication-center/data-requests/,Request counts for the school-level college-going rates.
+"A(iii), A(v)",WVDE WVEIS,https://wvde.us/data-school-improvement/wv-education-information-system-wveis,District-validated reporting; ask for aggregate school records.
+"A(iii), A(v), A(vi)",Fayette County Schools central office directory,https://boe.faye.k12.wv.us/staff/,"Attendance/virtual education, CTE/secondary, HR contacts."
+"A(iii), A(v), A(vi)",Raleigh County Schools Secondary Education,https://www.boe.rale.k12.wv.us/page/secondary-ed/,District routing for aggregate data and school response.
+"A(v), A(iii)",Meadow Bridge Regional School grade enrollment 2024–25,https://allk12.com/schools/west-virginia/meadow-bridge-regional-school-meadow-bridge,Secondary (NCES CCD); grade snapshot is not cohort retention.
+"A(v), A(iii)",Midland Trail High School grade enrollment 2024–25,https://schoolsinspect.com/school/midland-trail-high-hico-wv/,Secondary (NCES CCD); grade snapshot is not cohort retention.
+"A(v), A(vi)",Midland Trail High School CRDC 2023–24 secondary display,https://schoolthatfitsme.com/es/schools/wv/hico/midland-trail-high,Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative.
+"A(v), A(iii)",Oak Hill High School grade enrollment 2024–25,https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?County=Fayette%2FCounty&ID=540030000200&Search=1&State=54,Primary NCES CCD; grade snapshot is not cohort retention.
+"A(v), A(vi)",Oak Hill High School CRDC 2023–24 secondary display,https://schoolthatfitsme.com/schools/wv/oak-hill/oak-hill-high,Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative.
+"A(v), A(iii)",Independence High School grade enrollment 2024–25,https://schoolsinspect.com/school/independence-high-school-sophia-wv/,Secondary (NCES CCD); grade snapshot is not cohort retention.
+"A(v), A(vi)",Independence High School CRDC 2023–24 secondary display,https://schoolthatfitsme.com/schools/wv/sophia/independence-high-school,Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative.
+"A(v), A(iii)",Liberty High School grade enrollment 2024–25,https://schoolsinspect.com/school/liberty-high-school-glen-daniel-wv/,Secondary (NCES CCD); grade snapshot is not cohort retention.
+"A(v), A(vi)",Liberty High School CRDC 2023–24 secondary display,https://schoolthatfitsme.com/schools/wv/glen-daniel/liberty-high-school,Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative.
+"A(v), A(iii)",Shady Spring High School grade enrollment 2024–25,https://schoolsinspect.com/school/shady-spring-high-shady-spring-wv/,Secondary (NCES CCD); grade snapshot is not cohort retention.
+"A(v), A(vi)",Shady Spring High School CRDC 2023–24 secondary display,https://schoolthatfitsme.com/schools/wv/shady-spring/shady-spring-high,Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative.
+"A(v), A(iii)",Woodrow Wilson High School grade enrollment 2024–25,https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540123000991&Miles=20&Search=1&Zip=25801,Primary NCES CCD; grade snapshot is not cohort retention.
+"A(v), A(vi)",Woodrow Wilson High School CRDC 2023–24 secondary display,https://schoolthatfitsme.com/schools/wv/beckley/woodrow-wilson-high-school,Historical support staffing/advanced/dual enrollment; validate against CRDC public file before final narrative.
+"AP1–3, A(vi)",WVDE / seven schools: Personalized Education Plan (PEP),https://wvde.us/media/2418/updated-pep-requirements-10523#page=1,Existing published offering; proposed collaboration not confirmed.
+"AP1–3, A(vi)",WVDE / seven schools: additional resource,https://wvde.us/wp-content/uploads/2024/09/PEP-Checklist-9.19.24.pdf#page=2,Partner or additional program resource.
+"AP1–3, A(vi)",FIT / Fayette schools: Tourism Industries,https://tourism-industries.fitinfo.org/,Existing published offering; proposed collaboration not confirmed.
+"AP1–3, A(vi)",FIT / Fayette schools: additional resource,https://www.boe.faye.k12.wv.us/o/fit,Partner or additional program resource.
+"AP1–3, A(vi)",FIT / Fayette schools: Computer Technology,https://www.boe.faye.k12.wv.us/o/ohhs/live-feed?page_no=27,Existing published offering; proposed collaboration not confirmed.
+"AP1–3, A(vi)",FIT / Fayette schools: additional resource,https://boe.faye.k12.wv.us/o/fit/staff,Partner or additional program resource.
+"AP1–3, A(vi)",ACT / Raleigh schools: High-school CTE,https://www.wvact.net/high-school-programs,Existing published offering; proposed collaboration not confirmed.
+"AP1–3, A(vi)",ACT / Raleigh schools: additional resource,https://www.wvact.net/about,Partner or additional program resource.
+"AP1–3, A(vi)","ACT / Raleigh schools: Coding, AI and Game Design",https://www.wvact.net/coding-app-and-game-design,Existing published offering; proposed collaboration not confirmed.
+"AP1–3, A(vi)",ACT / Raleigh schools: additional resource,https://www.wvact.net/about,Partner or additional program resource.
+"AP1–3, A(vi)",Raleigh County Schools: 1:1 technology,https://www.boe.rale.k12.wv.us/,Existing published offering; proposed collaboration not confirmed.
+"AP1–3, A(vi)",Raleigh County Schools: additional resource,https://www.boe.rale.k12.wv.us/page/secondary-ed/,Partner or additional program resource.
+"AP1–3, A(vi)",WVU Tech / WVDE: Governor’s Computer Science Institute,https://www.wvutech.edu/news/2025/10/29/wvu-tech-to-host-governor-s-computer-science-institute-for-next-three-years,Existing published offering; proposed collaboration not confirmed.
+"AP1–3, A(vi)",WVU Tech / WVDE: additional resource,https://www.wvutech.edu/directory/engineering/compsci,Partner or additional program resource.
+"AP1–3, A(vi)",WVU Tech Admissions: Early Enrollment,https://admissions.wvutech.edu/apply/type/early,Existing published offering; proposed collaboration not confirmed.
+"AP1–3, A(vi)",WVU Tech Admissions: additional resource,https://www.wvutech.edu/,Partner or additional program resource.
+"AP1–3, A(vi)",WVU Tech Career Services: Career development,https://careerservices.wvutech.edu/about-us,Existing published offering; proposed collaboration not confirmed.
+"AP1–3, A(vi)",WVU Tech Career Services: additional resource,https://careerservices.wvutech.edu/,Partner or additional program resource.
+"AP1–3, A(vi)",WVU Tech faculty / summer camps: Camp STEM and other camps,https://www.wvutech.edu/camps,Existing published offering; proposed collaboration not confirmed.
+"AP1–3, A(vi)",WVU Tech faculty / summer camps: additional resource,https://techupwardbound.wvutech.edu/summer-program,Partner or additional program resource.
+A(i),Fayette County / Families below poverty,https://hdpulse.nimhd.nih.gov/data-portal/_social/poverty/table?demo=00007&statefips=54,"ACS 2020–24 family poverty 13.6%, under-18 poverty 28.9%. SAIPE 2025 district rate 17.2%."
+A(i),Fayette County / Children under 18,"https://data.census.gov/table/ACSDT5Y2024.B17001?g=010XX00US_040XX00US54_050XX00US54019,54067,54081,54109","ACS 2020–24 family poverty 13.6%, under-18 poverty 28.9%. SAIPE 2025 district rate 17.2%."
+A(i),"Fayette County / District poverty, ages 5–17",https://www2.census.gov/programs-surveys/saipe/datasets/2025/2025-school-districts/sd25-wv.txt,"ACS 2020–24 family poverty 13.6%, under-18 poverty 28.9%. SAIPE 2025 district rate 17.2%."
+A(ii),Fayette County / QuickFacts income and education,https://www.census.gov/quickfacts/fact/table/fayettecountywestvirginia/LFE046224,"Among adults age 25 or older, 15.8% held a bachelor’s degree or higher."
+A(ii),Fayette County / ACS S1501,"https://data.census.gov/table/ACSST5Y2024.S1501?g=010XX00US_040XX00US54_050XX00US54019,54067,54081,54109","Among adults age 25 or older, 15.8% held a bachelor’s degree or higher."
+A(iii),Fayette County / ZoomWV dropout,https://zoomwv.k12.wv.us/Dashboard/dashboard/2145,Grades 7–12 annual rate 0.7%. Select the district and all students. Request individual school counts.
+A(vi),Fayette County / WVDE McKinney-Vento,https://wvde.us/sites/default/files/2025-08/24-25%20State%20Data.pdf#page=1,315 students in 2024–25. Avoid summing mobile students across districts.
+A(vi),Fayette County / County geography,https://hazardnow.com/compare-counties/west-virginia/fayette,98.01% of land area. Secondary summary. Verify with Census geography before submission.
+A(i),Raleigh County / Families below poverty,https://hdpulse.nimhd.nih.gov/data-portal/_social/poverty/table?demo=00007&statefips=54,"ACS 2020–24 family poverty 17.2%, under-18 poverty 31.8%. SAIPE 2025 district rate 23.6%."
+A(i),Raleigh County / Children under 18,"https://data.census.gov/table/ACSDT5Y2024.B17001?g=010XX00US_040XX00US54_050XX00US54019,54067,54081,54109","ACS 2020–24 family poverty 17.2%, under-18 poverty 31.8%. SAIPE 2025 district rate 23.6%."
+A(i),"Raleigh County / District poverty, ages 5–17",https://www2.census.gov/programs-surveys/saipe/datasets/2025/2025-school-districts/sd25-wv.txt,"ACS 2020–24 family poverty 17.2%, under-18 poverty 31.8%. SAIPE 2025 district rate 23.6%."
+A(ii),Raleigh County / QuickFacts income and education,https://www.census.gov/quickfacts/fact/table/raleighcountywestvirginia/COM100224,"Among adults age 25 or older, 22.5% held a bachelor’s degree or higher."
+A(ii),Raleigh County / ACS S1501,"https://data.census.gov/table/ACSST5Y2024.S1501?g=010XX00US_040XX00US54_050XX00US54019,54067,54081,54109","Among adults age 25 or older, 22.5% held a bachelor’s degree or higher."
+A(iii),Raleigh County / ZoomWV dropout,https://zoomwv.k12.wv.us/Dashboard/dashboard/2145,Grades 7–12 annual rate 0.4%. Select the district and all students. Request individual school counts.
+A(vi),Raleigh County / WVDE McKinney-Vento,https://wvde.us/sites/default/files/2025-08/24-25%20State%20Data.pdf#page=1,335 students in 2024–25. Avoid summing mobile students across districts.
+A(vi),Raleigh County / County geography,https://hazardnow.com/compare-counties/west-virginia/raleigh,93.32% of land area. Secondary summary. Verify with Census geography before submission.
+A(i),Nicholas County / Families below poverty,https://hdpulse.nimhd.nih.gov/data-portal/_social/poverty/table?demo=00007&statefips=54,"ACS 2020–24 family poverty 8.3%, under-18 poverty 16.6%. SAIPE 2025 district rate 18.4%."
+A(i),Nicholas County / Children under 18,"https://data.census.gov/table/ACSDT5Y2024.B17001?g=010XX00US_040XX00US54_050XX00US54019,54067,54081,54109","ACS 2020–24 family poverty 8.3%, under-18 poverty 16.6%. SAIPE 2025 district rate 18.4%."
+A(i),"Nicholas County / District poverty, ages 5–17",https://www2.census.gov/programs-surveys/saipe/datasets/2025/2025-school-districts/sd25-wv.txt,"ACS 2020–24 family poverty 8.3%, under-18 poverty 16.6%. SAIPE 2025 district rate 18.4%."
+A(ii),Nicholas County / QuickFacts income and education,https://www.census.gov/quickfacts/fact/table/nicholascountywestvirginia/VET605224,"Among adults age 25 or older, 23.3% held a bachelor’s degree or higher."
+A(ii),Nicholas County / ACS S1501,"https://data.census.gov/table/ACSST5Y2024.S1501?g=010XX00US_040XX00US54_050XX00US54019,54067,54081,54109","Among adults age 25 or older, 23.3% held a bachelor’s degree or higher."
+A(iii),Nicholas County / ZoomWV dropout,https://zoomwv.k12.wv.us/Dashboard/dashboard/2145,Grades 7–12 annual rate 0.5%. Select the district and all students. Request individual school counts.
+A(vi),Nicholas County / WVDE McKinney-Vento,https://wvde.us/sites/default/files/2025-08/24-25%20State%20Data.pdf#page=1,644 students in 2024–25. Avoid summing mobile students across districts.
+A(vi),Nicholas County / County geography,https://hazardnow.com/compare-counties/west-virginia/nicholas,100% of land area. Secondary summary. Verify with Census geography before submission.
+A(i),Wyoming County / Families below poverty,https://hdpulse.nimhd.nih.gov/data-portal/_social/poverty/table?demo=00007&statefips=54,"ACS 2020–24 family poverty 19.6%, under-18 poverty 21.6%. SAIPE 2025 district rate 22.8%."
+A(i),Wyoming County / Children under 18,"https://data.census.gov/table/ACSDT5Y2024.B17001?g=010XX00US_040XX00US54_050XX00US54019,54067,54081,54109","ACS 2020–24 family poverty 19.6%, under-18 poverty 21.6%. SAIPE 2025 district rate 22.8%."
+A(i),"Wyoming County / District poverty, ages 5–17",https://www2.census.gov/programs-surveys/saipe/datasets/2025/2025-school-districts/sd25-wv.txt,"ACS 2020–24 family poverty 19.6%, under-18 poverty 21.6%. SAIPE 2025 district rate 22.8%."
+A(ii),Wyoming County / QuickFacts income and education,https://www.census.gov/quickfacts/fact/table/wyomingcountywestvirginia/EDU685224,"Among adults age 25 or older, 13.1% held a bachelor’s degree or higher."
+A(ii),Wyoming County / ACS S1501,"https://data.census.gov/table/ACSST5Y2024.S1501?g=010XX00US_040XX00US54_050XX00US54019,54067,54081,54109","Among adults age 25 or older, 13.1% held a bachelor’s degree or higher."
+A(iii),Wyoming County / ZoomWV dropout,https://zoomwv.k12.wv.us/Dashboard/dashboard/2145,Grades 7–12 annual rate 0.6%. Select the district and all students. Request individual school counts.
+A(vi),Wyoming County / WVDE McKinney-Vento,https://wvde.us/sites/default/files/2025-08/24-25%20State%20Data.pdf#page=1,243 students in 2024–25. Avoid summing mobile students across districts.
+A(vi),Wyoming County / County geography,https://hazardnow.com/compare-counties/west-virginia/wyoming,100% of land area. Secondary summary. Verify with Census geography before submission.
+A(iii),Meadow Bridge Regional School (Fayette) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 94.74%. Request dropout separately.
+A(iv),Meadow Bridge Regional School (Fayette) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Class of 2025 immediate college enrollment 34.3%. Select Snapshot, county and school."
+A(v),Meadow Bridge Regional School (Fayette) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 389. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Meadow Bridge Regional School (Fayette) / Staff listing 1,https://boe.faye.k12.wv.us/o/mbhs/staff?page_no=2,"2026–27 campus enrollment 389. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Meadow Bridge Regional School (Fayette) / Staff listing 2,https://www.boe.faye.k12.wv.us/live-feed?page_no=23,"2026–27 campus enrollment 389. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2026-12-19."
+A(iii),Midland Trail High School (Fayette) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 95.6%. Request dropout separately.
+A(iv),Midland Trail High School (Fayette) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Class of 2025 immediate college enrollment 39%. Select Snapshot, county and school."
+A(v),Midland Trail High School (Fayette) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 605. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Midland Trail High School (Fayette) / Staff listing 1,https://www.boe.faye.k12.wv.us/o/mths/staff,"2026–27 campus enrollment 605. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2026-12-19."
+A(iii),Oak Hill High School (Fayette) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 90.66%. Request dropout separately.
+A(iv),Oak Hill High School (Fayette) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Class of 2025 immediate college enrollment 40.4%. Select Snapshot, county and school."
+A(v),Oak Hill High School (Fayette) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 1062. Counselors reported or identified, 3. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Oak Hill High School (Fayette) / Staff listing 1,https://www.boe.faye.k12.wv.us/o/ohhs/live-feed?page_no=16,"2026–27 campus enrollment 1062. Counselors reported or identified, 3. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Oak Hill High School (Fayette) / Staff listing 2,https://www.boe.faye.k12.wv.us/o/ohhs/staff?page_no=1,"2026–27 campus enrollment 1062. Counselors reported or identified, 3. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Oak Hill High School (Fayette) / Staff listing 3,https://www.boe.faye.k12.wv.us/o/ohhs/staff?page_no=3,"2026–27 campus enrollment 1062. Counselors reported or identified, 3. Verify high school allocation and FTE. Record date 2026-12-19."
+A(iii),Independence High School (Raleigh) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 87.22%. Request dropout separately.
+A(iv),Independence High School (Raleigh) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Class of 2025 immediate college enrollment 43.8%. Select Snapshot, county and school."
+A(v),Independence High School (Raleigh) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 520. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Independence High School (Raleigh) / Staff listing 1,https://ihs.rale.k12.wv.us/o/inh/staff,"2026–27 campus enrollment 520. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Independence High School (Raleigh) / Staff listing 2,https://ihs.rale.k12.wv.us/staff/?page_no=3,"2026–27 campus enrollment 520. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2026-12-19."
+A(iii),Liberty High School (Raleigh) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 94.06%. Request dropout separately.
+A(iv),Liberty High School (Raleigh) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Class of 2025 immediate college enrollment 40.4%. Select Snapshot, county and school."
+A(v),Liberty High School (Raleigh) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 415. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Liberty High School (Raleigh) / Staff listing 1,https://lhs.rale.k12.wv.us/o/libh/staff,"2026–27 campus enrollment 415. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Liberty High School (Raleigh) / Staff listing 2,https://lhs.rale.k12.wv.us/o/libh/staff?page_no=3,"2026–27 campus enrollment 415. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2026-12-19."
+A(iii),Shady Spring High School (Raleigh) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 96.04%. Request dropout separately.
+A(iv),Shady Spring High School (Raleigh) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Class of 2025 immediate college enrollment 52.5%. Select Snapshot, county and school."
+A(v),Shady Spring High School (Raleigh) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 751. Counselors reported or identified, 3. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Shady Spring High School (Raleigh) / Staff listing 1,https://sshs.rale.k12.wv.us/staff/?page_no=1,"2026–27 campus enrollment 751. Counselors reported or identified, 3. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Shady Spring High School (Raleigh) / Staff listing 2,https://sshs.rale.k12.wv.us/o/shsph/staff?page_no=2,"2026–27 campus enrollment 751. Counselors reported or identified, 3. Verify high school allocation and FTE. Record date 2026-12-19."
+A(iii),Woodrow Wilson High School (Raleigh) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 91%. Request dropout separately.
+A(iv),Woodrow Wilson High School (Raleigh) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Class of 2025 immediate college enrollment 50.8%. Select Snapshot, county and school."
+A(v),Woodrow Wilson High School (Raleigh) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 1309. Counselors reported or identified, 4. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Woodrow Wilson High School (Raleigh) / Staff listing 1,https://wwhs.rale.k12.wv.us/o/wwh/staff,"2026–27 campus enrollment 1309. Counselors reported or identified, 4. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Woodrow Wilson High School (Raleigh) / Staff listing 2,https://wwhs.rale.k12.wv.us/o/wwh/staff/?page_no=2,"2026–27 campus enrollment 1309. Counselors reported or identified, 4. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Woodrow Wilson High School (Raleigh) / Staff listing 3,https://wwhs.rale.k12.wv.us/o/wwh/staff?page_no=3,"2026–27 campus enrollment 1309. Counselors reported or identified, 4. Verify high school allocation and FTE. Record date 2026-12-19."
+A(v),Woodrow Wilson High School (Raleigh) / Staff listing 4,https://wwhs.rale.k12.wv.us/o/wwh/staff?page_no=5,"2026–27 campus enrollment 1309. Counselors reported or identified, 4. Verify high school allocation and FTE. Record date 2026-12-19."
+A(iii),Nicholas County High (Nicholas) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 97.73%. Request dropout separately.
+A(iv),Nicholas County High (Nicholas) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Class of 2025 immediate college enrollment 42.9%. Select Snapshot, county and school."
+A(v),Nicholas County High (Nicholas) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 627. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2027-01-01."
+A(v),Nicholas County High (Nicholas) / Staff listing 1,https://boe.nich.k12.wv.us/o/nchs/staff?page_no=2,"2026–27 campus enrollment 627. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2027-01-01."
+A(iii),Richwood High (Nicholas) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 91.86%. Request dropout separately.
+A(iv),Richwood High (Nicholas) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Class of 2025 immediate college enrollment 31.6%. Select Snapshot, county and school."
+A(v),Richwood High (Nicholas) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 273. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2027-01-01."
+A(v),Richwood High (Nicholas) / Staff listing 1,https://rhs.nich.k12.wv.us/o/rhs/staff,"2026–27 campus enrollment 273. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2027-01-01."
+A(iii),Westside High (Wyoming) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 92.62%. Request dropout separately.
+A(iv),Westside High (Wyoming) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Class of 2025 immediate college enrollment 37.0%. Select Snapshot, county and school."
+A(v),Westside High (Wyoming) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 501. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2027-01-01."
+A(v),Westside High (Wyoming) / Staff listing 1,https://boe.wyom.k12.wv.us/o/whs/staff?page_no=2,"2026–27 campus enrollment 501. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2027-01-01."
+A(iii),Wyoming County East High (Wyoming) / ZoomWV graduation,https://zoomwv.k12.wv.us/Dashboard/dashboard/2111,Class of 2025 four-year graduation rate 93.14%. Request dropout separately.
+A(iv),Wyoming County East High (Wyoming) / WVHEPC college going,https://www.wvhepc.edu/resources/data-and-publication-center/cgr/,"Class of 2025 immediate college enrollment 32.3%. Select Snapshot, county and school."
+A(v),Wyoming County East High (Wyoming) / ZoomWV enrollment,https://zoomwv.k12.wv.us/Dashboard/dashboard/2056,"2026–27 campus enrollment 409. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2027-01-01."
+A(v),Wyoming County East High (Wyoming) / Staff listing 1,https://mms.wyom.k12.wv.us/o/mms/staff/?page_no=29,"2026–27 campus enrollment 409. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2027-01-01."

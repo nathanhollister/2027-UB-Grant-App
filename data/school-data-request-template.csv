@@ -1,22 +1,45 @@
-"County","School","School year","School enrollment","Dropout count","Dropout denominator","Dropout rate","Counselor FTE","Students per counselor","Graduating class size","Immediate postsecondary enrollments","College-going rate","Chronic absentee count","Chronic absentee denominator","Math proficiency rate","ELA proficiency rate","Advanced course access / gaps","Other barriers / existing services","Source URL or document","Validated by / date","Status"
-"Fayette","Meadow Bridge High School","2023-24",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Fayette","Meadow Bridge High School","2024-25",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Fayette","Meadow Bridge High School","2025-26",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Fayette","Midland Trail High School","2023-24",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Fayette","Midland Trail High School","2024-25",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Fayette","Midland Trail High School","2025-26",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Fayette","Oak Hill High School","2023-24",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Fayette","Oak Hill High School","2024-25",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Fayette","Oak Hill High School","2025-26",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Independence High School","2023-24",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Independence High School","2024-25",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Independence High School","2025-26",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Liberty High School","2023-24",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Liberty High School","2024-25",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Liberty High School","2025-26",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Shady Spring High School","2023-24",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Shady Spring High School","2024-25",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Shady Spring High School","2025-26",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Woodrow Wilson High School","2023-24",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Woodrow Wilson High School","2024-25",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
-"Raleigh","Woodrow Wilson High School","2025-26",,,,,,,,,,,,,,,,,,"Awaiting verified school data"
+﻿County,School,School year,School enrollment,Dropout count,Dropout denominator,Dropout rate,Counselor FTE,Students per counselor,Graduating class size,Immediate postsecondary enrollments,College-going rate,Chronic absentee count,Chronic absentee denominator,Math proficiency rate,ELA proficiency rate,Advanced course access / gaps,Other barriers / existing services,Source URL or document,Validated by / date,Status,Scope
+Fayette,Meadow Bridge Regional School,2022-23,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Fayette,Meadow Bridge Regional School,2023-24,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Fayette,Meadow Bridge Regional School,2024-25,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Fayette,Meadow Bridge Regional School,2025-26,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Fayette,Midland Trail High School,2022-23,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Fayette,Midland Trail High School,2023-24,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Fayette,Midland Trail High School,2024-25,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Fayette,Midland Trail High School,2025-26,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Fayette,Oak Hill High School,2022-23,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Fayette,Oak Hill High School,2023-24,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Fayette,Oak Hill High School,2024-25,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Fayette,Oak Hill High School,2025-26,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Independence High School,2022-23,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Independence High School,2023-24,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Independence High School,2024-25,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Independence High School,2025-26,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Liberty High School,2022-23,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Liberty High School,2023-24,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Liberty High School,2024-25,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Liberty High School,2025-26,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Shady Spring High School,2022-23,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Shady Spring High School,2023-24,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Shady Spring High School,2024-25,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Shady Spring High School,2025-26,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Woodrow Wilson High School,2022-23,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Woodrow Wilson High School,2023-24,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Woodrow Wilson High School,2024-25,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Raleigh,Woodrow Wilson High School,2025-26,,,,,,,,,,,,,,,,,,Awaiting verified school data,Current
+Nicholas,Nicholas County High,2022-23,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Nicholas,Nicholas County High,2023-24,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Nicholas,Nicholas County High,2024-25,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Nicholas,Nicholas County High,2025-26,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Nicholas,Richwood High,2022-23,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Nicholas,Richwood High,2023-24,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Nicholas,Richwood High,2024-25,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Nicholas,Richwood High,2025-26,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Wyoming,Westside High,2022-23,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Wyoming,Westside High,2023-24,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Wyoming,Westside High,2024-25,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Wyoming,Westside High,2025-26,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Wyoming,Wyoming County East High,2022-23,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Wyoming,Wyoming County East High,2023-24,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Wyoming,Wyoming County East High,2024-25,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed
+Wyoming,Wyoming County East High,2025-26,,,,,,,,,,,,,,,,,,Awaiting verified school data,Proposed

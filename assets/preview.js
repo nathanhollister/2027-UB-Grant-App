@@ -57,10 +57,14 @@ function makeTable(title, headings, rows) {
           const url = new URL(raw);
           const link = document.createElement('a');
           link.href = url.href;
-          link.target = '_blank';
-          link.rel = 'noopener noreferrer';
-          link.setAttribute('aria-describedby', 'new-tab-note');
-          link.textContent = url.hostname.replace(/^www\./, '');
+          const internal = url.origin === location.origin && url.pathname.startsWith(new URL('.', location.href).pathname) && url.pathname.endsWith('.html');
+          if (!internal) {
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.setAttribute('aria-describedby', 'new-tab-note');
+          }
+          const label = internal ? 'Source catalog' : url.hostname.replace(/^www\./, '');
+          link.textContent = label + (urls.length > 1 ? ' ' + (j + 1) : '');
           link.title = raw;
           link.setAttribute('aria-label', 'Source: ' + raw);
           cell.append(link);

@@ -1,4 +1,6 @@
-"Geography","Grades","2021–22 percent","2022–23 percent","2023–24 percent","2024–25 percent","Source URL","Accessed","Notes"
-"West Virginia","7–12","1","0.8","0.7","0.6","https://zoomwv.k12.wv.us/Dashboard/dashboard/2145","2026-12-19","Annual state/county rates, not school rates. Percent units: 0.6 means 0.6%."
-"Fayette County","7–12","1.1","0.9","0.9","0.7","https://zoomwv.k12.wv.us/Dashboard/dashboard/2145","2026-12-19","Annual state/county rates, not school rates. Percent units: 0.6 means 0.6%."
-"Raleigh County","7–12","1.3","1.3","1.1","0.4","https://zoomwv.k12.wv.us/Dashboard/dashboard/2145","2026-12-19","Annual state/county rates, not school rates. Percent units: 0.6 means 0.6%."
+﻿Geography,Grades,2021–22 percent,2022–23 percent,2023–24 percent,2024–25 percent,Source URL,Accessed,Notes,Low SES 2024–25 % (verify definition),Special education 2024–25 % (verify definition)
+West Virginia,7–12,1,0.8,0.7,0.6,https://zoomwv.k12.wv.us/Dashboard/dashboard/2145,2027-01-01,Select a single district in ZoomWV. Confirm subgroup definitions. These are district or state figures.,3.1,2.5
+Fayette County,7–12,1.1,0.9,0.9,0.7,https://zoomwv.k12.wv.us/Dashboard/dashboard/2145,2027-01-01,Select a single district in ZoomWV. Confirm subgroup definitions. These are district or state figures.,3,1.7
+Raleigh County,7–12,1.3,1.3,1.1,0.4,https://zoomwv.k12.wv.us/Dashboard/dashboard/2145,2027-01-01,Select a single district in ZoomWV. Confirm subgroup definitions. These are district or state figures.,2.5,2.1
+Nicholas County,7–12,0.6,0.4,0.7,0.5,https://zoomwv.k12.wv.us/Dashboard/dashboard/2145,2027-01-01,Select a single district in ZoomWV. Confirm subgroup definitions. These are district or state figures.,3.5,1.4
+Wyoming County,7–12,1.7,1.9,0.9,0.6,https://zoomwv.k12.wv.us/Dashboard/dashboard/2145,2027-01-01,Select a single district in ZoomWV. Confirm subgroup definitions. These are district or state figures.,4.4,4.9

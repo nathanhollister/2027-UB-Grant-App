@@ -29,6 +29,20 @@ function parseCSV(text) {
   return rows;
 }
 
+// Census links are citations. Open the corresponding local source table first.
+// Keep the original URLs unchanged in CSV downloads.
+function censusTopic(url, file, row) {
+  if (url.hostname !== 'census.gov' && !url.hostname.endsWith('.census.gov')) return '';
+  const path = url.pathname;
+  if (path.includes('/saipe/')) return 'districts';
+  if (path.includes('B17001')) return 'children';
+  if (path.includes('B19113') || path.includes('S1702')) return 'family';
+  if (path.includes('S1501')) return 'education';
+  if (path.includes('/quickfacts/')) return file === 'source-register.csv' && row[0] === 'A(ii)' ? 'education' : 'households';
+  if (path.includes('/geography/') || path.includes('/geo/')) return 'rural';
+  return 'main';
+}
+
 function makeTable(title, headings, rows) {
   const table = document.createElement('table');
   const caption = table.createCaption();
@@ -56,17 +70,18 @@ function makeTable(title, headings, rows) {
           if (j) cell.append(document.createTextNode(' · '));
           const url = new URL(raw);
           const link = document.createElement('a');
-          link.href = url.href;
+          const topic = censusTopic(url, select.value, values);
+          link.href = topic ? 'census.html#' + topic : url.href;
           const internal = url.origin === location.origin && url.pathname.startsWith(new URL('.', location.href).pathname) && url.pathname.endsWith('.html');
           if (!internal) {
             link.target = '_blank';
             link.rel = 'noopener noreferrer';
             link.setAttribute('aria-describedby', 'new-tab-note');
           }
-          const label = internal ? 'Source catalog' : url.hostname.replace(/^www\./, '');
+          const label = topic ? 'Census tables ↗' : internal ? 'Source catalog' : url.hostname.replace(/^www\./, '');
           link.textContent = label + (urls.length > 1 ? ' ' + (j + 1) : '');
-          link.title = raw;
-          link.setAttribute('aria-label', 'Source: ' + raw);
+          link.title = topic ? 'View the figures and original citation on this site' : raw;
+          link.setAttribute('aria-label', topic ? 'Census tables and citation for ' + headings[i] : 'Source: ' + raw);
           cell.append(link);
         });
       } else {

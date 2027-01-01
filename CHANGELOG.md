@@ -6,6 +6,12 @@ Dates below refer to publication. Each table identifies the year covered by its 
 
 ## 2027-01-01
 
+### Census source access
+
+- Added [Census tables](https://nathanhollister.github.io/2027-UB-Grant-App/census.html) that load on the grant site, with CSV downloads, table IDs and copyable original citations.
+- Updated Census references on the dashboard, overview, Needs data, source catalog and table previews. Source links open in a new tab. The original citations remain in the downloadable workbook and CSV files.
+- Checked 55 West Virginia district records in each of the 2024 and 2025 Census SAIPE files. Added [2024 TXT](data/sd24-wv.txt) and [2025 TXT](data/sd25-wv.txt) copies and links to Federal Reserve and NIH tables for independent checks.
+
 ### School comparison
 
 - Added a [school comparison](https://nathanhollister.github.io/2027-UB-Grant-App/schools.html) for 2024–25. One county filter controls attendance, enrollment and outcomes. The state benchmark stays visible. Changing counties preserves the table in view, including the final table on taller screens.

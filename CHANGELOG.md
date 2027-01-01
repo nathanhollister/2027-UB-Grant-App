@@ -1,0 +1,42 @@
+# WVU Tech Upward Bound grant site change log
+
+[Dashboard](https://nathanhollister.github.io/2027-UB-Grant-App/) · [Needs data](https://nathanhollister.github.io/2027-UB-Grant-App/data.html) · [Source catalog](https://nathanhollister.github.io/2027-UB-Grant-App/sources.html) · [Commit history](https://github.com/nathanhollister/2027-UB-Grant-App/commits/main/)
+
+Dates below refer to publication. Each table identifies the year covered by its figures. The most recent changes appear first.
+
+## 2027-01-01
+
+- Separated the short dashboard from the detailed grant overview. Added the program logo and direct links to the evidence workbook, school comparison, sources and funding scenarios.
+- Added Nicholas and Wyoming as proposed counties alongside Fayette and Raleigh. Expanded the master workbook and source catalog to cover 11 schools. The four additional schools remain proposals.
+- Checked campus enrollment for 2026–27, four-year graduation for 2025 and college-going rates for 2024 and 2025. Added district poverty estimates for 2025 and four years of county dropout rates. Kept annual dropout separate from four-year graduation.
+- Corrected Midland Trail’s historical staffing entry to 2.0 counselor FTE for the entire campus in 2023–24. The current high-school allocation still needs confirmation.
+- Kept the annual award of $469,088 for 90 participants separate from spending that includes carryforward. Added maximum request scenarios for 130 and 140 participants.
+- Distinguished the proposed January 22 routing target from the February 1 federal deadline. The countdown uses Eastern time.
+- Labeled the two-county workbook as an archive and updated table previews and downloads to use the same data revision.
+
+[Review the January 1 changes](https://github.com/nathanhollister/2027-UB-Grant-App/compare/930fe7b91cc2d402ce80bb64d616b5c61e649fb0...ec2e0683401e2e7efc75ec729d385e504536defd)
+
+## 2026-12-29
+
+- Added an in-browser table viewer. Source links and file previews open in a separate tab. Site navigation stays in the current tab.
+
+[Review the table viewer update](https://github.com/nathanhollister/2027-UB-Grant-App/commit/930fe7b91cc2d402ce80bb64d616b5c61e649fb0)
+
+## 2026-12-22
+
+- Added Statcounter analytics and a footer link to its privacy information.
+
+[Review the analytics changes](https://github.com/nathanhollister/2027-UB-Grant-App/compare/949ebd7cdba51c0e1f6a4cf992b85cde15a18cf9...513fe4789df076cbe174c38f73d7fc8e22c71335)
+
+## 2026-12-20
+
+- Separated budget planning from the grant overview. Added the scoring criteria, milestones, needs evidence, downloadable tables, master workbook and searchable source catalog for Fayette and Raleigh.
+
+[Review the evidence and navigation changes](https://github.com/nathanhollister/2027-UB-Grant-App/compare/dfe8fe6231b650717cd0d613c80f5b21c76da83e...949ebd7cdba51c0e1f6a4cf992b85cde15a18cf9)
+
+## 2026-12-17 to 2026-12-18
+
+- Published the absolute priorities brief and linked program references. Added the funding calculator and corrected the baseline to 90 participants and the annual award without carryforward.
+
+[Initial priorities brief](https://github.com/nathanhollister/2027-UB-Grant-App/commit/bcda0cb199c01302d2f9440b648d9800679db51d) · [Review the initial planning updates](https://github.com/nathanhollister/2027-UB-Grant-App/compare/bcda0cb199c01302d2f9440b648d9800679db51d...dfe8fe6231b650717cd0d613c80f5b21c76da83e)
+

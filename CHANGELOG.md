@@ -6,6 +6,12 @@ Dates below refer to publication. Each table identifies the year covered by its 
 
 ## 2027-01-01
 
+### Source link review
+
+- Checked 128 distinct non-Census destinations, including links in published downloads. 78 returned a usable page, file or interactive application on the initial check. 48 needed a local alternative, including 21 that returned a browser check. The remaining 2 received replacement links or an archived record.
+- Replaced the missing Nicholas attendance page with the district department directory. Replaced the unavailable FIT tourism page with the school office and flagged program details for confirmation. Updated the same two links in the master evidence workbook, preserving all figures and formulas. Added school-level directory notes, a federal CRDC download and alternate references for campus programs.
+- Added [local evidence and alternate links](source-access.html), including 2024–25 enrollment alongside current NCES profiles. Source links in tables and previews open separately. Some publishers restrict automated access. A successful response does not confirm every interactive report or independently validate the underlying figures.
+
 ### Census source access
 
 - Added [Census tables](https://nathanhollister.github.io/2027-UB-Grant-App/census.html) that load on the grant site, with CSV downloads, table IDs and copyable original citations.

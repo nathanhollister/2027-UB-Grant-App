@@ -1,5 +1,58 @@
 'use strict';
 
+// Keep the original citation in each download and offer the local record in the preview.
+const accessLinks = {
+  "admissions.wvutech.edu/apply/type/early": "source-access.html#ref-1",
+  "allk12.com/schools/west-virginia/meadow-bridge-regional-school-meadow-bridge": "source-access.html#school-540030001614",
+  "apcentral.collegeboard.org/media/pdf/school-report-of-ap-exams-grades-11-and-12-2026.pdf": "source-access.html#ref-3",
+  "boe.faye.k12.wv.us/o/fit/staff": "source-access.html#ref-4",
+  "boe.faye.k12.wv.us/o/mbhs/staff?page_no=2": "source-access.html#staff-540030001614",
+  "boe.faye.k12.wv.us/staff/": "source-access.html#ref-6",
+  "boe.nich.k12.wv.us/o/nchs/staff?page_no=2": "source-access.html#staff-540102000843",
+  "boe.wyom.k12.wv.us/o/whs/staff?page_no=2": "source-access.html#staff-540165001085",
+  "boe.wyom.k12.wv.us/staff?page_no=2": "source-access.html#ref-11",
+  "careerservices.wvutech.edu/": "source-access.html#ref-12",
+  "careerservices.wvutech.edu/about-us": "source-access.html#ref-13",
+  "ihs.rale.k12.wv.us/o/inh/staff": "source-access.html#staff-540123000958",
+  "ihs.rale.k12.wv.us/staff/?page_no=3": "source-access.html#staff-540123000958",
+  "lhs.rale.k12.wv.us/o/libh/staff": "source-access.html#staff-540123000961",
+  "lhs.rale.k12.wv.us/o/libh/staff?page_no=3": "source-access.html#staff-540123000961",
+  "osp.research.wvu.edu/pre-award/proposal-preparation": "source-access.html#ref-73",
+  "rhs.nich.k12.wv.us/o/rhs/staff": "source-access.html#staff-540102000847",
+  "schoolthatfitsme.com/schools/wv/beckley/woodrow-wilson-high-school": "source-access.html#crdc-540123000991",
+  "schoolthatfitsme.com/schools/wv/clear-fork/westside-high-school": "source-access.html#crdc-540165001085",
+  "schoolthatfitsme.com/schools/wv/craigsville/richwood-high-school": "source-access.html#crdc-540102000847",
+  "schoolthatfitsme.com/schools/wv/glen-daniel/liberty-high-school": "source-access.html#crdc-540123000961",
+  "schoolthatfitsme.com/schools/wv/hico/midland-trail-high": "source-access.html#crdc-540030000191",
+  "schoolthatfitsme.com/schools/wv/new-richmond/wyoming-county-east-high-school": "source-access.html#crdc-540165001028",
+  "schoolthatfitsme.com/schools/wv/oak-hill/oak-hill-high": "source-access.html#crdc-540030000200",
+  "schoolthatfitsme.com/schools/wv/shady-spring/shady-spring-high": "source-access.html#crdc-540123000980",
+  "schoolthatfitsme.com/schools/wv/sophia/independence-high-school": "source-access.html#crdc-540123000958",
+  "schoolthatfitsme.com/schools/wv/summersville/nicholas-county-high-school": "source-access.html#crdc-540102000843",
+  "sshs.rale.k12.wv.us/o/shsph/staff?page_no=2": "source-access.html#staff-540123000980",
+  "sshs.rale.k12.wv.us/staff/?page_no=1": "source-access.html#staff-540123000980",
+  "techupwardbound.wvutech.edu/summer-program": "source-access.html#ref-103",
+  "wehs.wyom.k12.wv.us/staff/": "source-access.html#staff-540165001028",
+  "wvpolicy.org/wp-content/uploads/2026/11/2026-WV-KC-Data-Book-Final.pdf": "source-access.html#ref-127",
+  "wwhs.rale.k12.wv.us/o/wwh/staff": "source-access.html#staff-540123000991",
+  "wwhs.rale.k12.wv.us/o/wwh/staff/?page_no=2": "source-access.html#staff-540123000991",
+  "wwhs.rale.k12.wv.us/o/wwh/staff?page_no=3": "source-access.html#staff-540123000991",
+  "wwhs.rale.k12.wv.us/o/wwh/staff?page_no=5": "source-access.html#staff-540123000991",
+  "www.boe.faye.k12.wv.us/o/mths/staff": "source-access.html#staff-540030000191",
+  "www.boe.faye.k12.wv.us/o/ohhs/staff?page_no=1": "source-access.html#staff-540030000200",
+  "www.boe.faye.k12.wv.us/o/ohhs/staff?page_no=3": "source-access.html#staff-540030000200",
+  "www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2023-24-school-year": "source-access.html#crdc",
+  "www.wvutech.edu/": "source-access.html#ref-195",
+  "www.wvutech.edu/camps": "source-access.html#ref-196",
+  "www.wvutech.edu/directory/engineering/compsci": "source-access.html#ref-197",
+  "www.wvutech.edu/news/2025/10/29/wvu-tech-to-host-governor-s-computer-science-institute-for-next-three-years": "source-access.html#ref-198"
+};
+function sourceAccess(url) {
+  const key = url.host + url.pathname + url.search;
+  return accessLinks[key + url.hash] || accessLinks[key] || '';
+}
+
+
 // Preserve commas, doubled quotes, line breaks and empty cells, including trailing ones.
 function parseCSV(text) {
   const rows = [];
@@ -82,6 +135,13 @@ function makeTable(title, headings, rows) {
           link.textContent = label + (urls.length > 1 ? ' ' + (j + 1) : '');
           link.title = topic ? 'View the figures and original citation on this site' : raw;
           link.setAttribute('aria-label', topic ? 'Census tables and citation for ' + headings[i] : 'Source: ' + raw);
+          const alternate = sourceAccess(url);
+          if (alternate) {
+            link.href = alternate;
+            link.textContent = 'Local record ↗' + (urls.length > 1 ? ' ' + (j + 1) : '');
+            link.title = 'View the local entry and original source';
+            link.setAttribute('aria-label', 'Local record and source for ' + headings[i] + ' (' + url.hostname + ')');
+          }
           cell.append(link);
         });
       } else {

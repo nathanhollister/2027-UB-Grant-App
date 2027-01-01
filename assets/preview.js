@@ -95,7 +95,7 @@ async function showFile() {
   const name = valid.get(file), version = ++loadVersion;
   document.title = name + ' | WVU Tech Upward Bound';
   document.getElementById('table-title').textContent = name;
-  save.href = 'data/' + file + '?v=20270101-18c59c5';
+  save.href = 'data/' + file + '?v=20270101-school1';
   save.download = file;
   fallback.hidden = true;
   view.hidden = true;

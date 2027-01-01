@@ -1,10 +1,11 @@
 .topbar,.home,.evidence,.notice{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .topbar{background:#002855;color:white;border-top:5px solid #eaaa00;position:relative;z-index:3}
 .topbar>div,.home main{width:min(1120px,92%);margin:auto}
-.topbar>div,.topbar>div>div,.topbar .word{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 20px}
+.topbar>div,.topbar>div>div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 20px}
 .topbar a{color:#fff;text-decoration:none;font-size:14px;font-weight:600;line-height:1.45;padding:20px 0;border-bottom:3px solid transparent}
-.topbar .word{gap:13px;font-size:15px}
-.topbar .word b{font-size:18px;letter-spacing:.035em;color:#ffcb34;border-right:1px solid #768ca4;padding-right:13px}
+.topbar .brand{display:block;width:204px;max-width:100%;padding:9px 0;border:0}
+.topbar .brand img{display:block;width:100%;height:auto}
+.topbar a:focus-visible{outline:3px solid #ffce41;outline-offset:2px}
 .topbar a[aria-current],.topbar a:hover{color:#ffce41;border-color:#ffce41}
 .home{margin:0;background:#f2f5f9;color:#002855;line-height:1.45;font-variant-numeric:tabular-nums}
 .home *{box-sizing:border-box}
@@ -60,6 +61,6 @@
 .presets{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 20px}
 .presets button{color:white;background:#002855;border:0;border-radius:7px;padding:12px;cursor:pointer;font-weight:bold}
 .presets button:hover{color:#002855;background:#ffcb34}
-@media(max-width:1020px){.topbar>div{display:block}.topbar a{padding:7px 0}.topbar .word{justify-content:flex-start;padding:11px 0}.topbar>div>div{justify-content:flex-start}.shortcuts{grid-template-columns:repeat(2,1fr)}.pair section{padding:19px}.scenarios b{font-size:18px}}
+@media(max-width:1020px){.topbar>div{display:block}.topbar a{padding:7px 0}.topbar .brand{width:180px;padding:8px 0}.topbar>div>div{justify-content:flex-start}.shortcuts{grid-template-columns:repeat(2,1fr)}.pair section{padding:19px}.scenarios b{font-size:18px}}
 @media(max-width:780px){.pair{grid-template-columns:1fr}.home header{align-items:flex-start;flex-direction:column;padding:21px 0}.deadline strong{font-size:20px}.home h2{font-size:22px}.evidence section{padding:16px}.topbar>div>div{gap:0 14px}.topbar a{font-size:13px}.home .shortcuts a{padding:13px}.shortcuts b{font-size:14px}.scenarios a{padding:11px}.home section footer{font-size:12px}.home .heading{flex-wrap:wrap}}
 @media print{.topbar,.presets,.jump{display:none}.evidence table{min-width:0;font-size:10px}.evidence th,.evidence td{padding:4px}.evidence .scroll{overflow:visible}.pair section{break-inside:avoid}}

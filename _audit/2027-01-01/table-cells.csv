@@ -1,0 +1,1187 @@
+﻿Site,Live page,Table,Data row,Column,Record (restored names where needed),Column heading,Published content or excerpt,Comparison value,Basis,Disposition
+WVU Tech,budget.html,1,1,2,Personnel and fringe,FY25 revised,"$263,616.00",263616,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,1,3,Personnel and fringe,FY26 projected,"$276,309.95",276309.95,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,2,2,Staff travel,FY25 revised,"$19,887.00",19887,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,2,3,Staff travel,FY26 projected,"$5,851.78",5851.78,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,3,2,Supplies,FY25 revised,"$41,262.00",41262,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,3,3,Supplies,FY26 projected,"$15,120.00",15120,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,4,2,Other expenses,FY25 revised,"$9,650.00",9650,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,4,3,Other expenses,FY26 projected,"$12,690.00",12690,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,5,2,Detailed operating subtotal,FY25 revised,"$334,415.00",334415,Program comparison and reconciliation arithmetic,calculated
+WVU Tech,budget.html,1,5,3,Detailed operating subtotal,FY26 projected,"$309,971.73",309971.73,Program comparison and reconciliation arithmetic,calculated
+WVU Tech,budget.html,1,6,2,MTDC reconciliation difference,FY25 revised,$0.00,0,Program comparison and reconciliation arithmetic,calculated
+WVU Tech,budget.html,1,6,3,MTDC reconciliation difference,FY26 projected,"$4,055.00",4055.00,Program comparison and reconciliation arithmetic,calculated
+WVU Tech,budget.html,1,7,2,Reported MTDC,FY25 revised,"$334,415.00",334415,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,7,3,Reported MTDC,FY26 projected,"$314,026.73",314026.73,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,8,2,Reported indirect costs,FY25 revised,"$26,754.00",26754,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,8,3,Reported indirect costs,FY26 projected,"$25,123.00",25123,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,9,2,Detailed training stipends,FY25 revised,"$108,117.00",108117,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,9,3,Detailed training stipends,FY26 projected,"$143,449.00",143449,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,10,2,Training stipends reconciliation difference,FY25 revised,$0.00,0,Program comparison and reconciliation arithmetic,calculated
+WVU Tech,budget.html,1,10,3,Training stipends reconciliation difference,FY26 projected,"$8,340.00",8340,Program comparison and reconciliation arithmetic,calculated
+WVU Tech,budget.html,1,11,2,Reported training stipends,FY25 revised,"$108,117.00",108117,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,11,3,Reported training stipends,FY26 projected,"$151,789.00",151789,Program comparison and reconciliation arithmetic,program
+WVU Tech,budget.html,1,12,2,Reported total project cost,FY25 revised,"$469,286.00",469286,Program comparison and reconciliation arithmetic,calculated
+WVU Tech,budget.html,1,12,3,Reported total project cost,FY26 projected,"$490,938.73",490938.73,Program comparison and reconciliation arithmetic,calculated
+WVU Tech,census.html,1,1,2,Fayette,Median family income,"$68,726",68726,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,1,3,Fayette,Families in poverty,"1,405",1405,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,1,4,Fayette,Family poverty rate,13.6%,13.6,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,2,2,Raleigh,Median family income,"$67,210",67210,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,2,3,Raleigh,Families in poverty,"3,257",3257,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,2,4,Raleigh,Family poverty rate,17.2%,17.2,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,3,2,Nicholas,Median family income,"$76,777",76777,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,3,3,Nicholas,Families in poverty,510,510,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,3,4,Nicholas,Family poverty rate,8.3%,8.3,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,4,2,Wyoming,Median family income,"$56,547",56547,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,4,3,Wyoming,Families in poverty,"1,124",1124,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,4,4,Wyoming,Family poverty rate,19.6%,19.6,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,5,2,West Virginia,Median family income,"$77,710",77710,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,5,4,West Virginia,Family poverty rate,12.0%,12.0,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,6,2,United States,Median family income,"$99,999",99999,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,1,6,4,United States,Family poverty rate,8.8%,8.8,"ACS B19113, B19013, B17010",primary
+WVU Tech,census.html,2,1,2,Fayette,Median family income,"$68,726 ± $5,983","68726, 5983",ACS B19113 estimate and margin,primary
+WVU Tech,census.html,2,1,3,Fayette,Family poverty,13.6% ± 2.6,"13.6, 2.6",ACS B17010 rate and local S1702 margin,local
+WVU Tech,census.html,2,1,4,Fayette,Poverty among families with related children under 18,24.1% ± 5.4,"24.1, 5.4",S1702 figures in family-income-poverty CSV,local
+WVU Tech,census.html,2,2,2,Raleigh,Median family income,"$67,210 ± $5,354","67210, 5354",ACS B19113 estimate and margin,primary
+WVU Tech,census.html,2,2,3,Raleigh,Family poverty,17.2% ± 2.8,"17.2, 2.8",ACS B17010 rate and local S1702 margin,local
+WVU Tech,census.html,2,2,4,Raleigh,Poverty among families with related children under 18,27.8% ± 5.2,"27.8, 5.2",S1702 figures in family-income-poverty CSV,local
+WVU Tech,census.html,2,3,2,West Virginia,Median family income,"$77,710 ± $1,020","77710, 1020",ACS B19113 estimate and margin,primary
+WVU Tech,census.html,2,3,3,West Virginia,Family poverty,12.0% ± 0.4,"12.0, 0.4",ACS B17010 rate and local S1702 margin,local
+WVU Tech,census.html,2,3,4,West Virginia,Poverty among families with related children under 18,19.1% ± 0.8,"19.1, 0.8",S1702 figures in family-income-poverty CSV,local
+WVU Tech,census.html,2,4,2,United States,Median family income,"$99,999 ± $277","99999, 277",ACS B19113 estimate and margin,primary
+WVU Tech,census.html,2,4,3,United States,Family poverty,8.8% ± 0.1,"8.8, 0.1",ACS B17010 rate and local S1702 margin,local
+WVU Tech,census.html,2,4,4,United States,Poverty among families with related children under 18,13.4% ± 0.1,"13.4, 0.1",S1702 figures in family-income-poverty CSV,local
+WVU Tech,census.html,3,1,2,Fayette,High school or higher,86.9%,86.9,ACS B15003,primary
+WVU Tech,census.html,3,1,3,Fayette,Below high school,13.1%,13.1,ACS B15003,primary
+WVU Tech,census.html,3,1,4,Fayette,Bachelor’s or higher,15.8%,15.8,ACS B15003,primary
+WVU Tech,census.html,3,2,2,Raleigh,High school or higher,85.9%,85.9,ACS B15003,primary
+WVU Tech,census.html,3,2,3,Raleigh,Below high school,14.1%,14.1,ACS B15003,primary
+WVU Tech,census.html,3,2,4,Raleigh,Bachelor’s or higher,22.5%,22.5,ACS B15003,primary
+WVU Tech,census.html,3,3,2,Nicholas,High school or higher,90.3%,90.3,ACS B15003,primary
+WVU Tech,census.html,3,3,3,Nicholas,Below high school,9.7%,9.7,ACS B15003,primary
+WVU Tech,census.html,3,3,4,Nicholas,Bachelor’s or higher,23.3%,23.3,ACS B15003,primary
+WVU Tech,census.html,3,4,2,Wyoming,High school or higher,77.9%,77.9,ACS B15003,primary
+WVU Tech,census.html,3,4,3,Wyoming,Below high school,22.1%,22.1,ACS B15003,primary
+WVU Tech,census.html,3,4,4,Wyoming,Bachelor’s or higher,13.1%,13.1,ACS B15003,primary
+WVU Tech,census.html,3,5,2,West Virginia,High school or higher,89.3%,89.3,ACS B15003,primary
+WVU Tech,census.html,3,5,3,West Virginia,Below high school,10.7%,10.7,ACS B15003,primary
+WVU Tech,census.html,3,5,4,West Virginia,Bachelor’s or higher,24.1%,24.1,ACS B15003,primary
+WVU Tech,census.html,3,6,2,United States,High school or higher,89.6%,89.6,ACS B15003,primary
+WVU Tech,census.html,3,6,3,United States,Below high school,10.4%,10.4,ACS B15003,primary
+WVU Tech,census.html,3,6,4,United States,Bachelor’s or higher,35.7%,35.7,ACS B15003,primary
+WVU Tech,census.html,4,1,2,Fayette,In poverty,"2,329",2329,ACS B17001,primary
+WVU Tech,census.html,4,1,3,Fayette,Known poverty status,"8,058",8058,ACS B17001,primary
+WVU Tech,census.html,4,1,4,Fayette,Poverty rate,28.9%,28.9,ACS B17001,primary
+WVU Tech,census.html,4,2,2,Raleigh,In poverty,"4,746",4746,ACS B17001,primary
+WVU Tech,census.html,4,2,3,Raleigh,Known poverty status,"14,939",14939,ACS B17001,primary
+WVU Tech,census.html,4,2,4,Raleigh,Poverty rate,31.8%,31.8,ACS B17001,primary
+WVU Tech,census.html,4,3,2,Nicholas,In poverty,832,832,ACS B17001,primary
+WVU Tech,census.html,4,3,3,Nicholas,Known poverty status,"5,014",5014,ACS B17001,primary
+WVU Tech,census.html,4,3,4,Nicholas,Poverty rate,16.6%,16.6,ACS B17001,primary
+WVU Tech,census.html,4,4,2,Wyoming,In poverty,891,891,ACS B17001,primary
+WVU Tech,census.html,4,4,3,Wyoming,Known poverty status,"4,125",4125,ACS B17001,primary
+WVU Tech,census.html,4,4,4,Wyoming,Poverty rate,21.6%,21.6,ACS B17001,primary
+WVU Tech,census.html,4,5,2,Four counties,In poverty,"8,798",8798,ACS B17001,primary
+WVU Tech,census.html,4,5,3,Four counties,Known poverty status,"32,136",32136,ACS B17001,primary
+WVU Tech,census.html,4,5,4,Four counties,Poverty rate,27.4%,27.4,ACS B17001,primary
+WVU Tech,census.html,4,6,4,West Virginia,Poverty rate,21.5%,21.5,ACS B17001,primary
+WVU Tech,census.html,4,7,4,United States,Poverty rate,16.1%,16.1,ACS B17001,primary
+WVU Tech,census.html,5,1,2,Fayette,2025 in poverty / total,"1,002 / 5,809","1002, 5809",Census SAIPE 2025,primary
+WVU Tech,census.html,5,1,3,Fayette,2025 rate,17.2%,17.2,Census SAIPE 2025,primary
+WVU Tech,census.html,5,1,4,Fayette,2024 in poverty / total,"1,702 / 5,977","1702, 5977",Census SAIPE 2024,primary
+WVU Tech,census.html,5,1,5,Fayette,2024 rate,28.5%,28.5,Census SAIPE 2024,primary
+WVU Tech,census.html,5,2,2,Raleigh,2025 in poverty / total,"2,618 / 11,105","2618, 11105",Census SAIPE 2025,primary
+WVU Tech,census.html,5,2,3,Raleigh,2025 rate,23.6%,23.6,Census SAIPE 2025,primary
+WVU Tech,census.html,5,2,4,Raleigh,2024 in poverty / total,"2,911 / 11,499","2911, 11499",Census SAIPE 2024,primary
+WVU Tech,census.html,5,2,5,Raleigh,2024 rate,25.3%,25.3,Census SAIPE 2024,primary
+WVU Tech,census.html,5,3,2,Nicholas,2025 in poverty / total,"640 / 3,473","640, 3473",Census SAIPE 2025,primary
+WVU Tech,census.html,5,3,3,Nicholas,2025 rate,18.4%,18.4,Census SAIPE 2025,primary
+WVU Tech,census.html,5,3,4,Nicholas,2024 in poverty / total,"747 / 3,699","747, 3699",Census SAIPE 2024,primary
+WVU Tech,census.html,5,3,5,Nicholas,2024 rate,20.2%,20.2,Census SAIPE 2024,primary
+WVU Tech,census.html,5,4,2,Wyoming,2025 in poverty / total,"657 / 2,885","657, 2885",Census SAIPE 2025,primary
+WVU Tech,census.html,5,4,3,Wyoming,2025 rate,22.8%,22.8,Census SAIPE 2025,primary
+WVU Tech,census.html,5,4,4,Wyoming,2024 in poverty / total,"737 / 3,001","737, 3001",Census SAIPE 2024,primary
+WVU Tech,census.html,5,4,5,Wyoming,2024 rate,24.6%,24.6,Census SAIPE 2024,primary
+WVU Tech,census.html,5,5,2,Four districts,2025 in poverty / total,"4,917 / 23,272","4917, 23272",Census SAIPE 2025,primary
+WVU Tech,census.html,5,5,3,Four districts,2025 rate,21.1%,21.1,Census SAIPE 2025,primary
+WVU Tech,census.html,5,5,4,Four districts,2024 in poverty / total,"6,097 / 24,176","6097, 24176",Census SAIPE 2024,primary
+WVU Tech,census.html,5,5,5,Four districts,2024 rate,25.2%,25.2,Census SAIPE 2024,primary
+WVU Tech,census.html,5,6,2,WV · 55 districts,2025 in poverty / total,"43,394 / 258,608","43394, 258608",Census SAIPE 2025,primary
+WVU Tech,census.html,5,6,3,WV · 55 districts,2025 rate,16.8%,16.8,Census SAIPE 2025,primary
+WVU Tech,census.html,5,6,4,WV · 55 districts,2024 in poverty / total,"49,459 / 262,244","49459, 262244",Census SAIPE 2024,primary
+WVU Tech,census.html,5,6,5,WV · 55 districts,2024 rate,18.9%,18.9,Census SAIPE 2024,primary
+WVU Tech,census.html,6,1,2,Fayette,Median household income,"$53,194",53194,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,1,3,Fayette,Computer,88.8%,88.8,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,1,4,Fayette,Broadband subscription,82.7%,82.7,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,1,5,Fayette,Mean commute,30.1 min,30.1,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,2,2,Raleigh,Median household income,"$52,150",52150,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,2,3,Raleigh,Computer,88.1%,88.1,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,2,4,Raleigh,Broadband subscription,76.3%,76.3,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,2,5,Raleigh,Mean commute,23.6 min,23.6,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,3,2,Nicholas,Median household income,"$54,639",54639,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,3,3,Nicholas,Computer,90.0%,90.0,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,3,4,Nicholas,Broadband subscription,83.2%,83.2,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,3,5,Nicholas,Mean commute,33.1 min,33.1,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,4,2,Wyoming,Median household income,"$48,440",48440,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,4,3,Wyoming,Computer,82.4%,82.4,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,4,4,Wyoming,Broadband subscription,77.0%,77.0,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,4,5,Wyoming,Mean commute,33.1 min,33.1,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,5,2,West Virginia,Median household income,"$59,608",59608,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,5,3,West Virginia,Computer,91.2%,91.2,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,5,4,West Virginia,Broadband subscription,86.1%,86.1,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,5,5,West Virginia,Mean commute,26.6 min,26.6,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,6,2,United States,Median household income,"$80,734",80734,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,6,3,United States,Computer,95.5%,95.5,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,6,4,United States,Broadband subscription,91.0%,91.0,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,6,6,5,United States,Mean commute,26.4 min,26.4,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVU Tech,census.html,7,1,2,Fayette,County FIPS,54019,54019,"2020 Census urban/rural county file, columns A, B, Z/G",primary
+WVU Tech,census.html,7,1,3,Fayette,Rural share of land,98.01%,98.01,"2020 Census urban/rural county file, columns A, B, Z/G",primary
+WVU Tech,census.html,7,2,2,Raleigh,County FIPS,54081,54081,"2020 Census urban/rural county file, columns A, B, Z/G",primary
+WVU Tech,census.html,7,2,3,Raleigh,Rural share of land,93.32%,93.32,"2020 Census urban/rural county file, columns A, B, Z/G",primary
+WVU Tech,census.html,7,3,2,Nicholas,County FIPS,54067,54067,"2020 Census urban/rural county file, columns A, B, Z/G",primary
+WVU Tech,census.html,7,3,3,Nicholas,Rural share of land,100.00%,100.00,"2020 Census urban/rural county file, columns A, B, Z/G",primary
+WVU Tech,census.html,7,4,2,Wyoming,County FIPS,54109,54109,"2020 Census urban/rural county file, columns A, B, Z/G",primary
+WVU Tech,census.html,7,4,3,Wyoming,Rural share of land,100.00%,100.00,"2020 Census urban/rural county file, columns A, B, Z/G",primary
+WVU Tech,data.html,1,1,3,Fayette,Rural land¹ 2020,98.01% ↗,98.01,"Census county rural land file, Z/G",primary
+WVU Tech,data.html,1,1,4,Fayette,Under 18 in poverty 2020–24 ↗,"2,329 / 8,058 (28.9%)","2329, 8058, 28.9","ACS B17001, under age 18",primary
+WVU Tech,data.html,1,1,5,Fayette,District poverty 5–17 · 2025 ↗,"1,002 / 5,809 (17.2%)","1002,5809,17.2",Census SAIPE 2025,primary
+WVU Tech,data.html,1,1,6,Fayette,Dropout 7–12 2024–25 ↗,0.7%,0.7,"Dropout CSV, interactive ZoomWV",local
+WVU Tech,data.html,1,1,7,Fayette,Homeless students 2024–25 ↗,315,315,WVDE 2024–25 homelessness,primary
+WVU Tech,data.html,1,2,3,Raleigh,Rural land¹ 2020,93.32% ↗,93.32,"Census county rural land file, Z/G",primary
+WVU Tech,data.html,1,2,4,Raleigh,Under 18 in poverty 2020–24 ↗,"4,746 / 14,939 (31.8%)","4746, 14939, 31.8","ACS B17001, under age 18",primary
+WVU Tech,data.html,1,2,5,Raleigh,District poverty 5–17 · 2025 ↗,"2,618 / 11,105 (23.6%)","2618,11105,23.6",Census SAIPE 2025,primary
+WVU Tech,data.html,1,2,6,Raleigh,Dropout 7–12 2024–25 ↗,0.4%,0.4,"Dropout CSV, interactive ZoomWV",local
+WVU Tech,data.html,1,2,7,Raleigh,Homeless students 2024–25 ↗,335,335,WVDE 2024–25 homelessness,primary
+WVU Tech,data.html,1,3,3,Nicholas,Rural land¹ 2020,100.00% ↗,100.00,"Census county rural land file, Z/G",primary
+WVU Tech,data.html,1,3,4,Nicholas,Under 18 in poverty 2020–24 ↗,"832 / 5,014 (16.6%)","832, 5014, 16.6","ACS B17001, under age 18",primary
+WVU Tech,data.html,1,3,5,Nicholas,District poverty 5–17 · 2025 ↗,"640 / 3,473 (18.4%)","640,3473,18.4",Census SAIPE 2025,primary
+WVU Tech,data.html,1,3,6,Nicholas,Dropout 7–12 2024–25 ↗,0.5%,0.5,"Dropout CSV, interactive ZoomWV",local
+WVU Tech,data.html,1,3,7,Nicholas,Homeless students 2024–25 ↗,644,644,WVDE 2024–25 homelessness,primary
+WVU Tech,data.html,1,4,3,Wyoming,Rural land¹ 2020,100.00% ↗,100.00,"Census county rural land file, Z/G",primary
+WVU Tech,data.html,1,4,4,Wyoming,Under 18 in poverty 2020–24 ↗,"891 / 4,125 (21.6%)","891, 4125, 21.6","ACS B17001, under age 18",primary
+WVU Tech,data.html,1,4,5,Wyoming,District poverty 5–17 · 2025 ↗,"657 / 2,885 (22.8%)","657,2885,22.8",Census SAIPE 2025,primary
+WVU Tech,data.html,1,4,6,Wyoming,Dropout 7–12 2024–25 ↗,0.6%,0.6,"Dropout CSV, interactive ZoomWV",local
+WVU Tech,data.html,1,4,7,Wyoming,Homeless students 2024–25 ↗,243,243,WVDE 2024–25 homelessness,primary
+WVU Tech,data.html,1,5,4,Four counties,Under 18 in poverty 2020–24 ↗,"8,798 / 32,136 (27.4%)","8798, 32136, 27.4","ACS B17001, under age 18",primary
+WVU Tech,data.html,1,5,5,Four counties,District poverty 5–17 · 2025 ↗,"4,917 / 23,272 (21.1%)","4917,23272,21.1",Census SAIPE 2025,primary
+WVU Tech,data.html,1,6,4,West Virginia,Under 18 in poverty 2020–24 ↗,21.5%,21.5,"ACS B17001, under age 18",primary
+WVU Tech,data.html,1,6,5,West Virginia,District poverty 5–17 · 2025 ↗,"43,394 / 258,608 (16.8%)","43394,258608,16.8",Census SAIPE 2025,primary
+WVU Tech,data.html,1,6,6,West Virginia,Dropout 7–12 2024–25 ↗,0.6%,0.6,"Dropout CSV, interactive ZoomWV",local
+WVU Tech,data.html,1,6,7,West Virginia,Homeless students 2024–25 ↗,"15,101",15101,WVDE 2024–25 homelessness,primary
+WVU Tech,data.html,1,7,4,United States,Under 18 in poverty 2020–24 ↗,16.1%,16.1,"ACS B17001, under age 18",primary
+WVU Tech,data.html,2,1,2,Fayette,Median family income ↗,"$68,726",68726,Census ACS 2020–24,primary
+WVU Tech,data.html,2,1,3,Fayette,Families below poverty ↗,"1,405",1405,Census ACS 2020–24,primary
+WVU Tech,data.html,2,1,4,Fayette,Family poverty ↗,13.6%,13.6,Census ACS 2020–24,primary
+WVU Tech,data.html,2,1,5,Fayette,"Bachelor’s or higher, age 25+ ↗",15.8%,15.8,Census ACS 2020–24,primary
+WVU Tech,data.html,2,2,2,Raleigh,Median family income ↗,"$67,210",67210,Census ACS 2020–24,primary
+WVU Tech,data.html,2,2,3,Raleigh,Families below poverty ↗,"3,257",3257,Census ACS 2020–24,primary
+WVU Tech,data.html,2,2,4,Raleigh,Family poverty ↗,17.2%,17.2,Census ACS 2020–24,primary
+WVU Tech,data.html,2,2,5,Raleigh,"Bachelor’s or higher, age 25+ ↗",22.5%,22.5,Census ACS 2020–24,primary
+WVU Tech,data.html,2,3,2,Nicholas,Median family income ↗,"$76,777",76777,Census ACS 2020–24,primary
+WVU Tech,data.html,2,3,3,Nicholas,Families below poverty ↗,510,510,Census ACS 2020–24,primary
+WVU Tech,data.html,2,3,4,Nicholas,Family poverty ↗,8.3%,8.3,Census ACS 2020–24,primary
+WVU Tech,data.html,2,3,5,Nicholas,"Bachelor’s or higher, age 25+ ↗",23.3%,23.3,Census ACS 2020–24,primary
+WVU Tech,data.html,2,4,2,Wyoming,Median family income ↗,"$56,547",56547,Census ACS 2020–24,primary
+WVU Tech,data.html,2,4,3,Wyoming,Families below poverty ↗,"1,124",1124,Census ACS 2020–24,primary
+WVU Tech,data.html,2,4,4,Wyoming,Family poverty ↗,19.6%,19.6,Census ACS 2020–24,primary
+WVU Tech,data.html,2,4,5,Wyoming,"Bachelor’s or higher, age 25+ ↗",13.1%,13.1,Census ACS 2020–24,primary
+WVU Tech,data.html,2,5,2,West Virginia,Median family income ↗,"$77,710",77710,Census ACS 2020–24,primary
+WVU Tech,data.html,2,5,4,West Virginia,Family poverty ↗,12.0%,12.0,Census ACS 2020–24,primary
+WVU Tech,data.html,2,5,5,West Virginia,"Bachelor’s or higher, age 25+ ↗",24.1%,24.1,Census ACS 2020–24,primary
+WVU Tech,data.html,2,6,2,United States,Median family income ↗,"$99,999",99999,Census ACS 2020–24,primary
+WVU Tech,data.html,2,6,4,United States,Family poverty ↗,8.8%,8.8,Census ACS 2020–24,primary
+WVU Tech,data.html,2,6,5,United States,"Bachelor’s or higher, age 25+ ↗",35.7%,35.7,Census ACS 2020–24,primary
+WVU Tech,data.html,3,1,4,Meadow Bridge Regional School,Enrollment 2026–27 WVDE ZoomWV ↗,389,389,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,3,1,5,Meadow Bridge Regional School,Counselors School staff sources,1 shared · Staff ↗,1,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,1,6,Meadow Bridge Regional School,Graduation 2025 WVDE ZoomWV ↗,94.74%,94.74,WVDE graduation,primary
+WVU Tech,data.html,3,1,7,Meadow Bridge Regional School,College-going 2025 WVHEPC ↗,34.3%,34.3,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,3,2,4,Midland Trail High School,Enrollment 2026–27 WVDE ZoomWV ↗,605,605,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,3,2,5,Midland Trail High School,Counselors School staff sources,1 · Staff ↗,1,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,2,6,Midland Trail High School,Graduation 2025 WVDE ZoomWV ↗,95.60%,95.6,WVDE graduation,primary
+WVU Tech,data.html,3,2,7,Midland Trail High School,College-going 2025 WVHEPC ↗,39.0%,39.0,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,3,3,4,Oak Hill High School,Enrollment 2026–27 WVDE ZoomWV ↗,"1,062",1062,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,3,3,5,Oak Hill High School,Counselors School staff sources,3 · Staff ↗,3,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,3,6,Oak Hill High School,Graduation 2025 WVDE ZoomWV ↗,90.66%,90.66,WVDE graduation,primary
+WVU Tech,data.html,3,3,7,Oak Hill High School,College-going 2025 WVHEPC ↗,40.4%,40.4,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,3,4,4,Independence High School,Enrollment 2026–27 WVDE ZoomWV ↗,520,520,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,3,4,5,Independence High School,Counselors School staff sources,2 · Staff ↗,2,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,4,6,Independence High School,Graduation 2025 WVDE ZoomWV ↗,87.22%,87.22,WVDE graduation,primary
+WVU Tech,data.html,3,4,7,Independence High School,College-going 2025 WVHEPC ↗,43.8%,43.8,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,3,5,4,Liberty High School,Enrollment 2026–27 WVDE ZoomWV ↗,415,415,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,3,5,5,Liberty High School,Counselors School staff sources,2 · Staff ↗,2,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,5,6,Liberty High School,Graduation 2025 WVDE ZoomWV ↗,94.06%,94.06,WVDE graduation,primary
+WVU Tech,data.html,3,5,7,Liberty High School,College-going 2025 WVHEPC ↗,40.4%,40.4,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,3,6,4,Shady Spring High School,Enrollment 2026–27 WVDE ZoomWV ↗,751,751,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,3,6,5,Shady Spring High School,Counselors School staff sources,3 · Staff ↗,3,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,6,6,Shady Spring High School,Graduation 2025 WVDE ZoomWV ↗,96.04%,96.04,WVDE graduation,primary
+WVU Tech,data.html,3,6,7,Shady Spring High School,College-going 2025 WVHEPC ↗,52.5%,52.5,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,3,7,4,Woodrow Wilson High School,Enrollment 2026–27 WVDE ZoomWV ↗,"1,309",1309,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,3,7,5,Woodrow Wilson High School,Counselors School staff sources,4 · Staff ↗,4,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,7,6,Woodrow Wilson High School,Graduation 2025 WVDE ZoomWV ↗,91.00%,91,WVDE graduation,primary
+WVU Tech,data.html,3,7,7,Woodrow Wilson High School,College-going 2025 WVHEPC ↗,50.8%,50.8,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,3,8,4,Nicholas County High,Enrollment 2026–27 WVDE ZoomWV ↗,627,627,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,3,8,5,Nicholas County High,Counselors School staff sources,2 · Staff ↗,2,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,8,6,Nicholas County High,Graduation 2025 WVDE ZoomWV ↗,97.73%,97.73,WVDE graduation,primary
+WVU Tech,data.html,3,8,7,Nicholas County High,College-going 2025 WVHEPC ↗,42.9%,42.9,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,3,9,4,Richwood High,Enrollment 2026–27 WVDE ZoomWV ↗,273,273,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,3,9,5,Richwood High,Counselors School staff sources,≥1 · Staff ↗,1,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,9,6,Richwood High,Graduation 2025 WVDE ZoomWV ↗,91.86%,91.86,WVDE graduation,primary
+WVU Tech,data.html,3,9,7,Richwood High,College-going 2025 WVHEPC ↗,31.6%,31.6,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,3,10,4,Westside High,Enrollment 2026–27 WVDE ZoomWV ↗,501,501,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,3,10,5,Westside High,Counselors School staff sources,≥1 · Staff ↗,1,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,10,6,Westside High,Graduation 2025 WVDE ZoomWV ↗,92.62%,92.62,WVDE graduation,primary
+WVU Tech,data.html,3,10,7,Westside High,College-going 2025 WVHEPC ↗,37.0%,37.0,"Wyoming, annual PDFs omit school. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,11,4,Wyoming County East High,Enrollment 2026–27 WVDE ZoomWV ↗,409,409,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,3,11,5,Wyoming County East High,Counselors School staff sources,≥1 · Staff ↗,1,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,11,6,Wyoming County East High,Graduation 2025 WVDE ZoomWV ↗,93.14%,93.14,WVDE graduation,primary
+WVU Tech,data.html,3,11,7,Wyoming County East High,College-going 2025 WVHEPC ↗,32.3%,32.3,"Wyoming, annual PDFs omit school. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,3,12,3,West Virginia,Scope,92.8% ↗,92.8,WVDE graduation,primary
+WVU Tech,data.html,3,12,4,West Virginia,Enrollment 2026–27 WVDE ZoomWV ↗,47.0% ↗,47.0,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,4,1,2,Meadow Bridge Regional School,2024–25,94.04%,94.04,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,1,3,Meadow Bridge Regional School,2025–26,95.52%,95.52,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,1,4,Meadow Bridge Regional School,Change (points),+1.48,1.48,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,1,5,Meadow Bridge Regional School,"Grades 9–12, 2025–26",122,122,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,2,2,Midland Trail High School,2024–25,93.94%,93.94,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,2,3,Midland Trail High School,2025–26,94.51%,94.51,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,2,4,Midland Trail High School,Change (points),+0.57,0.57,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,2,5,Midland Trail High School,"Grades 9–12, 2025–26",383,383,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,3,2,Oak Hill High School,2024–25,93.97%,93.97,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,3,3,Oak Hill High School,2025–26,94.32%,94.32,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,3,4,Oak Hill High School,Change (points),+0.35,0.35,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,3,5,Oak Hill High School,"Grades 9–12, 2025–26","1,048",1048,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,4,2,Nicholas County High,2024–25,91.49%,91.49,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,4,3,Nicholas County High,2025–26,90.14%,90.14,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,4,4,Nicholas County High,Change (points),-1.35,-1.35,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,4,5,Nicholas County High,"Grades 9–12, 2025–26",651,651,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,5,2,Richwood High,2024–25,91.70%,91.70,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,5,3,Richwood High,2025–26,92.29%,92.29,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,5,4,Richwood High,Change (points),+0.59,0.59,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,5,5,Richwood High,"Grades 9–12, 2025–26",290,290,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,6,2,Independence High School,2024–25,88.28%,88.28,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,6,3,Independence High School,2025–26,92.31%,92.31,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,6,4,Independence High School,Change (points),+4.03,4.03,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,6,5,Independence High School,"Grades 9–12, 2025–26",573,573,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,7,2,Liberty High School,2024–25,88.52%,88.52,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,7,3,Liberty High School,2025–26,89.03%,89.03,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,7,4,Liberty High School,Change (points),+0.51,0.51,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,7,5,Liberty High School,"Grades 9–12, 2025–26",453,453,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,8,2,Shady Spring High School,2024–25,91.22%,91.22,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,8,3,Shady Spring High School,2025–26,93.21%,93.21,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,8,4,Shady Spring High School,Change (points),+1.99,1.99,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,8,5,Shady Spring High School,"Grades 9–12, 2025–26",737,737,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,9,2,Woodrow Wilson High School,2024–25,90.29%,90.29,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,9,3,Woodrow Wilson High School,2025–26,90.77%,90.77,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,9,4,Woodrow Wilson High School,Change (points),+0.48,0.48,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,9,5,Woodrow Wilson High School,"Grades 9–12, 2025–26","1,286",1286,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,10,2,Wyoming County East High,2024–25,87.70%,87.70,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,10,3,Wyoming County East High,2025–26,87.04%,87.04,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,10,4,Wyoming County East High,Change (points),-0.66,-0.66,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,10,5,Wyoming County East High,"Grades 9–12, 2025–26",400,400,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,11,2,Westside High,2024–25,86.43%,86.43,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,11,3,Westside High,2025–26,88.87%,88.87,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,11,4,Westside High,Change (points),+2.44,2.44,WVDE attendance and enrollment,primary
+WVU Tech,data.html,4,11,5,Westside High,"Grades 9–12, 2025–26",504,504,WVDE attendance and enrollment,primary
+WVU Tech,data.html,5,1,2,Fayette,"2024–25 dropout, grades 7–12",0.70%,0.70,"District-verification CSV, interactive ZoomWV",local
+WVU Tech,data.html,5,1,3,Fayette,2025–26 enrollment¹,"5,031",5031,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,1,4,Fayette,2025–26 counselor FTE,16,16,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,1,5,Fayette,Students per FTE,314.44,314.44,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,2,2,Nicholas,"2024–25 dropout, grades 7–12",0.50%,0.50,"District-verification CSV, interactive ZoomWV",local
+WVU Tech,data.html,5,2,3,Nicholas,2025–26 enrollment¹,"3,006",3006,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,2,4,Nicholas,2025–26 counselor FTE,7,7,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,2,5,Nicholas,Students per FTE,429.43,429.43,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,3,2,Raleigh,"2024–25 dropout, grades 7–12",0.40%,0.40,"District-verification CSV, interactive ZoomWV",local
+WVU Tech,data.html,5,3,3,Raleigh,2025–26 enrollment¹,"10,090",10090,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,3,4,Raleigh,2025–26 counselor FTE,32,32,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,3,5,Raleigh,Students per FTE,315.31,315.31,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,4,2,Wyoming,"2024–25 dropout, grades 7–12",0.60%,0.60,"District-verification CSV, interactive ZoomWV",local
+WVU Tech,data.html,5,4,3,Wyoming,2025–26 enrollment¹,"3,133",3133,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,4,4,Wyoming,2025–26 counselor FTE,15,15,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,4,5,Wyoming,Students per FTE,208.87,208.87,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,5,2,West Virginia,"2024–25 dropout, grades 7–12",0.60%,0.60,"District-verification CSV, interactive ZoomWV",local
+WVU Tech,data.html,5,5,3,West Virginia,2025–26 enrollment¹,"230,714",230714,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,5,4,West Virginia,2025–26 counselor FTE,768.9,768.9,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,5,5,5,West Virginia,Students per FTE,300.06,300.06,WVDE 2025–26 counselor workbook,primary
+WVU Tech,data.html,6,1,3,Rural land,Next step,Check each linked county estimate against the 2020 Census land classification. Keep land area separate from population.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,6,3,2,Children in poverty,Source or contact,ACS 2020–24,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,6,3,3,Children in poverty,Next step,Use the under-18 population with known poverty status. Retain margins of error.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,6,8,3,School counselors →,Next step,"Confirm grades 9–12 enrollment, allocated counselor FTE and shared duties before computing caseloads.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,6,9,3,GPA of 2.5 or higher,Next step,Request counts with cumulative year-end GPA of 2.5 or higher on a 4.0 scale and the cohort total. Calculate the UB objective separately for ,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,6,11,3,Retention and graduation,Next step,"For each school, match the same students from one fall to the next for grades 9 to 10, 10 to 11 and 11 to 12. Return aggregate counts for th",,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,6,12,3,Attendance,Next step,"Use 2024–25 all-student attendance. Request grades 9–12 separately for combined campuses, days present and possible, and chronic absence cou",,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,6,13,3,Advanced Placement,Next step,"Request students tested, exams taken and scores of 3 or higher by school. Separate students from exams.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,7,1,2,Fayette County,Ages 5–17,"5,977",5977,Census SAIPE 2024,primary
+WVU Tech,data.html,7,1,3,Fayette County,Related children in poverty,"1,702",1702,Census SAIPE 2024,primary
+WVU Tech,data.html,7,1,4,Fayette County,Estimated rate,28.5%,28.5,Census SAIPE 2024,primary
+WVU Tech,data.html,7,2,2,Nicholas County,Ages 5–17,"3,699",3699,Census SAIPE 2024,primary
+WVU Tech,data.html,7,2,3,Nicholas County,Related children in poverty,747,747,Census SAIPE 2024,primary
+WVU Tech,data.html,7,2,4,Nicholas County,Estimated rate,20.2%,20.2,Census SAIPE 2024,primary
+WVU Tech,data.html,7,3,2,Raleigh County,Ages 5–17,"11,499",11499,Census SAIPE 2024,primary
+WVU Tech,data.html,7,3,3,Raleigh County,Related children in poverty,"2,911",2911,Census SAIPE 2024,primary
+WVU Tech,data.html,7,3,4,Raleigh County,Estimated rate,25.3%,25.3,Census SAIPE 2024,primary
+WVU Tech,data.html,7,4,2,Wyoming County,Ages 5–17,"3,001",3001,Census SAIPE 2024,primary
+WVU Tech,data.html,7,4,3,Wyoming County,Related children in poverty,737,737,Census SAIPE 2024,primary
+WVU Tech,data.html,7,4,4,Wyoming County,Estimated rate,24.6%,24.6,Census SAIPE 2024,primary
+WVU Tech,data.html,7,5,2,Four districts combined,Ages 5–17,"24,176",24176,Census SAIPE 2024,primary
+WVU Tech,data.html,7,5,3,Four districts combined,Related children in poverty,"6,097",6097,Census SAIPE 2024,primary
+WVU Tech,data.html,7,5,4,Four districts combined,Estimated rate,25.2%,25.2,Census SAIPE 2024,primary
+WVU Tech,data.html,7,6,2,West Virginia (55 districts),Ages 5–17,"262,244",262244,Census SAIPE 2024,primary
+WVU Tech,data.html,7,6,3,West Virginia (55 districts),Related children in poverty,"49,459",49459,Census SAIPE 2024,primary
+WVU Tech,data.html,7,6,4,West Virginia (55 districts),Estimated rate,18.9%,18.9,Census SAIPE 2024,primary
+WVU Tech,data.html,8,1,2,Fayette County,Median household income · 2020–24,"$53,194",53194,ACS household income,primary
+WVU Tech,data.html,8,1,3,Fayette County,Difference from WV,"−$6,414",-6414,ACS household income,primary
+WVU Tech,data.html,8,2,2,Raleigh County,Median household income · 2020–24,"$52,150",52150,ACS household income,primary
+WVU Tech,data.html,8,2,3,Raleigh County,Difference from WV,"−$7,458",-7458,ACS household income,primary
+WVU Tech,data.html,8,3,2,Nicholas County,Median household income · 2020–24,"$54,639",54639,ACS household income,primary
+WVU Tech,data.html,8,3,3,Nicholas County,Difference from WV,"−$4,969",-4969,ACS household income,primary
+WVU Tech,data.html,8,4,2,Wyoming County,Median household income · 2020–24,"$48,440",48440,ACS household income,primary
+WVU Tech,data.html,8,4,3,Wyoming County,Difference from WV,"−$11,168",-11168,ACS household income,primary
+WVU Tech,data.html,8,5,2,West Virginia,Median household income · 2020–24,"$59,608",59608,ACS household income,primary
+WVU Tech,data.html,8,6,2,United States,Median household income · 2020–24,"$80,734",80734,ACS household income,primary
+WVU Tech,data.html,8,6,3,United States,Difference from WV,"'+$21,126",21126,ACS household income,primary
+WVU Tech,data.html,9,1,2,Fayette County,Median family income ± MOE,"$68,726 ± $5,983","68726, 5983",ACS B19113 estimate and margin,primary
+WVU Tech,data.html,9,1,3,Fayette County,Families in poverty ± MOE (pp),13.6% ± 2.6,"13.6, 2.6",ACS B17010 rate and local S1702 margin,local
+WVU Tech,data.html,9,1,4,Fayette County,Families with related children under 18 in poverty ± MOE (pp),24.1% ± 5.4,"24.1, 5.4",S1702 figures in family-income-poverty CSV,local
+WVU Tech,data.html,9,2,2,Raleigh County,Median family income ± MOE,"$67,210 ± $5,354","67210, 5354",ACS B19113 estimate and margin,primary
+WVU Tech,data.html,9,2,3,Raleigh County,Families in poverty ± MOE (pp),17.2% ± 2.8,"17.2, 2.8",ACS B17010 rate and local S1702 margin,local
+WVU Tech,data.html,9,2,4,Raleigh County,Families with related children under 18 in poverty ± MOE (pp),27.8% ± 5.2,"27.8, 5.2",S1702 figures in family-income-poverty CSV,local
+WVU Tech,data.html,9,3,2,Nicholas County,Median family income ± MOE,"$76,777 ↗",76777,ACS family income and poverty,primary
+WVU Tech,data.html,9,3,3,Nicholas County,Families in poverty ± MOE (pp),8.3% ↗,8.3,ACS family income and poverty,primary
+WVU Tech,data.html,9,3,4,Nicholas County,Families with related children under 18 in poverty ± MOE (pp),Pending · S1702 ↗,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,9,4,2,Wyoming County,Median family income ± MOE,"$56,547 ↗",56547,ACS family income and poverty,primary
+WVU Tech,data.html,9,4,3,Wyoming County,Families in poverty ± MOE (pp),19.6% ↗,19.6,ACS family income and poverty,primary
+WVU Tech,data.html,9,4,4,Wyoming County,Families with related children under 18 in poverty ± MOE (pp),Pending · S1702 ↗,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,9,5,2,West Virginia,Median family income ± MOE,"$77,710 ± $1,020","77710, 1020",ACS B19113 estimate and margin,primary
+WVU Tech,data.html,9,5,3,West Virginia,Families in poverty ± MOE (pp),12.0% ± 0.4,"12.0, 0.4",ACS B17010 rate and local S1702 margin,local
+WVU Tech,data.html,9,5,4,West Virginia,Families with related children under 18 in poverty ± MOE (pp),19.1% ± 0.8,"19.1, 0.8",S1702 figures in family-income-poverty CSV,local
+WVU Tech,data.html,9,6,2,United States,Median family income ± MOE,"$99,999 ± $277","99999, 277",ACS B19113 estimate and margin,primary
+WVU Tech,data.html,9,6,3,United States,Families in poverty ± MOE (pp),8.8% ± 0.1,"8.8, 0.1",ACS B17010 rate and local S1702 margin,local
+WVU Tech,data.html,9,6,4,United States,Families with related children under 18 in poverty ± MOE (pp),13.4% ± 0.1,"13.4, 0.1",S1702 figures in family-income-poverty CSV,local
+WVU Tech,data.html,10,1,2,Fayette County,High school graduate or higher,86.9%,86.9,ACS educational attainment,primary
+WVU Tech,data.html,10,1,3,Fayette County,Below high school (calculated),13.1%,13.1,ACS educational attainment,primary
+WVU Tech,data.html,10,1,4,Fayette County,Bachelor’s or higher,15.8%,15.8,ACS educational attainment,primary
+WVU Tech,data.html,10,2,2,Raleigh County,High school graduate or higher,85.9%,85.9,ACS educational attainment,primary
+WVU Tech,data.html,10,2,3,Raleigh County,Below high school (calculated),14.1%,14.1,ACS educational attainment,primary
+WVU Tech,data.html,10,2,4,Raleigh County,Bachelor’s or higher,22.5%,22.5,ACS educational attainment,primary
+WVU Tech,data.html,10,3,2,Nicholas County,High school graduate or higher,90.3%,90.3,ACS educational attainment,primary
+WVU Tech,data.html,10,3,3,Nicholas County,Below high school (calculated),9.7%,9.7,ACS educational attainment,primary
+WVU Tech,data.html,10,3,4,Nicholas County,Bachelor’s or higher,23.3%,23.3,ACS educational attainment,primary
+WVU Tech,data.html,10,4,2,Wyoming County,High school graduate or higher,77.9%,77.9,ACS educational attainment,primary
+WVU Tech,data.html,10,4,3,Wyoming County,Below high school (calculated),22.1%,22.1,ACS educational attainment,primary
+WVU Tech,data.html,10,4,4,Wyoming County,Bachelor’s or higher,13.1%,13.1,ACS educational attainment,primary
+WVU Tech,data.html,10,5,2,West Virginia,High school graduate or higher,89.3%,89.3,ACS educational attainment,primary
+WVU Tech,data.html,10,5,3,West Virginia,Below high school (calculated),10.7%,10.7,ACS educational attainment,primary
+WVU Tech,data.html,10,5,4,West Virginia,Bachelor’s or higher,24.1%,24.1,ACS educational attainment,primary
+WVU Tech,data.html,10,6,2,United States,High school graduate or higher,89.6%,89.6,ACS educational attainment,primary
+WVU Tech,data.html,10,6,3,United States,Below high school (calculated),10.4%,10.4,ACS educational attainment,primary
+WVU Tech,data.html,10,6,4,United States,Bachelor’s or higher,35.7%,35.7,ACS educational attainment,primary
+WVU Tech,data.html,11,1,2,West Virginia,2021–22,1.0%,1,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,1,3,West Virginia,2022–23,0.8%,0.8,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,1,4,West Virginia,2023–24,0.7%,0.7,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,1,5,West Virginia,2024–25,0.6%,0.6,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,2,2,Fayette County,2021–22,1.1%,1.1,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,2,3,Fayette County,2022–23,0.9%,0.9,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,2,4,Fayette County,2023–24,0.9%,0.9,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,2,5,Fayette County,2024–25,0.7%,0.7,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,3,2,Raleigh County,2021–22,1.3%,1.3,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,3,3,Raleigh County,2022–23,1.3%,1.3,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,3,4,Raleigh County,2023–24,1.1%,1.1,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,3,5,Raleigh County,2024–25,0.4%,0.4,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,4,2,Nicholas County,2021–22,0.6%,0.6,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,4,3,Nicholas County,2022–23,0.4%,0.4,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,4,4,Nicholas County,2023–24,0.7%,0.7,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,4,5,Nicholas County,2024–25,0.5%,0.5,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,5,2,Wyoming County,2021–22,1.7%,1.7,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,5,3,Wyoming County,2022–23,1.9%,1.9,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,5,4,Wyoming County,2023–24,0.9%,0.9,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,11,5,5,Wyoming County,2024–25,0.6%,0.6,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,12,1,2,Meadow Bridge Regional School,Graduation,94.74% ↗,94.74,WVDE graduation,primary
+WVU Tech,data.html,12,1,3,Meadow Bridge Regional School,Low SES graduation,90.48% ↗,90.48,WVDE graduation,primary
+WVU Tech,data.html,12,1,4,Meadow Bridge Regional School,"Difference vs. WV, all students (points)",+1.94,1.94,WVDE graduation,primary
+WVU Tech,data.html,12,2,2,Midland Trail High School,Graduation,95.60% ↗,95.6,WVDE graduation,primary
+WVU Tech,data.html,12,2,3,Midland Trail High School,Low SES graduation,94.34% ↗,94.34,WVDE graduation,primary
+WVU Tech,data.html,12,2,4,Midland Trail High School,"Difference vs. WV, all students (points)",+2.80,2.8,WVDE graduation,primary
+WVU Tech,data.html,12,3,2,Oak Hill High School,Graduation,90.66% ↗,90.66,WVDE graduation,primary
+WVU Tech,data.html,12,3,3,Oak Hill High School,Low SES graduation,88.46% ↗,88.46,WVDE graduation,primary
+WVU Tech,data.html,12,3,4,Oak Hill High School,"Difference vs. WV, all students (points)",−2.14,-2.14,WVDE graduation,primary
+WVU Tech,data.html,12,4,2,Nicholas County High,Graduation,97.73% ↗,97.73,WVDE graduation,primary
+WVU Tech,data.html,12,4,3,Nicholas County High,Low SES graduation,95.70% ↗,95.7,WVDE graduation,primary
+WVU Tech,data.html,12,4,4,Nicholas County High,"Difference vs. WV, all students (points)",+4.93,4.93,WVDE graduation,primary
+WVU Tech,data.html,12,5,2,Richwood High,Graduation,91.86% ↗,91.86,WVDE graduation,primary
+WVU Tech,data.html,12,5,3,Richwood High,Low SES graduation,88.71% ↗,88.71,WVDE graduation,primary
+WVU Tech,data.html,12,5,4,Richwood High,"Difference vs. WV, all students (points)",−0.94,-0.94,WVDE graduation,primary
+WVU Tech,data.html,12,6,2,Independence High School,Graduation,87.22% ↗,87.22,WVDE graduation,primary
+WVU Tech,data.html,12,6,3,Independence High School,Low SES graduation,85.71% ↗,85.71,WVDE graduation,primary
+WVU Tech,data.html,12,6,4,Independence High School,"Difference vs. WV, all students (points)",−5.58,-5.58,WVDE graduation,primary
+WVU Tech,data.html,12,7,2,Liberty High School,Graduation,94.06% ↗,94.06,WVDE graduation,primary
+WVU Tech,data.html,12,7,3,Liberty High School,Low SES graduation,91.07% ↗,91.07,WVDE graduation,primary
+WVU Tech,data.html,12,7,4,Liberty High School,"Difference vs. WV, all students (points)",+1.26,1.26,WVDE graduation,primary
+WVU Tech,data.html,12,8,2,Shady Spring High School,Graduation,96.04% ↗,96.04,WVDE graduation,primary
+WVU Tech,data.html,12,8,3,Shady Spring High School,Low SES graduation,92.65% ↗,92.65,WVDE graduation,primary
+WVU Tech,data.html,12,8,4,Shady Spring High School,"Difference vs. WV, all students (points)",+3.24,3.24,WVDE graduation,primary
+WVU Tech,data.html,12,9,2,Woodrow Wilson High School,Graduation,91.00% ↗,91,WVDE graduation,primary
+WVU Tech,data.html,12,9,3,Woodrow Wilson High School,Low SES graduation,86.67% ↗,86.67,WVDE graduation,primary
+WVU Tech,data.html,12,9,4,Woodrow Wilson High School,"Difference vs. WV, all students (points)",−1.80,-1.8,WVDE graduation,primary
+WVU Tech,data.html,12,10,2,Wyoming County East High,Graduation,93.14% ↗,93.14,WVDE graduation,primary
+WVU Tech,data.html,12,10,3,Wyoming County East High,Low SES graduation,88.33% ↗,88.33,WVDE graduation,primary
+WVU Tech,data.html,12,10,4,Wyoming County East High,"Difference vs. WV, all students (points)",+0.34,0.34,WVDE graduation,primary
+WVU Tech,data.html,12,11,2,Westside High,Graduation,92.62% ↗,92.62,WVDE graduation,primary
+WVU Tech,data.html,12,11,3,Westside High,Low SES graduation,92.54% ↗,92.54,WVDE graduation,primary
+WVU Tech,data.html,12,11,4,Westside High,"Difference vs. WV, all students (points)",−0.18,-0.18,WVDE graduation,primary
+WVU Tech,data.html,13,1,2,West Virginia,Low socioeconomic status,3.1%,3.1,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,13,1,3,West Virginia,Special education,2.5%,2.5,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,13,2,2,Fayette County,Low socioeconomic status,3.0%,3,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,13,2,3,Fayette County,Special education,1.7%,1.7,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,13,3,2,Raleigh County,Low socioeconomic status,2.5%,2.5,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,13,3,3,Raleigh County,Special education,2.1%,2.1,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,13,4,2,Nicholas County,Low socioeconomic status,3.5%,3.5,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,13,4,3,Nicholas County,Special education,1.4%,1.4,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,13,5,2,Wyoming County,Low socioeconomic status,4.4%,4.4,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,13,5,3,Wyoming County,Special education,4.9%,4.9,"District dropout CSV, interactive ZoomWV. Restored geography in review copy.",local
+WVU Tech,data.html,14,1,2,Meadow Bridge Regional School,Class of 2024,46.9% ↗,46.9,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,1,3,Meadow Bridge Regional School,Class of 2025,34.3% ↗,34.3,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,1,4,Meadow Bridge Regional School,2025 vs. WV (points),-12.7,-12.7,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,1,5,Meadow Bridge Regional School,Change (points),-12.6,-12.6,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,2,2,Midland Trail High School,Class of 2024,35.7% ↗,35.7,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,2,3,Midland Trail High School,Class of 2025,39.0% ↗,39.0,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,2,4,Midland Trail High School,2025 vs. WV (points),-8.0,-8.0,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,2,5,Midland Trail High School,Change (points),+3.3,3.3,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,3,2,Oak Hill High School,Class of 2024,43.4% ↗,43.4,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,3,3,Oak Hill High School,Class of 2025,40.4% ↗,40.4,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,3,4,Oak Hill High School,2025 vs. WV (points),-6.6,-6.6,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,3,5,Oak Hill High School,Change (points),-3.0,-3.0,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,4,2,Independence High School,Class of 2024,50.5% ↗,50.5,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,4,3,Independence High School,Class of 2025,43.8% ↗,43.8,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,4,4,Independence High School,2025 vs. WV (points),-3.2,-3.2,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,4,5,Independence High School,Change (points),-6.7,-6.7,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,5,2,Liberty High School,Class of 2024,48.6% ↗,48.6,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,5,3,Liberty High School,Class of 2025,40.4% ↗,40.4,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,5,4,Liberty High School,2025 vs. WV (points),-6.6,-6.6,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,5,5,Liberty High School,Change (points),-8.2,-8.2,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,6,2,Shady Spring High School,Class of 2024,49.3% ↗,49.3,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,6,3,Shady Spring High School,Class of 2025,52.5% ↗,52.5,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,6,4,Shady Spring High School,2025 vs. WV (points),+5.5,5.5,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,6,5,Shady Spring High School,Change (points),+3.2,3.2,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,7,2,Woodrow Wilson High School,Class of 2024,53.4% ↗,53.4,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,7,3,Woodrow Wilson High School,Class of 2025,50.8% ↗,50.8,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,7,4,Woodrow Wilson High School,2025 vs. WV (points),+3.8,3.8,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,7,5,Woodrow Wilson High School,Change (points),-2.6,-2.6,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,8,2,Nicholas County High,Class of 2024,43.2% ↗,43.2,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,8,3,Nicholas County High,Class of 2025,42.9% ↗,42.9,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,8,4,Nicholas County High,2025 vs. WV (points),-4.1,-4.1,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,8,5,Nicholas County High,Change (points),-0.3,-0.3,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,9,2,Richwood High,Class of 2024,47.6% ↗,47.6,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,9,3,Richwood High,Class of 2025,31.6% ↗,31.6,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,9,4,Richwood High,2025 vs. WV (points),-15.4,-15.4,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,9,5,Richwood High,Change (points),-16.0,-16.0,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,10,2,Westside High · Provisional,Class of 2024,50.0% ↗,50,"Wyoming, annual PDFs omit school. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,14,10,3,Westside High · Provisional,Class of 2025,37.0% ↗,37.0,"Wyoming, annual PDFs omit school. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,14,10,4,Westside High · Provisional,2025 vs. WV (points),-10.0,-10.0,Wyoming differences based on displayed rates,calculated
+WVU Tech,data.html,14,10,5,Westside High · Provisional,Change (points),-13.0,-13.0,Wyoming differences based on displayed rates,calculated
+WVU Tech,data.html,14,11,2,Wyoming County East High · Provisional,Class of 2024,57.4% ↗,57.4,"Wyoming, annual PDFs omit school. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,14,11,3,Wyoming County East High · Provisional,Class of 2025,32.3% ↗,32.3,"Wyoming, annual PDFs omit school. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,14,11,4,Wyoming County East High · Provisional,2025 vs. WV (points),-14.7,-14.7,Wyoming differences based on displayed rates,calculated
+WVU Tech,data.html,14,11,5,Wyoming County East High · Provisional,Change (points),-25.1,-25.1,Wyoming differences based on displayed rates,calculated
+WVU Tech,data.html,14,12,2,West Virginia,Class of 2024,47.0% ↗,47.0,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,12,3,West Virginia,Class of 2025,47.0% ↗,47.0,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,12,4,West Virginia,2025 vs. WV (points),0.0,0.0,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,14,12,5,West Virginia,Change (points),0.0,0.0,WVHEPC summer/fall snapshots,primary
+WVU Tech,data.html,15,1,2,Meadow Bridge High School,2019,35%,35,"WVHEPC 2019–23 booklet, PDF page 37",primary
+WVU Tech,data.html,15,1,3,Meadow Bridge High School,2020,29%,29,"WVHEPC 2019–23 booklet, PDF page 37",primary
+WVU Tech,data.html,15,1,4,Meadow Bridge High School,2021,28%,28,"WVHEPC 2019–23 booklet, PDF page 37",primary
+WVU Tech,data.html,15,1,5,Meadow Bridge High School,2022,21%,21,"WVHEPC 2019–23 booklet, PDF page 37",primary
+WVU Tech,data.html,15,1,6,Meadow Bridge High School,2023,26%,26,"WVHEPC 2019–23 booklet, PDF page 37",primary
+WVU Tech,data.html,15,1,7,Meadow Bridge High School,2023 vs WV,'-21 pts,-21,"WVHEPC 2019–23 booklet, PDF page 37",primary
+WVU Tech,data.html,15,2,2,Midland Trail High School,2019,46%,46,"WVHEPC 2019–23 booklet, PDF page 39",primary
+WVU Tech,data.html,15,2,3,Midland Trail High School,2020,51%,51,"WVHEPC 2019–23 booklet, PDF page 39",primary
+WVU Tech,data.html,15,2,4,Midland Trail High School,2021,33%,33,"WVHEPC 2019–23 booklet, PDF page 39",primary
+WVU Tech,data.html,15,2,5,Midland Trail High School,2022,40%,40,"WVHEPC 2019–23 booklet, PDF page 39",primary
+WVU Tech,data.html,15,2,6,Midland Trail High School,2023,33%,33,"WVHEPC 2019–23 booklet, PDF page 39",primary
+WVU Tech,data.html,15,2,7,Midland Trail High School,2023 vs WV,'-14 pts,-14,"WVHEPC 2019–23 booklet, PDF page 39",primary
+WVU Tech,data.html,15,3,2,Oak Hill High School,2019,39%,39,"WVHEPC 2019–23 booklet, PDF page 41",primary
+WVU Tech,data.html,15,3,3,Oak Hill High School,2020,37%,37,"WVHEPC 2019–23 booklet, PDF page 41",primary
+WVU Tech,data.html,15,3,4,Oak Hill High School,2021,39%,39,"WVHEPC 2019–23 booklet, PDF page 41",primary
+WVU Tech,data.html,15,3,5,Oak Hill High School,2022,36%,36,"WVHEPC 2019–23 booklet, PDF page 41",primary
+WVU Tech,data.html,15,3,6,Oak Hill High School,2023,39%,39,"WVHEPC 2019–23 booklet, PDF page 41",primary
+WVU Tech,data.html,15,3,7,Oak Hill High School,2023 vs WV,'-8 pts,-8,"WVHEPC 2019–23 booklet, PDF page 41",primary
+WVU Tech,data.html,15,4,2,Independence High School,2019,39%,39,"WVHEPC 2019–23 booklet, PDF page 173",primary
+WVU Tech,data.html,15,4,3,Independence High School,2020,34%,34,"WVHEPC 2019–23 booklet, PDF page 173",primary
+WVU Tech,data.html,15,4,4,Independence High School,2021,34%,34,"WVHEPC 2019–23 booklet, PDF page 173",primary
+WVU Tech,data.html,15,4,5,Independence High School,2022,50%,50,"WVHEPC 2019–23 booklet, PDF page 173",primary
+WVU Tech,data.html,15,4,6,Independence High School,2023,38%,38,"WVHEPC 2019–23 booklet, PDF page 173",primary
+WVU Tech,data.html,15,4,7,Independence High School,2023 vs WV,'-9 pts,-9,"WVHEPC 2019–23 booklet, PDF page 173",primary
+WVU Tech,data.html,15,5,2,Liberty High School,2019,42%,42,"WVHEPC 2019–23 booklet, PDF page 175",primary
+WVU Tech,data.html,15,5,3,Liberty High School,2020,30%,30,"WVHEPC 2019–23 booklet, PDF page 175",primary
+WVU Tech,data.html,15,5,4,Liberty High School,2021,40%,40,"WVHEPC 2019–23 booklet, PDF page 175",primary
+WVU Tech,data.html,15,5,5,Liberty High School,2022,27%,27,"WVHEPC 2019–23 booklet, PDF page 175",primary
+WVU Tech,data.html,15,5,6,Liberty High School,2023,37%,37,"WVHEPC 2019–23 booklet, PDF page 175",primary
+WVU Tech,data.html,15,5,7,Liberty High School,2023 vs WV,'-10 pts,-10,"WVHEPC 2019–23 booklet, PDF page 175",primary
+WVU Tech,data.html,15,6,2,Shady Spring High School,2019,58%,58,"WVHEPC 2019–23 booklet, PDF page 177",primary
+WVU Tech,data.html,15,6,3,Shady Spring High School,2020,56%,56,"WVHEPC 2019–23 booklet, PDF page 177",primary
+WVU Tech,data.html,15,6,4,Shady Spring High School,2021,56%,56,"WVHEPC 2019–23 booklet, PDF page 177",primary
+WVU Tech,data.html,15,6,5,Shady Spring High School,2022,55%,55,"WVHEPC 2019–23 booklet, PDF page 177",primary
+WVU Tech,data.html,15,6,6,Shady Spring High School,2023,58%,58,"WVHEPC 2019–23 booklet, PDF page 177",primary
+WVU Tech,data.html,15,6,7,Shady Spring High School,2023 vs WV,'+11 pts,11,"WVHEPC 2019–23 booklet, PDF page 177",primary
+WVU Tech,data.html,15,7,2,Woodrow Wilson High School,2019,51%,51,"WVHEPC 2019–23 booklet, PDF page 179",primary
+WVU Tech,data.html,15,7,3,Woodrow Wilson High School,2020,51%,51,"WVHEPC 2019–23 booklet, PDF page 179",primary
+WVU Tech,data.html,15,7,4,Woodrow Wilson High School,2021,56%,56,"WVHEPC 2019–23 booklet, PDF page 179",primary
+WVU Tech,data.html,15,7,5,Woodrow Wilson High School,2022,54%,54,"WVHEPC 2019–23 booklet, PDF page 179",primary
+WVU Tech,data.html,15,7,6,Woodrow Wilson High School,2023,48%,48,"WVHEPC 2019–23 booklet, PDF page 179",primary
+WVU Tech,data.html,15,7,7,Woodrow Wilson High School,2023 vs WV,'+1 pts,1,"WVHEPC 2019–23 booklet, PDF page 179",primary
+WVU Tech,data.html,16,1,2,Meadow Bridge Regional School,2026–27 headcount (grade span),389 (PK–12),389,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,16,1,3,Meadow Bridge Regional School,HS counselors reported,1 shared,1,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,16,1,5,Meadow Bridge Regional School,Verification / staff source,One counselor shared across the campus. High-school FTE and current grades 9–12 headcount needed. Historical grades 9–12: 119 (2024–25). Cam,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,16,2,2,Midland Trail High School,2026–27 headcount (grade span),605 (6–12),605,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,16,2,3,Midland Trail High School,HS counselors reported,1,1,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,16,2,4,Midland Trail High School,Estimated HS students per counselor,Current HS ratio pending ; 398:1 historical proxy,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,16,2,5,Midland Trail High School,Verification / staff source,"Directory identifies one HS and one MS counselor. Current grades 9–12 count needed. Historical grades 9–12: 398 (2024–25), implying 398:1 if",,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,16,3,2,Oak Hill High School,2026–27 headcount (grade span),"1,062 (9–12)",1062,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,16,3,3,Oak Hill High School,HS counselors reported,3,3,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,16,3,4,Oak Hill High School,Estimated HS students per counselor,354:1,354.0,Campus enrollment per reported counselor,calculated
+WVU Tech,data.html,16,3,5,Oak Hill High School,Verification / staff source,Three reported by UB and named in February 2026 school post. One of those names now appears on WWHS directory; confirm current third positio,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,16,4,2,Independence High School,2026–27 headcount (grade span),520 (9–12),520,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,16,4,3,Independence High School,HS counselors reported,2,2,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,16,4,4,Independence High School,Estimated HS students per counselor,260:1,260.0,Campus enrollment per reported counselor,calculated
+WVU Tech,data.html,16,4,5,Independence High School,Verification / staff source,Two counselors listed. Confirm 1.0 FTE each. Independence · staff records (local),,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,16,5,2,Liberty High School,2026–27 headcount (grade span),415 (9–12),415,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,16,5,3,Liberty High School,HS counselors reported,2,2,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,16,5,4,Liberty High School,Estimated HS students per counselor,207.5:1,207.5,Campus enrollment per reported counselor,calculated
+WVU Tech,data.html,16,5,5,Liberty High School,Verification / staff source,One grades 9–10 and one grades 11–12 counselor listed; confirm FTE. Liberty · staff records (local),,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,16,6,2,Shady Spring High School,2026–27 headcount (grade span),751 (9–12),751,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,16,6,3,Shady Spring High School,HS counselors reported,3,3,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,16,6,4,Shady Spring High School,Estimated HS students per counselor,250.3:1,250.3,Campus enrollment per reported counselor,calculated
+WVU Tech,data.html,16,6,5,Shady Spring High School,Verification / staff source,Three high-school counselors listed. Confirm 1.0 FTE each. Shady Spring · staff records (local),,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,16,7,2,Woodrow Wilson High School,2026–27 headcount (grade span),"1,309 (9–12)",1309,"2026–27 school comparison and counselor CSVs, interactive ZoomWV",local
+WVU Tech,data.html,16,7,3,Woodrow Wilson High School,HS counselors reported,4,4,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,16,7,4,Woodrow Wilson High School,Estimated HS students per counselor,327.3:1,327.3,Campus enrollment per reported counselor,calculated
+WVU Tech,data.html,16,8,3,Nicholas County High,HS counselors reported,2 · Staff ↗,2,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,16,8,4,Nicholas County High,Estimated HS students per counselor,313.5:1,313.5,Campus enrollment per reported counselor,calculated
+WVU Tech,data.html,16,8,5,Nicholas County High,Verification / staff source,Confirm that both counselors work full time in grades 9–12. Nicholas County High · staff records (local) ↗,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,16,9,3,Richwood High,HS counselors reported,≥1 · Staff ↗,1,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,16,10,3,Wyoming County East High,HS counselors reported,≥1 · Staff ↗,1,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,16,10,5,Wyoming County East High,Verification / staff source,"At least one identified. Verify headcount and assigned FTE. Wyoming County East High · staff records (local) ↗ · Wyoming East · school news,",,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,16,11,3,Westside High,HS counselors reported,≥1 · Staff ↗,1,"Provisional counselor headcount, confirm FTE. Obtain a dated record before citation.",provisional
+WVU Tech,data.html,17,1,2,Meadow Bridge Regional School,Grade 9,21,21,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,1,3,Meadow Bridge Regional School,Grade 10,30,30,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,1,4,Meadow Bridge Regional School,Grade 11,33,33,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,1,5,Meadow Bridge Regional School,Grade 12,35,35,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,1,6,Meadow Bridge Regional School,Grades 9–12,119,119,Sum of four grade counts,calculated
+WVU Tech,data.html,17,2,2,Midland Trail High School,Grade 9,106,106,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,2,3,Midland Trail High School,Grade 10,105,105,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,2,4,Midland Trail High School,Grade 11,101,101,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,2,5,Midland Trail High School,Grade 12,86,86,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,2,6,Midland Trail High School,Grades 9–12,398,398,Sum of four grade counts,calculated
+WVU Tech,data.html,17,2,7,Midland Trail High School,Counselor FTE 2023–24,2,2,Federal CRDC 2023–24,primary
+WVU Tech,data.html,17,3,2,Oak Hill High School,Grade 9,276,276,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,3,3,Oak Hill High School,Grade 10,259,259,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,3,4,Oak Hill High School,Grade 11,258,258,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,3,5,Oak Hill High School,Grade 12,264,264,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,3,6,Oak Hill High School,Grades 9–12,"1,057",1057,Sum of four grade counts,calculated
+WVU Tech,data.html,17,3,7,Oak Hill High School,Counselor FTE 2023–24,3,3,Federal CRDC 2023–24,primary
+WVU Tech,data.html,17,3,8,Oak Hill High School,Sources,NCES · Oak Hill High School · 540030000200 ↗ · CRDC · local school record ↗,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,17,4,2,Nicholas County High,Grade 9,193,193,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,4,3,Nicholas County High,Grade 10,165,165,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,4,4,Nicholas County High,Grade 11,178,178,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,4,5,Nicholas County High,Grade 12,172,172,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,4,6,Nicholas County High,Grades 9–12,708,708,Sum of four grade counts,calculated
+WVU Tech,data.html,17,4,7,Nicholas County High,Counselor FTE 2023–24,2,2,Federal CRDC 2023–24,primary
+WVU Tech,data.html,17,4,8,Nicholas County High,Sources,NCES · Nicholas County High · 540102000843 ↗ · CRDC · local school record ↗,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,17,5,2,Richwood High,Grade 9,80,80,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,5,3,Richwood High,Grade 10,63,63,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,5,4,Richwood High,Grade 11,76,76,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,5,5,Richwood High,Grade 12,80,80,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,5,6,Richwood High,Grades 9–12,299,299,Sum of four grade counts,calculated
+WVU Tech,data.html,17,5,7,Richwood High,Counselor FTE 2023–24,1,1,Federal CRDC 2023–24,primary
+WVU Tech,data.html,17,6,2,Independence High School,Grade 9,173,173,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,6,3,Independence High School,Grade 10,148,148,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,6,4,Independence High School,Grade 11,152,152,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,6,5,Independence High School,Grade 12,124,124,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,6,6,Independence High School,Grades 9–12,597,597,Sum of four grade counts,calculated
+WVU Tech,data.html,17,6,7,Independence High School,Counselor FTE 2023–24,3,3,Federal CRDC 2023–24,primary
+WVU Tech,data.html,17,7,2,Liberty High School,Grade 9,125,125,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,7,3,Liberty High School,Grade 10,114,114,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,7,4,Liberty High School,Grade 11,125,125,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,7,5,Liberty High School,Grade 12,94,94,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,7,6,Liberty High School,Grades 9–12,458,458,Sum of four grade counts,calculated
+WVU Tech,data.html,17,7,7,Liberty High School,Counselor FTE 2023–24,1,1,Federal CRDC 2023–24,primary
+WVU Tech,data.html,17,8,2,Shady Spring High School,Grade 9,193,193,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,8,3,Shady Spring High School,Grade 10,174,174,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,8,4,Shady Spring High School,Grade 11,187,187,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,8,5,Shady Spring High School,Grade 12,200,200,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,8,6,Shady Spring High School,Grades 9–12,754,754,Sum of four grade counts,calculated
+WVU Tech,data.html,17,8,7,Shady Spring High School,Counselor FTE 2023–24,3,3,Federal CRDC 2023–24,primary
+WVU Tech,data.html,17,9,2,Woodrow Wilson High School,Grade 9,388,388,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,9,3,Woodrow Wilson High School,Grade 10,330,330,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,9,4,Woodrow Wilson High School,Grade 11,284,284,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,9,5,Woodrow Wilson High School,Grade 12,282,282,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,9,6,Woodrow Wilson High School,Grades 9–12,"1,284",1284,Sum of four grade counts,calculated
+WVU Tech,data.html,17,9,7,Woodrow Wilson High School,Counselor FTE 2023–24,4,4,Federal CRDC 2023–24,primary
+WVU Tech,data.html,17,9,8,Woodrow Wilson High School,Sources,NCES · Woodrow Wilson High School · 540123000991 ↗ · CRDC · local school record ↗,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,17,10,2,Wyoming County East High,Grade 9,116,116,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,10,3,Wyoming County East High,Grade 10,129,129,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,10,4,Wyoming County East High,Grade 11,100,100,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,10,5,Wyoming County East High,Grade 12,104,104,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,10,6,Wyoming County East High,Grades 9–12,449,449,Sum of four grade counts,calculated
+WVU Tech,data.html,17,10,7,Wyoming County East High,Counselor FTE 2023–24,2,2,Federal CRDC 2023–24,primary
+WVU Tech,data.html,17,10,8,Wyoming County East High,Sources,NCES · Wyoming County East High · 540165001028 ↗ · CRDC · local school record ↗,,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,17,11,2,Westside High,Grade 9,127,127,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,11,3,Westside High,Grade 10,130,130,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,11,4,Westside High,Grade 11,132,132,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,11,5,Westside High,Grade 12,120,120,"NCES CCD 2024–25, subtotal 4 by grade",primary
+WVU Tech,data.html,17,11,6,Westside High,Grades 9–12,509,509,Sum of four grade counts,calculated
+WVU Tech,data.html,17,11,7,Westside High,Counselor FTE 2023–24,2,2,Federal CRDC 2023–24,primary
+WVU Tech,data.html,18,1,2,Fayette County,Households with computer,88.8%,88.8,ACS digital access,primary
+WVU Tech,data.html,18,1,3,Fayette County,Households with broadband,82.7%,82.7,ACS digital access,primary
+WVU Tech,data.html,18,1,4,Fayette County,Mean commute (workers 16+),30.1 min,30.1,ACS B08013 / B08303,primary
+WVU Tech,data.html,18,2,2,Raleigh County,Households with computer,88.1%,88.1,ACS digital access,primary
+WVU Tech,data.html,18,2,3,Raleigh County,Households with broadband,76.3%,76.3,ACS digital access,primary
+WVU Tech,data.html,18,2,4,Raleigh County,Mean commute (workers 16+),23.6 min,23.6,ACS B08013 / B08303,primary
+WVU Tech,data.html,18,3,2,Nicholas County,Households with computer,90.0%,90.0,ACS digital access,primary
+WVU Tech,data.html,18,3,3,Nicholas County,Households with broadband,83.2%,83.2,ACS digital access,primary
+WVU Tech,data.html,18,3,4,Nicholas County,Mean commute (workers 16+),33.1 min,33.1,ACS B08013 / B08303,primary
+WVU Tech,data.html,18,4,2,Wyoming County,Households with computer,82.4%,82.4,ACS digital access,primary
+WVU Tech,data.html,18,4,3,Wyoming County,Households with broadband,77.0%,77.0,ACS digital access,primary
+WVU Tech,data.html,18,4,4,Wyoming County,Mean commute (workers 16+),33.1 min,33.1,ACS B08013 / B08303,primary
+WVU Tech,data.html,18,5,2,West Virginia,Households with computer,91.2%,91.2,ACS digital access,primary
+WVU Tech,data.html,18,5,3,West Virginia,Households with broadband,86.1%,86.1,ACS digital access,primary
+WVU Tech,data.html,18,5,4,West Virginia,Mean commute (workers 16+),26.6 min,26.6,ACS B08013 / B08303,primary
+WVU Tech,data.html,18,6,2,United States,Households with computer,95.5%,95.5,ACS digital access,primary
+WVU Tech,data.html,18,6,3,United States,Households with broadband,91.0%,91.0,ACS digital access,primary
+WVU Tech,data.html,18,6,4,United States,Mean commute (workers 16+),26.4 min,26.4,ACS B08013 / B08303,primary
+WVU Tech,data.html,20,2,4,FIT (Fayette),Source,"Oak Hill · school news, p. 27 · Fayette Institute of Technology · school office",,Context or narrative. No numeric claim certified.,context
+WVU Tech,data.html,20,5,2,WVU Tech / WVDE,Published offering,Governor’s Computer Science Institute hosted at Tech for three summers beginning in 2026.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,index.html,1,1,2,Fayette ›,Attendance,93.34%,92.44,WVDE Balanced Scorecard compared with ZoomWV. Unresolved. Compare both rates before citing.,disagrees
+WVU Tech,index.html,1,1,3,Fayette ›,Low SES,51.7%,51.7,Low SES count divided by enrollment,calculated
+WVU Tech,index.html,1,1,4,Fayette ›,Grad.,92.11%,92.11,WVDE graduation and SAIPE 2025,primary
+WVU Tech,index.html,1,1,5,Fayette ›,Poverty,17.2%,17.2,WVDE graduation and SAIPE 2025,primary
+WVU Tech,index.html,1,2,2,Raleigh ›,Attendance,90.55%,90.55,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,index.html,1,2,3,Raleigh ›,Low SES,61.8%,61.8,Low SES count divided by enrollment,calculated
+WVU Tech,index.html,1,2,4,Raleigh ›,Grad.,92.10%,92.1,WVDE graduation and SAIPE 2025,primary
+WVU Tech,index.html,1,2,5,Raleigh ›,Poverty,23.6%,23.6,WVDE graduation and SAIPE 2025,primary
+WVU Tech,index.html,1,3,2,Nicholas ›,Attendance,92.77%,92.77,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,index.html,1,3,3,Nicholas ›,Low SES,54.5%,54.5,Low SES count divided by enrollment,calculated
+WVU Tech,index.html,1,3,4,Nicholas ›,Grad.,95.80%,95.8,WVDE graduation and SAIPE 2025,primary
+WVU Tech,index.html,1,3,5,Nicholas ›,Poverty,18.4%,18.4,WVDE graduation and SAIPE 2025,primary
+WVU Tech,index.html,1,4,2,Wyoming ›,Attendance,89.78%,89.78,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,index.html,1,4,3,Wyoming ›,Low SES,64.0%,64.0,Low SES count divided by enrollment,calculated
+WVU Tech,index.html,1,4,4,Wyoming ›,Grad.,92.86%,92.86,WVDE graduation and SAIPE 2025,primary
+WVU Tech,index.html,1,4,5,Wyoming ›,Poverty,22.8%,22.8,WVDE graduation and SAIPE 2025,primary
+WVU Tech,index.html,1,5,2,WV,Attendance,92.30%,92.30,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,index.html,1,5,3,WV,Low SES,50.8%,50.8,Low SES count divided by enrollment,calculated
+WVU Tech,index.html,1,5,4,WV,Grad.,92.80%,92.8,WVDE graduation and SAIPE 2025,primary
+WVU Tech,index.html,1,5,5,WV,Poverty,16.8%,16.8,WVDE graduation and SAIPE 2025,primary
+WVU Tech,overview.html,1,1,2,Low family income,Pts,4,4,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,1,1,3,Low family income,Evidence / documents to gather,Compare 2025 SAIPE district estimates with ACS family poverty. Check family income and margins of error for the proposed counties.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,overview.html,1,2,2,Low adult educational attainment,Pts,4,4,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,1,2,3,Low adult educational attainment,Evidence / documents to gather,2020–24 ACS high school and bachelor’s attainment gathered; see data page. Obtain detailed categories and margins of error.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,overview.html,1,3,2,High target-school dropout rates,Pts,4,4,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,1,3,3,High target-school dropout rates,Evidence / documents to gather,County dropout trends and class-of-2025 school graduation rates collected. Request actual school-level annual dropout counts/rates and denom,,Context or narrative. No numeric claim certified.,context
+WVU Tech,overview.html,1,4,2,Low college-going rates,Pts,4,4,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,1,4,3,Low college-going rates,Evidence / documents to gather,Rates cover all 11 schools for 2024 and 2025 and the seven current schools for 2019–23. Review the rates and request cohort counts from WVHE,,Context or narrative. No numeric claim certified.,context
+WVU Tech,overview.html,1,4,4,Low college-going rates,Sources / partners to engage,WVHEPC/P-20; school counselors,,Context or narrative. No numeric claim certified.,context
+WVU Tech,overview.html,1,5,2,High student-to-counselor ratios,Pts,4,4,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,1,5,3,High student-to-counselor ratios,Evidence / documents to gather,2026–27 enrollment and preliminary counselor ratios collected. Confirm certified counselor FTE and current grades 9–12 counts for mixed-grad,,Context or narrative. No numeric claim certified.,context
+WVU Tech,overview.html,1,6,2,"Unmet academic, social and economic needs",Pts,4,4,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,2,1,2,GPA,Pts,1,1,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,2,1,3,GPA,Evidence / documents to gather,Participants served during the project year with an end-of-year cumulative GPA of at least 2.5 on a 4.0 scale. Check APR baselines and appro,,Context or narrative. No numeric claim certified.,context
+WVU Tech,overview.html,2,2,2,Standardized tests,Pts,1,1,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,2,3,2,Secondary retention/graduation,Pts,2,2,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,2,4,2,Rigorous program of study,Pts,1,1,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,2,4,3,Rigorous program of study,Evidence / documents to gather,Current and prior UB participants who graduated this school year with a regular diploma and met a rigorous program definition on profile pag,,Context or narrative. No numeric claim certified.,context
+WVU Tech,overview.html,2,5,2,Postsecondary enrollment,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,2,6,2,Postsecondary completion,Pts,1,1,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,3,1,2,Communicate project goals,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,3,2,2,"Identify, recruit and select participants",Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,3,3,2,Assess and monitor individual needs,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,3,4,2,Organizational location,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,3,5,2,Academic-year and summer services,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,3,5,3,Academic-year and summer services,Evidence / documents to gather,"Service calendar, visit cadence, tutoring/core coursework, summer residential schedule, AP1 pathway and AP3 AI learning modules. Show dose, ",,Context or narrative. No numeric claim certified.,context
+WVU Tech,overview.html,3,6,2,Timeline,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,3,7,2,Effective administration,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,3,8,2,Use resources and coordinate services,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,3,9,2,Work with families and schools,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,3,10,2,Track graduates,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,4,1,2,Institutional resources,Pts,8,8,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,4,2,2,Written community commitments,Pts,8,8,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,5,1,2,Director qualifications,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,5,2,2,Other personnel qualifications,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,5,3,2,Employ people who overcame similar barriers,Pts,2,2,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,6,1,2,Adequate budget for services,Pts,3,3,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,6,2,2,Reasonable costs for scope/objectives,Pts,2,2,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,6,2,3,Reasonable costs for scope/objectives,Evidence / documents to gather,"Document estimates and rates, vendor quotes, per-participant costs, scaling assumptions, recurring vs carryforward resources; reconcile prof",,Context or narrative. No numeric claim certified.,context
+WVU Tech,overview.html,7,1,2,Quantitative and qualitative measures,Pts,4,4,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,overview.html,7,2,2,Measurable progress toward objectives,Pts,4,4,FY 2027 notice and 34 CFR 645.31,primary
+WVU Tech,schools.html,1,1,2,West Virginia,Attendance,92.30%,92.30,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,2,2,Fayette County Current,Attendance,93.34%,92.44,WVDE Balanced Scorecard compared with ZoomWV. Unresolved. Compare both rates before citing.,disagrees
+WVU Tech,schools.html,1,2,3,Fayette County Current,vs. WV points,+1.04,1.04,Published attendance minus WV. Arithmetic only. Comparison on hold for Fayette.,calculated
+WVU Tech,schools.html,1,3,2,Meadow Bridge Regional PK–12,Attendance,94.04%,94.04,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,3,3,Meadow Bridge Regional PK–12,vs. WV points,+1.74,1.74,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,3,4,Meadow Bridge Regional PK–12,vs. district points,+0.70,0.70,Published attendance minus district. Arithmetic only. Comparison on hold for Fayette.,calculated
+WVU Tech,schools.html,1,4,2,Midland Trail High 6–12,Attendance,93.94%,93.94,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,4,3,Midland Trail High 6–12,vs. WV points,+1.64,1.64,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,4,4,Midland Trail High 6–12,vs. district points,+0.60,0.60,Published attendance minus district. Arithmetic only. Comparison on hold for Fayette.,calculated
+WVU Tech,schools.html,1,5,2,Oak Hill High,Attendance,93.97%,93.97,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,5,3,Oak Hill High,vs. WV points,+1.67,1.67,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,5,4,Oak Hill High,vs. district points,+0.63,0.63,Published attendance minus district. Arithmetic only. Comparison on hold for Fayette.,calculated
+WVU Tech,schools.html,1,6,2,Nicholas County Proposed,Attendance,92.77%,92.77,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,6,3,Nicholas County Proposed,vs. WV points,+0.47,0.47,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,7,2,Nicholas County High,Attendance,91.49%,91.49,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,7,3,Nicholas County High,vs. WV points,−0.81,-0.81,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,7,4,Nicholas County High,vs. district points,−1.28,-1.28,Published attendance minus district,calculated
+WVU Tech,schools.html,1,8,2,Richwood High,Attendance,91.70%,91.70,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,8,3,Richwood High,vs. WV points,−0.60,-0.60,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,8,4,Richwood High,vs. district points,−1.07,-1.07,Published attendance minus district,calculated
+WVU Tech,schools.html,1,9,2,Raleigh County Current,Attendance,90.55%,90.55,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,9,3,Raleigh County Current,vs. WV points,−1.75,-1.75,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,10,2,Independence High,Attendance,88.28%,88.28,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,10,3,Independence High,vs. WV points,−4.02,-4.02,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,10,4,Independence High,vs. district points,−2.27,-2.27,Published attendance minus district,calculated
+WVU Tech,schools.html,1,11,2,Liberty High,Attendance,88.52%,88.52,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,11,3,Liberty High,vs. WV points,−3.78,-3.78,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,11,4,Liberty High,vs. district points,−2.03,-2.03,Published attendance minus district,calculated
+WVU Tech,schools.html,1,12,2,Shady Spring High,Attendance,91.22%,91.22,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,12,3,Shady Spring High,vs. WV points,−1.08,-1.08,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,12,4,Shady Spring High,vs. district points,+0.67,0.67,Published attendance minus district,calculated
+WVU Tech,schools.html,1,13,2,Woodrow Wilson High,Attendance,90.29%,90.29,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,13,3,Woodrow Wilson High,vs. WV points,−2.01,-2.01,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,13,4,Woodrow Wilson High,vs. district points,−0.26,-0.26,Published attendance minus district,calculated
+WVU Tech,schools.html,1,14,2,Wyoming County Proposed,Attendance,89.78%,89.78,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,14,3,Wyoming County Proposed,vs. WV points,−2.52,-2.52,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,15,2,Wyoming County East High,Attendance,87.70%,87.70,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,15,3,Wyoming County East High,vs. WV points,−4.60,-4.60,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,15,4,Wyoming County East High,vs. district points,−2.08,-2.08,Published attendance minus district,calculated
+WVU Tech,schools.html,1,16,2,Westside High,Attendance,86.43%,86.43,WVDE Balanced Scorecard compared with ZoomWV,primary
+WVU Tech,schools.html,1,16,3,Westside High,vs. WV points,−5.87,-5.87,Published attendance minus WV,calculated
+WVU Tech,schools.html,1,16,4,Westside High,vs. district points,−3.35,-3.35,Published attendance minus district,calculated
+WVU Tech,schools.html,2,1,2,West Virginia,All grades,"241,024",241024,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,1,4,West Virginia,Low SES students,"122,377",122377,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,1,5,West Virginia,Low SES share,50.77%,50.77,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,2,2,Fayette County Current,All grades,"5,222",5222,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,2,3,Fayette County Current,Grades 9–12¹,"1,573",1573,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,2,4,Fayette County Current,Low SES students,"2,699",2699,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,2,5,Fayette County Current,Low SES share,51.69%,51.69,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,3,2,Meadow Bridge Regional PK–12,All grades,403,403,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,3,4,Meadow Bridge Regional PK–12,Low SES students,188,188,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,3,5,Meadow Bridge Regional PK–12,Low SES share,46.65%,46.65,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,3,6,Meadow Bridge Regional PK–12,Counselors 2026–27²,1 shared · Staff ↗,1,"Reported counselor headcount, local confirmation. Obtain a dated record before citation.",provisional
+WVU Tech,schools.html,2,4,2,Midland Trail High 6–12,All grades,616,616,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,4,4,Midland Trail High 6–12,Low SES students,260,260,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,4,5,Midland Trail High 6–12,Low SES share,42.21%,42.21,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,4,6,Midland Trail High 6–12,Counselors 2026–27²,1 · Staff ↗,1,"Reported counselor headcount, local confirmation. Obtain a dated record before citation.",provisional
+WVU Tech,schools.html,2,5,2,Oak Hill High,All grades,"1,057",1057,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,5,3,Oak Hill High,Grades 9–12¹,"1,057",1057,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,5,4,Oak Hill High,Low SES students,513,513,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,5,5,Oak Hill High,Low SES share,48.53%,48.53,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,5,6,Oak Hill High,Counselors 2026–27²,3 ↗,3,"Reported counselor headcount, local confirmation. Obtain a dated record before citation.",provisional
+WVU Tech,schools.html,2,6,2,3 selected campuses,All grades,"2,076",2076,Sum of listed schools,calculated
+WVU Tech,schools.html,2,6,4,3 selected campuses,Low SES students,961,961,Sum of listed schools,calculated
+WVU Tech,schools.html,2,6,5,3 selected campuses,Low SES share,46.29%,46.29,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,7,2,Nicholas County Proposed,All grades,"3,189",3189,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,7,3,Nicholas County Proposed,Grades 9–12¹,"1,007",1007,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,7,4,Nicholas County Proposed,Low SES students,"1,737",1737,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,7,5,Nicholas County Proposed,Low SES share,54.47%,54.47,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,8,2,Nicholas County High,All grades,708,708,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,8,3,Nicholas County High,Grades 9–12¹,708,708,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,8,4,Nicholas County High,Low SES students,317,317,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,8,5,Nicholas County High,Low SES share,44.77%,44.77,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,8,6,Nicholas County High,Counselors 2026–27²,2 · Staff ↗,2,"Reported counselor headcount, local confirmation. Obtain a dated record before citation.",provisional
+WVU Tech,schools.html,2,9,2,Richwood High,All grades,298,298,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,9,3,Richwood High,Grades 9–12¹,298,298,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,9,4,Richwood High,Low SES students,172,172,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,9,5,Richwood High,Low SES share,57.72%,57.72,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,9,6,Richwood High,Counselors 2026–27²,≥1 · Staff ↗,1,"Reported counselor headcount, local confirmation. Obtain a dated record before citation.",provisional
+WVU Tech,schools.html,2,10,2,2 selected campuses,All grades,"1,006",1006,Sum of listed schools,calculated
+WVU Tech,schools.html,2,10,4,2 selected campuses,Low SES students,489,489,Sum of listed schools,calculated
+WVU Tech,schools.html,2,10,5,2 selected campuses,Low SES share,48.61%,48.61,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,11,2,Raleigh County Current,All grades,"10,287",10287,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,11,3,Raleigh County Current,Grades 9–12¹,"3,093",3093,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,11,4,Raleigh County Current,Low SES students,"6,353",6353,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,11,5,Raleigh County Current,Low SES share,61.76%,61.76,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,12,2,Independence High,All grades,597,597,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,12,3,Independence High,Grades 9–12¹,597,597,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,12,4,Independence High,Low SES students,371,371,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,12,5,Independence High,Low SES share,62.14%,62.14,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,12,6,Independence High,Counselors 2026–27²,2 · Staff ↗,2,"Reported counselor headcount, local confirmation. Obtain a dated record before citation.",provisional
+WVU Tech,schools.html,2,13,2,Liberty High,All grades,458,458,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,13,3,Liberty High,Grades 9–12¹,458,458,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,13,4,Liberty High,Low SES students,259,259,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,13,5,Liberty High,Low SES share,56.55%,56.55,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,13,6,Liberty High,Counselors 2026–27²,2 · Staff ↗,2,"Reported counselor headcount, local confirmation. Obtain a dated record before citation.",provisional
+WVU Tech,schools.html,2,14,2,Shady Spring High,All grades,754,754,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,14,3,Shady Spring High,Grades 9–12¹,754,754,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,14,4,Shady Spring High,Low SES students,319,319,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,14,5,Shady Spring High,Low SES share,42.31%,42.31,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,14,6,Shady Spring High,Counselors 2026–27²,3 · Staff ↗,3,"Reported counselor headcount, local confirmation. Obtain a dated record before citation.",provisional
+WVU Tech,schools.html,2,15,2,Woodrow Wilson High,All grades,"1,284",1284,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,15,3,Woodrow Wilson High,Grades 9–12¹,"1,284",1284,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,15,4,Woodrow Wilson High,Low SES students,729,729,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,15,5,Woodrow Wilson High,Low SES share,56.78%,56.78,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,15,6,Woodrow Wilson High,Counselors 2026–27²,4 · Staff ↗,4,"Reported counselor headcount, local confirmation. Obtain a dated record before citation.",provisional
+WVU Tech,schools.html,2,16,2,4 selected campuses,All grades,"3,093",3093,Sum of listed schools,calculated
+WVU Tech,schools.html,2,16,4,4 selected campuses,Low SES students,"1,678",1678,Sum of listed schools,calculated
+WVU Tech,schools.html,2,16,5,4 selected campuses,Low SES share,54.25%,54.25,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,17,2,Wyoming County Proposed,All grades,"3,266",3266,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,17,3,Wyoming County Proposed,Grades 9–12¹,955,955,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,17,4,Wyoming County Proposed,Low SES students,"2,089",2089,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,17,5,Wyoming County Proposed,Low SES share,63.96%,63.96,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,18,2,Wyoming County East High,All grades,446,446,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,18,3,Wyoming County East High,Grades 9–12¹,446,446,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,18,4,Wyoming County East High,Low SES students,253,253,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,18,5,Wyoming County East High,Low SES share,56.73%,56.73,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,18,6,Wyoming County East High,Counselors 2026–27²,≥1 · Staff ↗,1,"Reported counselor headcount, local confirmation. Obtain a dated record before citation.",provisional
+WVU Tech,schools.html,2,19,2,Westside High,All grades,507,507,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,19,3,Westside High,Grades 9–12¹,507,507,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,19,4,Westside High,Low SES students,290,290,"Local enrollment and low-SES CSV, ZoomWV",local
+WVU Tech,schools.html,2,19,5,Westside High,Low SES share,57.20%,57.20,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,2,19,6,Westside High,Counselors 2026–27²,≥1 · Staff ↗,1,"Reported counselor headcount, local confirmation. Obtain a dated record before citation.",provisional
+WVU Tech,schools.html,2,20,2,2 selected campuses,All grades,953,953,Sum of listed schools,calculated
+WVU Tech,schools.html,2,20,4,2 selected campuses,Low SES students,543,543,Sum of listed schools,calculated
+WVU Tech,schools.html,2,20,5,2 selected campuses,Low SES share,56.98%,56.98,Low SES count divided by enrollment,calculated
+WVU Tech,schools.html,3,1,2,West Virginia,Graduation four years,92.80%,92.8,WVDE graduation,primary
+WVU Tech,schools.html,3,1,3,West Virginia,Low SES graduation,88.72%,88.72,WVDE graduation,primary
+WVU Tech,schools.html,3,1,4,West Virginia,Promoted all grades,97.41%,97.41,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,1,5,West Virginia,Promoted / total decisions,"248,200 / 254,790","248200, 254790","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,1,6,West Virginia,Dropout grades 7–12,0.6%,0.6,"Graduation/promotion CSV, ZoomWV",local
+WVU Tech,schools.html,3,2,2,Fayette County Current,Graduation four years,92.11%,92.11,WVDE graduation,primary
+WVU Tech,schools.html,3,2,3,Fayette County Current,Low SES graduation,89.84%,89.84,WVDE graduation,primary
+WVU Tech,schools.html,3,2,4,Fayette County Current,Promoted all grades,97.85%,97.85,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,2,5,Fayette County Current,Promoted / total decisions,"5,965 / 6,096","5965, 6096","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,2,6,Fayette County Current,Dropout grades 7–12,0.7%,0.7,"Graduation/promotion CSV, ZoomWV",local
+WVU Tech,schools.html,3,3,2,Meadow Bridge Regional PK–12,Graduation four years,94.74%,94.74,WVDE graduation,primary
+WVU Tech,schools.html,3,3,3,Meadow Bridge Regional PK–12,Low SES graduation,90.48%,90.48,WVDE graduation,primary
+WVU Tech,schools.html,3,4,2,Midland Trail High 6–12,Graduation four years,95.60%,95.6,WVDE graduation,primary
+WVU Tech,schools.html,3,4,3,Midland Trail High 6–12,Low SES graduation,94.34%,94.34,WVDE graduation,primary
+WVU Tech,schools.html,3,4,4,Midland Trail High 6–12,Promoted all grades,95.52%,95.52,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,4,5,Midland Trail High 6–12,Promoted / total decisions,320 / 335,"320, 335","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,5,2,Oak Hill High,Graduation four years,90.66%,90.66,WVDE graduation,primary
+WVU Tech,schools.html,3,5,3,Oak Hill High,Low SES graduation,88.46%,88.46,WVDE graduation,primary
+WVU Tech,schools.html,3,5,4,Oak Hill High,Promoted all grades,98.30%,98.30,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,5,5,Oak Hill High,Promoted / total decisions,750 / 763,"750, 763","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,6,2,Nicholas County Proposed,Graduation four years,95.80%,95.8,WVDE graduation,primary
+WVU Tech,schools.html,3,6,3,Nicholas County Proposed,Low SES graduation,92.90%,92.9,WVDE graduation,primary
+WVU Tech,schools.html,3,6,4,Nicholas County Proposed,Promoted all grades,99.33%,99.33,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,6,5,Nicholas County Proposed,Promoted / total decisions,"3,534 / 3,558","3534, 3558","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,6,6,Nicholas County Proposed,Dropout grades 7–12,0.5%,0.5,"Graduation/promotion CSV, ZoomWV",local
+WVU Tech,schools.html,3,7,2,Nicholas County High,Graduation four years,97.73%,97.73,WVDE graduation,primary
+WVU Tech,schools.html,3,7,3,Nicholas County High,Low SES graduation,95.70%,95.7,WVDE graduation,primary
+WVU Tech,schools.html,3,7,4,Nicholas County High,Promoted all grades,99.42%,99.42,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,7,5,Nicholas County High,Promoted / total decisions,684 / 688,"684, 688","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,8,2,Richwood High,Graduation four years,91.86%,91.86,WVDE graduation,primary
+WVU Tech,schools.html,3,8,3,Richwood High,Low SES graduation,88.71%,88.71,WVDE graduation,primary
+WVU Tech,schools.html,3,8,4,Richwood High,Promoted all grades,99.48%,99.48,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,8,5,Richwood High,Promoted / total decisions,384 / 386,"384, 386","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,9,2,Raleigh County Current,Graduation four years,92.10%,92.1,WVDE graduation,primary
+WVU Tech,schools.html,3,9,3,Raleigh County Current,Low SES graduation,88.25%,88.25,WVDE graduation,primary
+WVU Tech,schools.html,3,9,4,Raleigh County Current,Promoted all grades,98.41%,98.41,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,9,5,Raleigh County Current,Promoted / total decisions,"11,063 / 11,242","11063, 11242","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,9,6,Raleigh County Current,Dropout grades 7–12,0.4%,0.4,"Graduation/promotion CSV, ZoomWV",local
+WVU Tech,schools.html,3,10,2,Independence High,Graduation four years,87.22%,87.22,WVDE graduation,primary
+WVU Tech,schools.html,3,10,3,Independence High,Low SES graduation,85.71%,85.71,WVDE graduation,primary
+WVU Tech,schools.html,3,10,4,Independence High,Promoted all grades,98.85%,98.85,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,10,5,Independence High,Promoted / total decisions,600 / 607,"600, 607","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,11,2,Liberty High,Graduation four years,94.06%,94.06,WVDE graduation,primary
+WVU Tech,schools.html,3,11,3,Liberty High,Low SES graduation,91.07%,91.07,WVDE graduation,primary
+WVU Tech,schools.html,3,11,4,Liberty High,Promoted all grades,100.00%,100.00,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,11,5,Liberty High,Promoted / total decisions,539 / 539,"539, 539","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,12,2,Shady Spring High,Graduation four years,96.04%,96.04,WVDE graduation,primary
+WVU Tech,schools.html,3,12,3,Shady Spring High,Low SES graduation,92.65%,92.65,WVDE graduation,primary
+WVU Tech,schools.html,3,12,4,Shady Spring High,Promoted all grades,95.37%,95.37,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,12,5,Shady Spring High,Promoted / total decisions,741 / 777,"741, 777","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,13,2,Woodrow Wilson High,Graduation four years,91.00%,91,WVDE graduation,primary
+WVU Tech,schools.html,3,13,3,Woodrow Wilson High,Low SES graduation,86.67%,86.67,WVDE graduation,primary
+WVU Tech,schools.html,3,13,4,Woodrow Wilson High,Promoted all grades,98.59%,98.59,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,13,5,Woodrow Wilson High,Promoted / total decisions,"1,256 / 1,274","1256, 1274","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,14,2,Wyoming County Proposed,Graduation four years,92.86%,92.86,WVDE graduation,primary
+WVU Tech,schools.html,3,14,3,Wyoming County Proposed,Low SES graduation,90.55%,90.55,WVDE graduation,primary
+WVU Tech,schools.html,3,14,4,Wyoming County Proposed,Promoted all grades,97.34%,97.34,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,14,5,Wyoming County Proposed,Promoted / total decisions,"3,587 / 3,685","3587, 3685","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,14,6,Wyoming County Proposed,Dropout grades 7–12,0.6%,0.6,"Graduation/promotion CSV, ZoomWV",local
+WVU Tech,schools.html,3,15,2,Wyoming County East High,Graduation four years,93.14%,93.14,WVDE graduation,primary
+WVU Tech,schools.html,3,15,3,Wyoming County East High,Low SES graduation,88.33%,88.33,WVDE graduation,primary
+WVU Tech,schools.html,3,15,4,Wyoming County East High,Promoted all grades,99.43%,99.43,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,15,5,Wyoming County East High,Promoted / total decisions,519 / 522,"519, 522","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,schools.html,3,16,2,Westside High,Graduation four years,92.62%,92.62,WVDE graduation,primary
+WVU Tech,schools.html,3,16,3,Westside High,Low SES graduation,92.54%,92.54,WVDE graduation,primary
+WVU Tech,schools.html,3,16,4,Westside High,Promoted all grades,100.00%,100.00,Promoted divided by decisions,calculated
+WVU Tech,schools.html,3,16,5,Westside High,Promoted / total decisions,610 / 610,"610, 610","Graduation/promotion CSV, schoolwide decisions",local
+WVU Tech,source-access.html,1,1,3,Meadow Bridge Regional School AllK12 · Meadow Bridge grade counts,Gr. 9,21,21,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,1,4,Meadow Bridge Regional School AllK12 · Meadow Bridge grade counts,Gr. 10,30,30,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,1,5,Meadow Bridge Regional School AllK12 · Meadow Bridge grade counts,Gr. 11,33,33,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,1,6,Meadow Bridge Regional School AllK12 · Meadow Bridge grade counts,Gr. 12,35,35,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,1,7,Meadow Bridge Regional School AllK12 · Meadow Bridge grade counts,All grades,404,404,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,1,8,Meadow Bridge Regional School AllK12 · Meadow Bridge grade counts,NCES ID,NCES 540030001614 ↗,540030001614,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,2,3,Midland Trail High School,Gr. 9,106,106,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,2,4,Midland Trail High School,Gr. 10,105,105,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,2,5,Midland Trail High School,Gr. 11,101,101,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,2,6,Midland Trail High School,Gr. 12,86,86,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,2,7,Midland Trail High School,All grades,618,618,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,2,8,Midland Trail High School,NCES ID,NCES 540030000191 ↗,540030000191,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,3,3,Oak Hill High School,Gr. 9,276,276,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,3,4,Oak Hill High School,Gr. 10,259,259,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,3,5,Oak Hill High School,Gr. 11,258,258,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,3,6,Oak Hill High School,Gr. 12,264,264,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,3,7,Oak Hill High School,All grades,"1,057",1057,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,3,8,Oak Hill High School,NCES ID,NCES 540030000200 ↗,540030000200,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,4,3,Independence High School,Gr. 9,173,173,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,4,4,Independence High School,Gr. 10,148,148,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,4,5,Independence High School,Gr. 11,152,152,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,4,6,Independence High School,Gr. 12,124,124,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,4,7,Independence High School,All grades,597,597,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,4,8,Independence High School,NCES ID,NCES 540123000958 ↗,540123000958,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,5,3,Liberty High School,Gr. 9,125,125,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,5,4,Liberty High School,Gr. 10,114,114,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,5,5,Liberty High School,Gr. 11,125,125,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,5,6,Liberty High School,Gr. 12,94,94,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,5,7,Liberty High School,All grades,458,458,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,5,8,Liberty High School,NCES ID,NCES 540123000961 ↗,540123000961,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,6,3,Shady Spring High School,Gr. 9,193,193,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,6,4,Shady Spring High School,Gr. 10,174,174,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,6,5,Shady Spring High School,Gr. 11,187,187,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,6,6,Shady Spring High School,Gr. 12,200,200,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,6,7,Shady Spring High School,All grades,754,754,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,6,8,Shady Spring High School,NCES ID,NCES 540123000980 ↗,540123000980,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,7,3,Woodrow Wilson High School,Gr. 9,388,388,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,7,4,Woodrow Wilson High School,Gr. 10,330,330,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,7,5,Woodrow Wilson High School,Gr. 11,284,284,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,7,6,Woodrow Wilson High School,Gr. 12,282,282,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,7,7,Woodrow Wilson High School,All grades,"1,284",1284,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,7,8,Woodrow Wilson High School,NCES ID,NCES 540123000991 ↗,540123000991,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,8,3,Nicholas County High,Gr. 9,193,193,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,8,4,Nicholas County High,Gr. 10,165,165,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,8,5,Nicholas County High,Gr. 11,178,178,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,8,6,Nicholas County High,Gr. 12,172,172,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,8,7,Nicholas County High,All grades,708,708,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,8,8,Nicholas County High,NCES ID,NCES 540102000843 ↗,540102000843,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,9,3,Richwood High,Gr. 9,80,80,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,9,4,Richwood High,Gr. 10,63,63,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,9,5,Richwood High,Gr. 11,76,76,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,9,6,Richwood High,Gr. 12,80,80,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,9,7,Richwood High,All grades,299,299,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,9,8,Richwood High,NCES ID,NCES 540102000847 ↗,540102000847,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,10,3,Wyoming County East High,Gr. 9,116,116,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,10,4,Wyoming County East High,Gr. 10,129,129,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,10,5,Wyoming County East High,Gr. 11,100,100,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,10,6,Wyoming County East High,Gr. 12,104,104,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,10,7,Wyoming County East High,All grades,449,449,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,10,8,Wyoming County East High,NCES ID,NCES 540165001028 ↗,540165001028,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,11,3,Westside High,Gr. 9,127,127,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,11,4,Westside High,Gr. 10,130,130,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,11,5,Westside High,Gr. 11,132,132,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,11,6,Westside High,Gr. 12,120,120,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,11,7,Westside High,All grades,509,509,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,1,11,8,Westside High,NCES ID,NCES 540165001085 ↗,540165001085,NCES CCD 2024–25 school file,primary
+WVU Tech,source-access.html,2,1,2,Meadow Bridge Regional School,Reported counselors,1 shared,1,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+WVU Tech,source-access.html,2,1,3,Meadow Bridge Regional School,What to verify,One counselor shared across the campus. High-school FTE and current grades 9–12 headcount needed. Historical grades 9–12: 119 (2024–25). Cam,,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,1,4,Meadow Bridge Regional School,References,"Meadow Bridge · staff directory, p. 2 ↗ · Fayette County Schools · district news, p. 23 ↗",,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,2,2,Midland Trail High School,Reported counselors,1,1,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+WVU Tech,source-access.html,2,2,3,Midland Trail High School,What to verify,"Directory identifies one HS and one MS counselor. Current grades 9–12 count needed. Historical grades 9–12: 398 (2024–25), implying 398:1 if",,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,3,2,Oak Hill High School,Reported counselors,3,3,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+WVU Tech,source-access.html,2,3,3,Oak Hill High School,What to verify,Three reported by UB and named in February 2026 school post. One of those names now appears on WWHS directory; confirm current third positio,,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,3,4,Oak Hill High School,References,"Oak Hill · school news, p. 16 ↗ · Oak Hill · staff directory, p. 1 ↗ · Oak Hill · staff directory, p. 3 ↗",,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,4,2,Independence High School,Reported counselors,2,2,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+WVU Tech,source-access.html,2,4,3,Independence High School,What to verify,Two counselors listed. Confirm 1.0 FTE each.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,4,4,Independence High School,References,"Independence High · staff directory ↗ · Independence High · staff directory, p. 3 ↗",,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,5,2,Liberty High School,Reported counselors,2,2,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+WVU Tech,source-access.html,2,5,3,Liberty High School,What to verify,One grades 9–10 and one grades 11–12 counselor listed; confirm FTE.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,5,4,Liberty High School,References,"Liberty High · staff directory ↗ · Liberty High · staff directory, p. 3 ↗",,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,6,2,Shady Spring High School,Reported counselors,3,3,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+WVU Tech,source-access.html,2,6,3,Shady Spring High School,What to verify,Three high-school counselors listed. Confirm 1.0 FTE each.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,6,4,Shady Spring High School,References,"Shady Spring · staff directory, p. 1 ↗ · Shady Spring · staff directory, p. 2 ↗",,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,7,2,Woodrow Wilson High School,Reported counselors,4,4,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+WVU Tech,source-access.html,2,7,4,Woodrow Wilson High School,References,"Woodrow Wilson · staff directory, p. 1 ↗ · Woodrow Wilson · staff directory, p. 2 ↗ · Woodrow Wilson · staff directory, p. 3 ↗ · Woodrow Wil",,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,8,2,Nicholas County High,Reported counselors,2,2,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+WVU Tech,source-access.html,2,8,4,Nicholas County High,References,"Nicholas County High · staff directory, p. 2 ↗",,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,9,2,Richwood High,Reported counselors,At least 1,1,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+WVU Tech,source-access.html,2,10,2,Wyoming County East High,Reported counselors,At least 1,1,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+WVU Tech,source-access.html,2,10,4,Wyoming County East High,References,"Wyoming East · staff directory ↗ · Wyoming East · school news, p. 27 ↗",,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,2,11,2,Westside High,Reported counselors,At least 1,1,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+WVU Tech,source-access.html,2,11,4,Westside High,References,"Westside High · staff directory, p. 2 ↗",,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,3,2,2,Midland Trail High School,Counselor FTE,2,2,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,2,3,Midland Trail High School,AP students,56,56,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,2,4,Midland Trail High School,Dual enrollment,38,38,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,3,2,Oak Hill High School,Counselor FTE,3,3,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,3,3,Oak Hill High School,AP students,72,72,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,3,4,Oak Hill High School,Dual enrollment,103,103,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,4,2,Independence High School,Counselor FTE,3,3,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,4,3,Independence High School,AP students,45,45,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,4,4,Independence High School,Dual enrollment,34,34,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,5,2,Liberty High School,Counselor FTE,1,1,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,5,3,Liberty High School,AP students,62,62,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,5,4,Liberty High School,Dual enrollment,60,60,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,6,2,Shady Spring High School,Counselor FTE,3,3,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,6,3,Shady Spring High School,AP students,170,170,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,6,4,Shady Spring High School,Dual enrollment,39,39,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,7,2,Woodrow Wilson High School,Counselor FTE,4,4,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,7,3,Woodrow Wilson High School,AP students,260,260,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,7,4,Woodrow Wilson High School,Dual enrollment,141,141,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,8,2,Nicholas County High,Counselor FTE,2,2,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,8,3,Nicholas County High,AP students,12,12,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,8,4,Nicholas County High,Dual enrollment,39,39,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,9,2,Richwood High,Counselor FTE,1,1,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,9,4,Richwood High,Dual enrollment,27,27,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,10,2,Wyoming County East High,Counselor FTE,2,2,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,10,3,Wyoming County East High,AP students,41,41,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,10,4,Wyoming County East High,Dual enrollment,23,23,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,11,2,Westside High,Counselor FTE,2,2,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,11,3,Westside High,AP students,69,69,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,3,11,4,Westside High,Dual enrollment,27,27,"Federal CRDC public-use school data, 2023–24",primary
+WVU Tech,source-access.html,4,4,2,College Board AP report,What to check,"Ask AP coordinators for students tested, exams taken and scores of 3 or higher.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,source-access.html,4,5,3,"WV KIDS COUNT 2026, p. 22",Related resource,WVDE 2024–25 (XLSX) ↗,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,1,1,2,USAspending · P047A221122,Source / direct link,USAspending · P047A221122,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,1,2,2,School allocation and eligibility FY 2027,Source / direct link,"Program profile, p. 1 U.S. Education Department · 2027 UB assurances (PDF)",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,1,3,2,WVU routing and federal deadlines FY 2027,Source / direct link,WVU OSP proposal preparation (local) FY 2027 UB notice · p. 20 (PDF) Submission timeline,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,1,3,3,WVU routing and federal deadlines FY 2027,Use in the application / verification,OSP must receive the approved application through WRAP at least five working days before the federal deadline. January 22 is a proposed inte,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,1,4,2,FY 2027 Upward Bound competition FY 2027,Source / direct link,Grants.gov · 2027 UB opportunity ED-GRANT-27-014 Application attachments and forms,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,1,5,2,Application notice and instructions FY 2027,Source / direct link,U.S. Education Department · FY 2027 Upward Bound notice (PDF) FY 2027 UB notice · p. 7 (PDF) FY 2027 UB notice · p. 14 (PDF) Application ins,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,1,6,2,Upward Bound selection & prior experience,Source / direct link,34 CFR 645.30 — selection process 34 CFR 645.31 — selection criteria 34 CFR 645.32 — prior experience,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,1,7,2,Accessible application materials,Source / direct link,Section508.gov accessible PDF guidance,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,1,3,Median family income across four counties ACS 2020–24,Use in the application / verification,"Fayette $68,726, Raleigh $67,210, Nicholas $76,777 and Wyoming $56,547. West Virginia $77,710. Check margins of error for the proposed count",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,2,2,Children under 18 in poverty ACS 2020–24,Source / direct link,Census B17001 County estimates and counts,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,2,3,Children under 18 in poverty ACS 2020–24,Use in the application / verification,"Among children with known poverty status, 8,798 of 32,136 (27.4%) across the four counties, compared with 21.5% in WV and 16.1% nationwide. ",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,3,2,Poverty in the four districts and West Virginia 2025 · ages 5–17,Source / direct link,SAIPE tables and citations Census SAIPE · 2025 WV districts (TXT) 55-district calculations,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,3,3,Poverty in the four districts and West Virginia 2025 · ages 5–17,Use in the application / verification,"Four districts combined, 4,917 of 23,272 (21.1%). State district total, 43,394 of 258,608 (16.8%). Sum the counts before dividing. See 2024 ",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,4,2,Fayette County Income and poverty,Source / direct link,"Families below poverty Children under 18 District poverty, ages 5–17",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,4,3,Fayette County Income and poverty,Use in the application / verification,"ACS 2020–24 family poverty 13.6%, under-18 poverty 28.9%. SAIPE 2025 district rate 17.2%.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,5,2,Raleigh County Income and poverty,Source / direct link,"Families below poverty Children under 18 District poverty, ages 5–17",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,5,3,Raleigh County Income and poverty,Use in the application / verification,"ACS 2020–24 family poverty 17.2%, under-18 poverty 31.8%. SAIPE 2025 district rate 23.6%.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,6,2,Nicholas County Income and poverty,Source / direct link,"Families below poverty Children under 18 District poverty, ages 5–17",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,6,3,Nicholas County Income and poverty,Use in the application / verification,"ACS 2020–24 family poverty 8.3%, under-18 poverty 16.6%. SAIPE 2025 district rate 18.4%.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,7,2,Wyoming County Income and poverty,Source / direct link,"Families below poverty Children under 18 District poverty, ages 5–17",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,7,3,Wyoming County Income and poverty,Use in the application / verification,"ACS 2020–24 family poverty 19.6%, under-18 poverty 21.6%. SAIPE 2025 district rate 22.8%.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,8,2,School-age poverty by school district 2024 SAIPE,Source / direct link,Census SAIPE · 2024 WV districts (TXT) District counts and file fields 2024 district table and citation,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,8,3,School-age poverty by school district 2024 SAIPE,Use in the application / verification,"School-age population and related children ages 5–17 in poverty; 55 West Virginia districts. File dated February 17, 2026.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,9,2,Median family income 2020–24 ACS,Source / direct link,ACS B19113,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,9,3,Median family income 2020–24 ACS,Use in the application / verification,"Median family income estimates and 90% margins of error; Fayette, Raleigh, WV and U.S.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,10,2,Families below poverty 2020–24 ACS,Source / direct link,ACS S1702,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,2,10,3,Families below poverty 2020–24 ACS,Use in the application / verification,Family poverty and poverty among families with related children under 18; estimates and margins of error.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,3,1,2,Fayette County ACS 2020–24,Source / direct link,FRED · bachelor’s degree ACS S1501,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,3,1,3,Fayette County ACS 2020–24,Use in the application / verification,"Among adults age 25 or older, 15.8% held a bachelor’s degree or higher.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,3,2,2,Raleigh County ACS 2020–24,Source / direct link,FRED · bachelor’s degree ACS S1501,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,3,2,3,Raleigh County ACS 2020–24,Use in the application / verification,"Among adults age 25 or older, 22.5% held a bachelor’s degree or higher.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,3,3,2,Nicholas County ACS 2020–24,Source / direct link,FRED · bachelor’s degree ACS S1501,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,3,3,3,Nicholas County ACS 2020–24,Use in the application / verification,"Among adults age 25 or older, 23.3% held a bachelor’s degree or higher.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,3,4,2,Wyoming County ACS 2020–24,Source / direct link,FRED · bachelor’s degree ACS S1501,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,3,4,3,Wyoming County ACS 2020–24,Use in the application / verification,"Among adults age 25 or older, 13.1% held a bachelor’s degree or higher.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,3,5,3,High school completion and bachelor’s degree or higher 2020–24 ACS,Use in the application / verification,"Adults age 25 and older. County, state and national benchmarks obtained.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,3,6,2,Detailed educational attainment 2020–24 ACS,Source / direct link,ACS S1501,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,3,6,3,Detailed educational attainment 2020–24 ACS,Use in the application / verification,"Retrieve full age 25+ attainment categories, counts and margins of error for the narrative.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,1,2,Graduation by socioeconomic status Class of 2025,Source / direct link,"WVDE ZoomWV · graduation summary Compare schools Preview · Graduation, promotion and dropout · 2024–25",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,2,2,Promotion and retention 2024–25 · decisions across grades,Source / direct link,"WVDE ZoomWV · retention and graduation Compare schools Preview · Graduation, promotion and dropout · 2024–25",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,2,3,Promotion and retention 2024–25 · decisions across grades,Use in the application / verification,Use the Promotion/Retention report. Share promoted = promoted divided by promoted plus students held in grade. Meadow Bridge Regional (103) ,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,3,3,Grade-to-grade advancement Matched records,Use in the application / verification,"Request matched counts for grades 9 to 10, 10 to 11 and 11 to 12. Track transfers separately.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,4,2,Graduation benchmark Class of 2025,Source / direct link,WVDE · 2025 statewide graduation announcement WVDE ZoomWV · graduation summary School comparisons,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,4,3,Graduation benchmark Class of 2025,Use in the application / verification,The statewide four-year rate was 92.8%. Five of 11 schools were below it. Report annual dropout from separate records.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,5,3,"Fayette County District dropout, 2024–25",Use in the application / verification,"Grades 7–12 annual rate 0.7%. Clear filters, select one district and use Total. Request individual school counts.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,6,3,"Raleigh County District dropout, 2024–25",Use in the application / verification,"Grades 7–12 annual rate 0.4%. Clear filters, select one district and use Total. Request individual school counts.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,7,3,"Nicholas County District dropout, 2024–25",Use in the application / verification,"Grades 7–12 annual rate 0.5%. Clear filters, select one district and use Total. Request individual school counts.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,8,3,"Wyoming County District dropout, 2024–25",Use in the application / verification,"Grades 7–12 annual rate 0.6%. Clear filters, select one district and use Total. Request individual school counts.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,9,3,Meadow Bridge Regional School (Fayette) Current school,Use in the application / verification,Class of 2025 four-year graduation rate 94.74%. Request dropout separately.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,10,3,Midland Trail High School (Fayette) Current school,Use in the application / verification,Class of 2025 four-year graduation rate 95.6%. Request dropout separately.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,11,3,Oak Hill High School (Fayette) Current school,Use in the application / verification,Class of 2025 four-year graduation rate 90.66%. Request dropout separately.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,12,3,Independence High School (Raleigh) Current school,Use in the application / verification,Class of 2025 four-year graduation rate 87.22%. Request dropout separately.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,13,3,Liberty High School (Raleigh) Current school,Use in the application / verification,Class of 2025 four-year graduation rate 94.06%. Request dropout separately.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,14,3,Shady Spring High School (Raleigh) Current school,Use in the application / verification,Class of 2025 four-year graduation rate 96.04%. Request dropout separately.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,15,3,Woodrow Wilson High School (Raleigh) Current school,Use in the application / verification,Class of 2025 four-year graduation rate 91%. Request dropout separately.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,16,3,Nicholas County High (Nicholas) Proposed school,Use in the application / verification,Class of 2025 four-year graduation rate 97.73%. Request dropout separately.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,17,3,Richwood High (Nicholas) Proposed school,Use in the application / verification,Class of 2025 four-year graduation rate 91.86%. Request dropout separately.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,18,3,Westside High (Wyoming) Proposed school,Use in the application / verification,Class of 2025 four-year graduation rate 92.62%. Request dropout separately.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,19,3,Wyoming County East High (Wyoming) Proposed school,Use in the application / verification,Class of 2025 four-year graduation rate 93.14%. Request dropout separately.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,20,3,Annual dropout rates (state and county) 2021–22 to 2024–25,Use in the application / verification,WVDE ZoomWV annual grades 7–12 dropout rates; county/state only. Low socioeconomic status and special education subgroup display requires de,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,22,2,Statewide graduation benchmark 2026 data book,Source / direct link,WV KIDS COUNT 2026 data book (local),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,22,3,Statewide graduation benchmark 2026 data book,Use in the application / verification,State cohort graduation benchmark; see p. 22. Secondary publication.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,4,26,2,Historical grade counts 2024–25,Source / direct link,See school-by-school NCES / roster references 2024–25 grade membership table,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,1,3,State college-going benchmark Class of 2025,Use in the application / verification,"Choose Snapshot, year 2025 and Summer/Fall. See the statewide row. The statewide rate was 47.0%. Nine of 11 schools fell below it. School co",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,2,3,Meadow Bridge Regional School (Fayette) Current school,Use in the application / verification,"Class of 2025 summer/fall college-going rate 34.3%. Choose Snapshot and Summer/Fall, then find the county and school.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,3,3,Midland Trail High School (Fayette) Current school,Use in the application / verification,"Class of 2025 summer/fall college-going rate 39%. Choose Snapshot and Summer/Fall, then find the county and school.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,4,3,Oak Hill High School (Fayette) Current school,Use in the application / verification,"Class of 2025 summer/fall college-going rate 40.4%. Choose Snapshot and Summer/Fall, then find the county and school.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,5,3,Independence High School (Raleigh) Current school,Use in the application / verification,"Class of 2025 summer/fall college-going rate 43.8%. Choose Snapshot and Summer/Fall, then find the county and school.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,6,3,Liberty High School (Raleigh) Current school,Use in the application / verification,"Class of 2025 summer/fall college-going rate 40.4%. Choose Snapshot and Summer/Fall, then find the county and school.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,7,3,Shady Spring High School (Raleigh) Current school,Use in the application / verification,"Class of 2025 summer/fall college-going rate 52.5%. Choose Snapshot and Summer/Fall, then find the county and school.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,8,3,Woodrow Wilson High School (Raleigh) Current school,Use in the application / verification,"Class of 2025 summer/fall college-going rate 50.8%. Choose Snapshot and Summer/Fall, then find the county and school.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,9,3,Nicholas County High (Nicholas) Proposed school,Use in the application / verification,"Class of 2025 summer/fall college-going rate 42.9%. Choose Snapshot and Summer/Fall, then find the county and school.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,10,3,Richwood High (Nicholas) Proposed school,Use in the application / verification,"Class of 2025 summer/fall college-going rate 31.6%. Choose Snapshot and Summer/Fall, then find the county and school.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,11,3,Westside High (Wyoming) Proposed school,Use in the application / verification,"Class of 2025 summer/fall college-going rate 37.0%. Choose Snapshot and Summer/Fall, then find the county and school.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,12,3,Wyoming County East High (Wyoming) Proposed school,Use in the application / verification,"Class of 2025 summer/fall college-going rate 32.3%. Choose Snapshot and Summer/Fall, then find the county and school.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,13,2,College-going rate by target school Classes of 2024 and 2025,Source / direct link,"WVHEPC Explorer live Snapshot, classes 2024 and 2025",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,14,2,Historical school college-going rates Classes of 2019–23,Source / direct link,WVHEPC 2024 college-going booklet,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,14,3,Historical school college-going rates Classes of 2019–23,Use in the application / verification,"Five-year series; printed school pages 35, 37, 39, 171, 173, 175 and 177.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,15,2,Statewide comparison rate Class of 2024,Source / direct link,WVHEPC fall 2025 enrollment report,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,5,15,3,Statewide comparison rate Class of 2024,Use in the application / verification,Statewide rate 47.0%; see p. 5.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,1,2,WVDE · 2025–26 counselors and ratios (XLSX),Source / direct link,WVDE · 2025–26 counselors and ratios (XLSX),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,1,3,WVDE · 2025–26 counselors and ratios (XLSX),Use in the application / verification,"Sheet 1 lists positions. Sheet 2 reports district enrollment, counselor FTE and students per FTE. The district totals include all grades. Vi",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,2,2,WVDE · 2025–26 school finance tables,Source / direct link,WVDE · 2025–26 school finance tables,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,3,2,Federal CRDC · 2023–24 school data (ZIP),Source / direct link,Federal CRDC · 2023–24 school data (ZIP),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,4,3,Westside High (Wyoming) Historical enrollment and counselors,Use in the application / verification,Grades 9–12 in 2024–25 totaled 509 in the CCD series. The 2023–24 federal CRDC reports 2 counselor FTE for the full campus. Confirm assigned,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,5,2,Wyoming County East High (Wyoming) Historical enrollment and counselors,Source / direct link,NCES · Wyoming County East High · 540165001028 CRDC · local school record Federal CRDC · public data downloads Grade comparison,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,5,3,Wyoming County East High (Wyoming) Historical enrollment and counselors,Use in the application / verification,Grades 9–12 in 2024–25 totaled 449 in the CCD series. The 2023–24 federal CRDC reports 2 counselor FTE for the full campus. Confirm assigned,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,6,3,Richwood High (Nicholas) Historical enrollment and counselors,Use in the application / verification,Grades 9–12 in 2024–25 totaled 299 in the CCD series. The 2023–24 federal CRDC reports 1 counselor FTE for the full campus. Confirm assigned,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,7,2,Nicholas County High (Nicholas) Historical enrollment and counselors,Source / direct link,NCES · Nicholas County High · 540102000843 CRDC · local school record Federal CRDC · public data downloads Grade comparison,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,7,3,Nicholas County High (Nicholas) Historical enrollment and counselors,Use in the application / verification,Grades 9–12 in 2024–25 totaled 708 in the CCD series. The 2023–24 federal CRDC reports 2 counselor FTE for the full campus. Confirm assigned,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,8,3,Proposed schools and district follow-up Nicholas and Wyoming,Use in the application / verification,Confirm school assignments and dates first. Ask principals or HR for assigned counselor FTE and same-date enrollment for grades 9–12.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,9,2,Meadow Bridge Regional School (Fayette) Current school,Source / direct link,"WVDE ZoomWV · headcount enrollment Meadow Bridge · staff records (local) Fayette County Schools · district news, p. 23",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,9,3,Meadow Bridge Regional School (Fayette) Current school,Use in the application / verification,"2026–27 campus enrollment 389. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2026-12-19.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,10,3,Midland Trail High School (Fayette) Current school,Use in the application / verification,"2026–27 campus enrollment 605. Counselors reported or identified, 1. Verify high school allocation and FTE. Record date 2026-12-19.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,11,2,Oak Hill High School (Fayette) Current school,Source / direct link,"WVDE ZoomWV · headcount enrollment Oak Hill · school news, p. 16 Oak Hill · staff records (local) Oak Hill · staff records (local)",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,11,3,Oak Hill High School (Fayette) Current school,Use in the application / verification,"2026–27 campus enrollment 1062. Counselors reported or identified, 3. Verify high school allocation and FTE. Record date 2026-12-19.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,12,3,Independence High School (Raleigh) Current school,Use in the application / verification,"2026–27 campus enrollment 520. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2026-12-19.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,13,3,Liberty High School (Raleigh) Current school,Use in the application / verification,"2026–27 campus enrollment 415. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2026-12-19.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,14,3,Shady Spring High School (Raleigh) Current school,Use in the application / verification,"2026–27 campus enrollment 751. Counselors reported or identified, 3. Verify high school allocation and FTE. Record date 2026-12-19.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,15,3,Woodrow Wilson High School (Raleigh) Current school,Use in the application / verification,"2026–27 campus enrollment 1309. Counselors reported or identified, 4. Verify high school allocation and FTE. Record date 2026-12-19.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,16,3,Nicholas County High (Nicholas) Proposed school,Use in the application / verification,"2026–27 campus enrollment 627. Counselors reported or identified, 2. Verify high school allocation and FTE. Record date 2027-01-01.",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,17,3,Richwood High (Nicholas) Proposed school,Use in the application / verification,2026–27 campus enrollment 273. At least one counselor identified. Confirm total headcount and high school FTE. Record date 2027-01-01.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,18,3,Westside High (Wyoming) Proposed school,Use in the application / verification,2026–27 campus enrollment 501. At least one counselor identified. Confirm total headcount and high school FTE. Record date 2027-01-01.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,19,2,Wyoming County East High (Wyoming) Proposed school,Source / direct link,"WVDE ZoomWV · headcount enrollment Wyoming East · school news, p. 27 Wyoming County East High · staff records (local)",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,19,3,Wyoming County East High (Wyoming) Proposed school,Use in the application / verification,2026–27 campus enrollment 409. At least one counselor identified. Confirm total headcount and high school FTE. Record date 2027-01-01.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,20,2,Campus enrollment and current grade composition 2026–27,Source / direct link,WVDE headcount enrollment summary 2026–27,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,21,2,Counselor ratio comparison 2024–25,Source / direct link,ASCA 2024–25 ratios,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,22,2,West Virginia counselor allocation rule,Source / direct link,WV Code §18-5-18b,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,23,2,Historical counselor FTE and course access 2023–24 CRDC,Source / direct link,CRDC 2023–24 public data downloads CRDC user manual / definitions (local),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,24,2,Meadow Bridge Regional School Current rosters; historical data,Source / direct link,"Meadow Bridge · staff records (local) Fayette County Schools · district news, p. 23 Local enrollment record",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,24,3,Meadow Bridge Regional School Current rosters; historical data,Use in the application / verification,One reported counselor shared across PK–12; current high-school allocation and grade counts pending. Historical grade 9–12 total 119.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,25,3,Midland Trail High School Current rosters; historical data,Use in the application / verification,The 2023–24 campus had 2.0 counselor FTE. One high-school and one middle-school counselor are reported today. Grades 9–12 totaled 398 in 202,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,26,2,Oak Hill High School Current rosters; historical data,Source / direct link,"Oak Hill · school news, p. 16 Oak Hill · staff records (local) Oak Hill · staff records (local) NCES · Oak Hill High School · 540030000200 C",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,26,3,Oak Hill High School Current rosters; historical data,Use in the application / verification,Three reported counselors; confirm roster and third position. Historical grade data from primary NCES; the 2023–24 federal CRDC reports 3 FT,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,27,3,Independence High School Current rosters; historical data,Use in the application / verification,Two currently reported; the 2023–24 federal CRDC reports 3 FTE. Confirm current allocation.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,28,3,Liberty High School Current rosters; historical data,Use in the application / verification,Two currently reported; the 2023–24 federal CRDC reports 1 FTE. Confirm current allocation.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,29,3,Shady Spring High School Current rosters; historical data,Use in the application / verification,Three currently reported; the 2023–24 federal CRDC reports 3 FTE. Confirm current allocation.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,30,2,Woodrow Wilson High School Current rosters; historical data,Source / direct link,Woodrow Wilson · staff records (local) Woodrow Wilson · staff records (local) Woodrow Wilson · staff records (local) Woodrow Wilson · staff ,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,6,30,3,Woodrow Wilson High School Current rosters; historical data,Use in the application / verification,Four currently reported; the 2023–24 federal CRDC reports 4 FTE. Confirm current allocation; historical grade data from primary NCES.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,1,2,WVDE · 2025–26 attendance (CSV),Source / direct link,WVDE · 2025–26 attendance (CSV),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,1,3,WVDE · 2025–26 attendance (CSV),Use in the application / verification,"Filter by district and school code, select Totals and read Attendance_Rate. For West Virginia use 999-999 with a blank school type. View sch",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,2,2,WVDE · 2024–25 attendance (CSV),Source / direct link,WVDE · 2024–25 attendance (CSV),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,4,2,ED Data Express · 2022–23 chronic absence (ZIP),Source / direct link,ED Data Express · 2022–23 chronic absence (ZIP),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,5,3,ED Data Express · chronic absence files,Use in the application / verification,Use the 2022–23 download and the all-student group. School count and district rate have different units. View school evidence,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,6,2,Attendance rates 2024–25 · all students,Source / direct link,WVDE ZoomWV · attendance Compare schools Preview · Attendance · 2024–25,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,6,3,Attendance rates 2024–25 · all students,Use in the application / verification,Use the district Total. For each campus read the school table for All. Meadow Bridge and Midland Trail include grades below 9. Fayette atten,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,7,2,Enrollment and low SES 2024–25 · all grades,Source / direct link,WVDE ZoomWV · headcount enrollment Compare schools Preview · Enrollment and low SES · 2024–25,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,10,2,Fayette County Housing instability,Source / direct link,WVDE · 2024–25 McKinney-Vento data (PDF),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,10,3,Fayette County Housing instability,Use in the application / verification,315 students in 2024–25. Avoid summing mobile students across districts.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,11,3,Fayette County 2020 rural land,Use in the application / verification,98.01% of land area. Secondary summary. Verify with Census geography before submission.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,12,2,Raleigh County Housing instability,Source / direct link,WVDE · 2024–25 McKinney-Vento data (PDF),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,12,3,Raleigh County Housing instability,Use in the application / verification,335 students in 2024–25. Avoid summing mobile students across districts.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,13,3,Raleigh County 2020 rural land,Use in the application / verification,93.32% of land area. Secondary summary. Verify with Census geography before submission.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,14,2,Nicholas County Housing instability,Source / direct link,WVDE · 2024–25 McKinney-Vento data (PDF),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,14,3,Nicholas County Housing instability,Use in the application / verification,644 students in 2024–25. Avoid summing mobile students across districts.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,15,3,Nicholas County 2020 rural land,Use in the application / verification,100% of land area. Secondary summary. Verify with Census geography before submission.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,16,2,Wyoming County Housing instability,Source / direct link,WVDE · 2024–25 McKinney-Vento data (PDF),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,16,3,Wyoming County Housing instability,Use in the application / verification,243 students in 2024–25. Avoid summing mobile students across districts.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,7,17,3,Wyoming County 2020 rural land,Use in the application / verification,100% of land area. Secondary summary. Verify with Census geography before submission.,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,8,1,2,Six participant objectives FY 2027,Source / direct link,"Program profile, pp. 2–3 Scoring and cohort definitions",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,8,2,3,GPA (1 point),Use in the application / verification,Three-year APR actuals and approved targets; cohort with cumulative GPA ≥2.5; intervention strategy for students below target. Source/owner:,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,9,5,3,Academic-year and summer services (3 points),Use in the application / verification,"Service calendar, visit cadence, tutoring/core coursework, summer residential schedule, AP1 pathway and AP3 AI learning modules. Show dose, ",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,12,1,2,Award limits and planning scenarios FY 2027,Source / direct link,FY 2027 UB notice · p. 2 (PDF) Model the request,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,12,1,3,Award limits and planning scenarios FY 2027,Use in the application / verification,"The standard request is $300,000 to $1 million per year, with at least 60 participants and a $5,000 maximum cost per participant. The FY26 a",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,12,2,2,Adequate budget for services (3 points),Source / direct link,FY26 budget baseline and funding model U.S. Education Department · FY 2027 Upward Bound notice (PDF),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,12,3,2,Reasonable costs for scope/objectives (2 points),Source / direct link,FY26 budget baseline and funding model U.S. Education Department · FY 2027 Upward Bound notice (PDF),,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,12,3,3,Reasonable costs for scope/objectives (2 points),Use in the application / verification,"Document estimates and rates, vendor quotes, per-participant costs, scaling assumptions, recurring vs carryforward resources; reconcile prof",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,1,2,WVDE personalized education plans for current schools,Source / direct link,"WVDE · personalized education plan requirements (PDF), p. 1 WVDE PEP guidance by grade, p. 2",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,1,3,WVDE personalized education plans for current schools,Use in the application / verification,WVDE guidance calls for selecting a career cluster and CTE or other pathway with coursework toward postsecondary education or employment. Po,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,2,3,FIT / Fayette schools — Tourism Industries,Use in the application / verification,"Ask FIT to confirm the current program length, participating schools and hospitality or tourism options. Potential alignment: AP1(b); AP2(f)",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,3,2,FIT / Fayette schools — Computer Technology,Source / direct link,"Oak Hill · school news, p. 27 Fayette Institute of Technology · staff directory (local guide)",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,3,3,FIT / Fayette schools — Computer Technology,Use in the application / verification,Oak Hill school post identifies FIT Computer Technology participation. Full current program offerings and curriculum need FIT confirmation. ,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,4,3,ACT / Raleigh schools — High-school CTE,Use in the application / verification,"ACT serves Independence, Liberty, Shady Spring and Woodrow Wilson. Programs for juniors and seniors include automotive, building maintenance",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,5,3,"ACT / Raleigh schools — Coding, AI and Game Design",Use in the application / verification,"One-year program; computer science/math embedded credit, Python, HTML/CSS, JavaScript and NOCTI credentials listed. Potential alignment: AP3",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,6,3,Raleigh County Schools · 1:1 technology,Use in the application / verification,Raleigh advertises MacBooks for high school and publishes Chromebook guidance. Confirm devices and access by school. Potential alignment: AP,,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,7,3,WVU Tech / WVDE — Governor’s Computer Science Institute,Use in the application / verification,"WVU Tech announced it will host the institute for three summers beginning 2026; selected ninth/tenth graders work with faculty on computing,",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,8,3,WVU Tech Admissions — Early Enrollment,Use in the application / verification,"Qualified high-school students may earn dual high-school and college credit. Potential alignment: AP1(b,c); AP2(e,f). Academic eligibility, ",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,9,3,WVU Tech Career Services — Career development,Use in the application / verification,"University services include self-assessments, career counseling, career fairs, resumes and mock interviews. Existing service primarily for c",,Context or narrative. No numeric claim certified.,context
+WVU Tech,sources.html,14,10,3,WVU Tech faculty / summer camps — Camp STEM and other camps,Use in the application / verification,Campus camps expose youth to STEM and nursing; existing UB summer offers academic courses and campus experience. Potential alignment: AP1(b),,Context or narrative. No numeric claim certified.,context

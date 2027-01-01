@@ -4,6 +4,11 @@
 
 Dates below refer to publication. Each table identifies the year covered by its figures. The most recent changes appear first.
 
+## 2027-01-01 · Director review
+
+- Restored dropout geography, measure names and six hidden enrollment figures. Flagged the Fayette attendance conflict and Wyoming college-going estimates. Linked the Census land workbook and added notes about the historical Excel file, Oak Hill staffing and the FY26 funding baseline.
+- Checked enrollment against the 2024–25 NCES file and linked the original dataset. See the [audit report and logs](_audit/2027-01-01/README.md).
+
 ## 2027-01-01
 
 ### School and district verification

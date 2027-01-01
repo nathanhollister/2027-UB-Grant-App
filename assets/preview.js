@@ -40,7 +40,7 @@ const sourceTitles = {
   "https://www.boe.faye.k12.wv.us/live-feed?page_no=23": "Fayette County Schools · district news, p. 23",
   "https://schoolsinspect.com/school/midland-trail-high-hico-wv/": "SchoolsInspect · Midland Trail grade counts",
   "https://www.boe.faye.k12.wv.us/o/mths/staff": "Midland Trail · staff directory",
-  "https://www.boe.faye.k12.wv.us/o/ohhs/live-feed?page_no=16": "Oak Hill · school news, p. 16",
+  "https://www.boe.faye.k12.wv.us/o/ohhs/live-feed?page_no=16": "Oak Hill · rolling news feed, p. 16",
   "https://www.boe.faye.k12.wv.us/o/ohhs/staff?page_no=1": "Oak Hill · staff directory, p. 1",
   "https://www.boe.faye.k12.wv.us/o/ohhs/staff?page_no=3": "Oak Hill · staff directory, p. 3",
   "https://boe.nich.k12.wv.us/o/nchs/staff?page_no=2": "Nicholas County High · staff directory, p. 2",
@@ -129,7 +129,7 @@ const sourceTitles = {
   "https://files.simpler.grants.gov/opportunities/a435c009-780a-4097-b2f3-e46127926b5a/attachments/97367583-f250-428d-973c-96e981253b85/2027_Upward_Bound_Application_Program_Assurances.pdf": "U.S. Education Department · 2027 UB assurances (PDF)",
   "https://files.simpler.grants.gov/opportunities/a435c009-780a-4097-b2f3-e46127926b5a/attachments/a4944717-a5ee-4995-b90a-9ba58f7e2164/For_Publication_-_FY_2027_Upward_Bound_Application_Notice_and_Instructions.pdf": "U.S. Education Department · FY 2027 Upward Bound notice (PDF)",
   "https://osp.research.wvu.edu/pre-award/proposal-preparation": "WVU · Office of Sponsored Programs",
-  "https://www2.census.gov/geo/docs/reference/ua/2020_UA_COUNTY.xlsx": "Census Bureau · population and geography"
+  "https://www2.census.gov/geo/docs/reference/ua/2020_UA_COUNTY.xlsx": "Census Bureau · 2020 county rural land (Excel)"
 };
 // Keep each local fallback and its original provider identifiable in the CSV preview.
 function describeSource(anchor, raw, heading, subject) {
@@ -317,7 +317,7 @@ async function showFile() {
   const name = valid.get(file), version = ++loadVersion;
   document.title = name + ' | WVU Tech Upward Bound';
   document.getElementById('table-title').textContent = name;
-  save.href = 'data/' + file + '?v=20270101-review4';
+  save.href = 'data/' + file + '?v=20270101-review5';
   save.download = file;
   save.textContent = 'Download ' + name.split(' (')[0] + ' (CSV)';
   fallback.hidden = true;

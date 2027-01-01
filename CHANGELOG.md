@@ -8,7 +8,7 @@ Dates below refer to publication. Each table identifies the year covered by its 
 
 ### School comparison
 
-- Added a [school comparison](https://nathanhollister.github.io/2027-UB-Grant-App/schools.html) for 2024–25. One county filter controls attendance, enrollment and outcomes. The state benchmark stays visible.
+- Added a [school comparison](https://nathanhollister.github.io/2027-UB-Grant-App/schools.html) for 2024–25. One county filter controls attendance, enrollment and outcomes. The state benchmark stays visible. Changing counties preserves the table in view, including the final table on taller screens.
 - Linked district rates from the [dashboard](https://nathanhollister.github.io/2027-UB-Grant-App/). Separate rows show the low SES share for the selected campuses. Fayette’s 93.34% attendance rate is the district total for all students.
 - Used ZoomWV promotion counts for advancement across reported grades. Meadow Bridge Regional is missing from the report. Added requests for matched grade transitions, including transfers, and for annual school dropout data.
 - Added linked CSV tables and updated the [evidence workbook](data/2027-UB-master-evidence.xlsx), [source register](data/source-register.csv) and [Needs data](https://nathanhollister.github.io/2027-UB-Grant-App/data.html). Historical enrollment and staffing checks now include Nicholas and Wyoming schools.

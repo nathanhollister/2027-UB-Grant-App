@@ -30,7 +30,13 @@
     else url.searchParams.set('county', b.dataset.pick);
     const blocks = Array.from(document.querySelectorAll('main section'));
     const start = filterBar.getBoundingClientRect().bottom + 10;
-    const target = blocks.find(s => s.getBoundingClientRect().bottom > start);
+    // Use the main visible table. On short county lists the last section
+    // cannot reach the top of the window, even after following its link.
+    const visible = section => {
+      const rect = section.getBoundingClientRect();
+      return Math.max(0, Math.min(rect.bottom, window.innerHeight) - Math.max(rect.top, start));
+    };
+    const target = blocks.reduce((best, s) => visible(s) > visible(best) ? s : best);
     const align = getComputedStyle(filterBar).position === "sticky" && target && blocks[0].getBoundingClientRect().top < start - 15;
     if (align) url.hash = target.id;
     else url.hash = '';

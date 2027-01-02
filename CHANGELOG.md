@@ -4,6 +4,10 @@
 
 Dates below refer to publication. Each table identifies the year covered by its figures. The most recent changes appear first.
 
+## 2027-01-01 · Repository change log
+
+- Removed the change log from public navigation and excluded it from the Pages build. The full history remains in this repository.
+
 ## 2027-01-01 · Fayette attendance and Wyoming college-going rates
 
 - [Verification memo (PDF)](data/2027-01-01_Fayette_Wyoming_Verification.pdf) compares all ten Fayette schools and documents the two Wyoming high schools. The [school comparison](schools.html#fayette-note) uses ZoomWV’s 93.34% for planning. The Scorecard lists 92.44%. The four affected comparisons remain on hold pending confirmation.

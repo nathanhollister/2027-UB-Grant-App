@@ -1,8 +1,10 @@
 # WVU Tech grant site audit
 
-**January 1, 2027 · Pending director review.** The corrections are staged on a separate branch. No live pages changed during this audit.
+**January 1, 2027 · WVU Tech follow-up.** The [verification memo](../../data/2027-01-01_Fayette_Wyoming_Verification.pdf) supersedes the Wyoming warning in the original audit. WVHEPC confirms Westside High and Wyoming County East for [2024](https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Wyoming) and [2025](https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Wyoming). Use Fayette’s 93.34% ZoomWV attendance rate for planning only. The Scorecard shows 92.44%, so the four comparisons stay on hold.
 
-[Audited main revision](https://github.com/nathanhollister/2027-UB-Grant-App/tree/4e633fe55fcc62f6db91aab269d78d111caa37e2) · [Review the proposed changes](https://github.com/nathanhollister/2027-UB-Grant-App/compare/main...review/grant-audit-2027-01-01) · [Public site](https://nathanhollister.github.io/2027-UB-Grant-App/)
+The findings and counts below describe the original audit. The archived reports and logs are unchanged.
+
+[Audited main revision](https://github.com/nathanhollister/2027-UB-Grant-App/tree/4e633fe55fcc62f6db91aab269d78d111caa37e2) · [Audited corrections](https://github.com/nathanhollister/2027-UB-Grant-App/commit/5f4aff2676e1a1a5bfc915fbcbd7c79ac8866562) · [Public site](https://nathanhollister.github.io/2027-UB-Grant-App/)
 
 ## Findings across the three grant sites
 

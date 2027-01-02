@@ -4,6 +4,12 @@
 
 Dates below refer to publication. Each table identifies the year covered by its figures. The most recent changes appear first.
 
+## 2027-01-01 · Fayette attendance and Wyoming college-going rates
+
+- [Verification memo (PDF)](data/2027-01-01_Fayette_Wyoming_Verification.pdf) compares all ten Fayette schools and documents the two Wyoming high schools. The [school comparison](schools.html#fayette-note) uses ZoomWV’s 93.34% for planning. The Scorecard lists 92.44%. The four affected comparisons remain on hold pending confirmation.
+- Checked the [2024](https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Fayette,Nicholas,Raleigh,Wyoming) and [2025](https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Fayette,Nicholas,Raleigh,Wyoming) WVHEPC summer/fall reports for all 11 schools. Westside High and Wyoming County East match both [2024](https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Wyoming) and [2025](https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Wyoming) Wyoming County reports. Nine of 11 schools were below 47.0% in 2025.
+- Updated [Needs data](data.html#college), [sources](sources.html#a-iv), [workbook notes](source-access.html#workbook-notes) and CSV downloads. The workbook rates already matched. Request counts before calculating a combined rate.
+
 ## 2027-01-01 · Director review
 
 - Restored dropout geography, measure names and six hidden enrollment figures. Flagged the Fayette attendance conflict and Wyoming college-going estimates. Linked the Census land workbook and added notes about the historical Excel file, Oak Hill staffing and the FY26 funding baseline.

@@ -1,5 +1,16 @@
 'use strict';
 const sourceTitles = {
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023&District%20Name=Wyoming": "WVHEPC · Wyoming County schools, 2023 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Wyoming": "WVHEPC · Wyoming County schools, 2024 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Wyoming": "WVHEPC · Wyoming County schools, 2025 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Fayette,Nicholas,Raleigh,Wyoming": "WVHEPC · Four counties, 2024 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Fayette,Nicholas,Raleigh,Wyoming": "WVHEPC · Four counties, 2025 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024": "WVHEPC · Statewide, 2024 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025": "WVHEPC · Statewide, 2025 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Methodology.pdf?:showVizHome=no": "WVHEPC · College-going methodology (PDF)",
+  "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=57460&Format=PDF#page=4": "WVBE · Policy 4110, §3.5 (PDF)",
+  "https://nathanhollister.github.io/2027-UB-Grant-App/data/2027-01-01_Fayette_Wyoming_Verification.pdf": "WVU Tech · Fayette and Wyoming verification (PDF)",
+
   "https://wveis.k12.wv.us/essa/data/2026/essa_data_a.csv": "WVDE · 2025–26 attendance (CSV)",
   "https://wveis.k12.wv.us/essa/data/2025/essa_data_a.csv": "WVDE · 2024–25 attendance (CSV)",
   "https://wveis.k12.wv.us/essa/dashboard.html": "WVDE · Balanced Scorecard",

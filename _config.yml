@@ -3,4 +3,35 @@ exclude:
   - CHANGELOG.md
   - README.md
   - _audit
-  - data
+  # Match files inside data only. A bare data entry also hides data.html.
+  - 'data/**'
+  - data/2027-01-01_Fayette_Wyoming_Verification.pdf
+  - data/2027-UB-master-evidence.xlsx
+  - data/acs-2020-2024.csv
+  - data/attendance-2024-25.csv
+  - data/cohort-reconciliation-template.csv
+  - data/college-going-2019-2023.csv
+  - data/college-going-2024-2025.csv
+  - data/district-data-follow-up.csv
+  - data/district-verification.csv
+  - data/dropout-county-trend.csv
+  - data/enrollment-low-ses-2024-25.csv
+  - data/family-education.csv
+  - data/family-income-poverty-acs-2020-24.csv
+  - data/four-counties.csv
+  - data/graduation-promotion-2024-25.csv
+  - data/grant-data-requests.csv
+  - data/historical-school-grade-and-crdc.csv
+  - data/needs-assessment.xlsx
+  - data/partner-pathways.csv
+  - data/saipe-2024-wv.csv
+  - data/saipe-2025-wv.csv
+  - data/school-collection.csv
+  - data/school-comparison.csv
+  - data/school-counselor-ratios-2026-27.csv
+  - data/school-data-request-template.csv
+  - data/school-graduation-2025.csv
+  - data/school-verification.csv
+  - data/sd24-wv.txt
+  - data/sd25-wv.txt
+  - data/source-register.csv

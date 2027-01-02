@@ -7,7 +7,7 @@ Dates below refer to publication. Each table identifies the year covered by its 
 ## 2027-01-01 · Compact grant home page
 
 - Match the WVU Tech layout across the grant sites. Keep submission tasks in a scrolling panel beside the comparison table, with annual funding in a second tab.
-- Share the 18 submission items with Overview and keep the 31 evidence items separate. Retain the three budget scenarios.
+- Share the 18 submission items with Overview and keep the 31 evidence items separate. Retain the three budget scenarios and show the per-participant limit once.
 
 ## 2027-01-01 · Repository change log
 
